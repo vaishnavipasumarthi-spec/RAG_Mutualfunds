@@ -42,6 +42,26 @@ def load_phase1_records(
     return schemes, general_faqs
 
 
+def ensure_phase2_index(
+    exact_store: ExactSchemeStore | None = None,
+    vector_store: LocalVectorStore | None = None,
+    processed_dir: Path = PROCESSED_DATA_DIR,
+) -> Tuple[ExactSchemeStore, LocalVectorStore]:
+    """Auto-build the SQLite and vector index from Phase 1 JSON if currently empty."""
+    exact = exact_store or ExactSchemeStore()
+    vec = vector_store or LocalVectorStore()
+
+    if exact.list_schemes() and vec._chunks:
+        return exact, vec
+
+    schemes, general_faqs = load_phase1_records(processed_dir)
+    if schemes or general_faqs:
+        chunks = build_all_chunks(schemes, general_faqs)
+        exact.replace_all(schemes, chunks)
+        vec.build_and_persist(chunks)
+    return exact, vec
+
+
 def run_phase2(
     processed_dir: Path = PROCESSED_DATA_DIR,
     test_query: str | None = None,

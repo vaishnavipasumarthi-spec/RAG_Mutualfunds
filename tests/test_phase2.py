@@ -8,7 +8,7 @@ from ingestion.parser import GeneralFAQRecord, SchemeFactRecord, write_processed
 from phase2.chunker import build_all_chunks
 from phase2.resolver import SchemeEntityResolver
 from phase2.retriever import HybridRetriever
-from phase2.run import load_phase1_records
+from phase2.run import ensure_phase2_index, load_phase1_records
 from phase2.store import ExactSchemeStore, LocalVectorStore
 
 
@@ -165,3 +165,13 @@ def test_phase2_loads_per_scheme_json_files(tmp_path: Path) -> None:
     loaded_schemes, loaded_general = load_phase1_records(processed_dir=tmp_path)
     assert len(loaded_schemes) == 10
     assert len(loaded_general) == 2
+
+
+def test_ensure_phase2_index_auto_bootstraps_empty_store(tmp_path: Path) -> None:
+    empty_exact = ExactSchemeStore(db_path=tmp_path / "empty.db")
+    empty_vec = LocalVectorStore(vector_dir=tmp_path / "empty_vec")
+    assert len(empty_exact.list_schemes()) == 0
+
+    exact, vec = ensure_phase2_index(exact_store=empty_exact, vector_store=empty_vec)
+    assert len(exact.list_schemes()) == 10
+    assert len(vec._chunks) > 200

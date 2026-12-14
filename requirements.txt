@@ -5,14 +5,17 @@ pydantic>=2.10.0
 PyYAML>=6.0.0
 python-dotenv>=1.0.0
 
-# Phase 2+: Retrieval & Groq LLM (listed for full project continuity)
-groq>=1.0.0
-chromadb>=0.6.0
-sentence-transformers>=3.3.0
+# Phase 2: Local Hybrid Indexing & Retrieval
+numpy>=1.26.0
 rapidfuzz>=3.10.0
+
+# Phase 3: Groq LLM Synthesis
+groq>=1.0.0
+
+# Phase 4: Local API & Streamlit Frontend
 fastapi>=0.115.0
 uvicorn>=0.32.0
 streamlit>=1.40.0
 
-# Testing
+# Phase 5 & Testing
 pytest>=8.3.0

@@ -6,6 +6,8 @@ import argparse
 import sys
 from typing import List
 
+from phase2.retriever import HybridRetriever
+from phase2.run import ensure_phase2_index
 from phase3.pipeline import MutualFundFAQPipeline
 
 
@@ -21,7 +23,10 @@ def main(argv: List[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    pipeline = MutualFundFAQPipeline()
+    exact_store, vector_store = ensure_phase2_index()
+    pipeline = MutualFundFAQPipeline(
+        retriever=HybridRetriever(exact_store=exact_store, vector_store=vector_store)
+    )
     result = pipeline.answer_query(args.query)
 
     print("=== Phase 3 Response ===")

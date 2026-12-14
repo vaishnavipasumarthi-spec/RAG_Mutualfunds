@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import os
 import sys
 from typing import Dict, List
 
@@ -13,6 +14,8 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+from phase2.retriever import HybridRetriever
+from phase2.run import ensure_phase2_index
 from phase3.pipeline import ChatResponse, MutualFundFAQPipeline
 from scheduler.daily_refresh import load_refresh_status, run_daily_refresh
 
@@ -31,9 +34,23 @@ GUARDRAIL_TEST_PROMPTS: Dict[str, str] = {
 }
 
 
+def _sync_streamlit_secrets() -> None:
+    """Propagate Streamlit Cloud secrets into environment variables if not already set."""
+    try:
+        for key in ("GROQ_API_KEY", "GROQ_MODEL", "GROQ_ROUTER_MODEL"):
+            if not os.getenv(key) and key in st.secrets:
+                os.environ[key] = str(st.secrets[key])
+    except Exception:
+        # Local runs without .streamlit/secrets.toml safely ignore missing secrets
+        pass
+
+
 @st.cache_resource
 def _get_pipeline() -> MutualFundFAQPipeline:
-    return MutualFundFAQPipeline()
+    _sync_streamlit_secrets()
+    exact_store, vector_store = ensure_phase2_index()
+    retriever = HybridRetriever(exact_store=exact_store, vector_store=vector_store)
+    return MutualFundFAQPipeline(retriever=retriever)
 
 
 def _submit_query(query: str, pipeline: MutualFundFAQPipeline) -> None:

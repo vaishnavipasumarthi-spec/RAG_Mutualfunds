@@ -10,6 +10,8 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
+from phase2.retriever import HybridRetriever
+from phase2.run import ensure_phase2_index
 from phase3.pipeline import ChatResponse, MutualFundFAQPipeline
 from scheduler.daily_refresh import load_refresh_status
 
@@ -242,7 +244,12 @@ def create_app(pipeline: Optional[MutualFundFAQPipeline] = None) -> FastAPI:
         description="Facts-only mutual fund RAG prototype powered by Phase 2 hybrid retrieval and Groq API.",
         version="0.1.0",
     )
-    app.state.pipeline = pipeline or MutualFundFAQPipeline()
+    if pipeline is None:
+        exact_store, vector_store = ensure_phase2_index()
+        pipeline = MutualFundFAQPipeline(
+            retriever=HybridRetriever(exact_store=exact_store, vector_store=vector_store)
+        )
+    app.state.pipeline = pipeline
 
     @app.get("/", response_class=HTMLResponse)
     def tiny_ui() -> HTMLResponse:
