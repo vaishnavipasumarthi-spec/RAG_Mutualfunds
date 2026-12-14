@@ -1,0 +1,57 @@
+{
+  "scheme_id": "parag-parikh-flexi-cap-fund-direct-growth",
+  "scheme_name": "Parag Parikh Flexi Cap Fund Direct Growth",
+  "amc_name": "PPFAS Mutual Fund",
+  "aliases": [
+    "Parag Parikh Flexi Cap",
+    "PPFAS Flexi Cap",
+    "PPFAS"
+  ],
+  "plan_type": "Direct - Growth",
+  "category": "Flexi Cap",
+  "aum": "₹146785 Cr",
+  "nav": "₹97.13 (as on 09 Dec 2026)",
+  "inception_date": "24 May, 2013",
+  "turnover": "22.93%",
+  "fund_manager": "Raj Mehta, Rukun Tarachandani, Aishwarya Dhar, Raunak Onkar, Mansi Kariya, Tejas Soman, Rajeev Thakkar",
+  "about_fund": "Parag Parikh Flexi Cap Fund, launched in 2013, is an open-ended equity mutual fund that strategically invests across large-cap, mid-cap, and small-cap companies. The fund is benchmarked against the NIFTY 500 - TRI and follows a focused investment strategy, typically holding a compact portfolio of 30-35 companies to effectively manage risk while capturing global opportunities. Currently, the Assets Under Management (AUM) stands at approximately ₹1,25,800 Crores.",
+  "investment_objective": "To generate long-term capital growth from an actively managed portfolio primarily of Equity and Equity Related Securities, diversified across sectors and geographies.",
+  "holdings": "Asset Allocation (as on 14-Nov-26): Equity 91.2%, Debt & Cash 8.8% (Large cap 68.5%, Mid cap 8.5%, Small cap 5.5%). Top Sectors: Financial Services (29.9%), Tech (13.3%), Communication (12%), Consumer Cyclical (10.6%), Utilities (8.8%), Consumer Defensive (7.3%), Energy (7.2%), Health (5%), Real Estate (4.8%), Basic Materials (0.6%), Industrial (0.5%). Top 5 Holdings (as on 30-Nov-26): HDFC Bank Ltd (7.49%), Power Grid Corp Of India Ltd (5.63%), ITC Ltd (5.49%), ICICI Bank Ltd (5.48%), Coal India Ltd (4.95%).",
+  "taxation": null,
+  "expense_ratio": "0.69%",
+  "exit_load": "The exit load is 2% if redeemed in 0-365 Days, 1% if redeemed in 365-730 Days.",
+  "min_sip": "₹1,000",
+  "min_lumpsum": "₹1,000",
+  "lock_in_period": "No Lock-in",
+  "riskometer": "Very High Risk",
+  "benchmark": "Nifty 500 TR INR",
+  "faqs": [
+    {
+      "question": "What is the current NAV of Parag Parikh Flexi Cap Direct Fund?",
+      "answer": "The NAV of the fund today is ₹97.13."
+    },
+    {
+      "question": "Who is the fund manager of Parag Parikh Flexi Cap Direct Fund?",
+      "answer": "The fund managers are Raj Mehta, Rukun Tarachandani, Aishwarya Dhar, Raunak Onkar, Mansi Kariya, Tejas Soman, Rajeev Thakkar."
+    },
+    {
+      "question": "What is the exit load of the fund?",
+      "answer": "The exit load is 2% if redeemed in 0-365 Days, 1% if redeemed in 365-730 Days."
+    },
+    {
+      "question": "What is the expense ratio of the fund?",
+      "answer": "The expense ratio is 0.69%."
+    },
+    {
+      "question": "What is the AUM of the fund?",
+      "answer": "The AUM of the fund is ₹146785 Cr."
+    },
+    {
+      "question": "What are the top holdings of Parag Parikh Flexi Cap Direct Fund?",
+      "answer": "The top 3 holdings of the fund are HDFC Bank Ltd(7.49%), Power Grid Corp Of India Ltd(5.63%), ITC Ltd(5.49%)."
+    }
+  ],
+  "source_url": "https://www.indmoney.com/mutual-funds/parag-parikh-flexi-cap-fund-direct-growth",
+  "scraped_at": "2026-12-10",
+  "content_sha256": "5f7b5c46dd7ac9d4964e3f990bdecf86a5604c1a9c2f05e8cb987960c4225932"
+}

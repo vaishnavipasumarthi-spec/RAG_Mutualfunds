@@ -1,0 +1,56 @@
+{
+  "scheme_id": "axis-multicap-fund-direct-growth",
+  "scheme_name": "Axis Multicap Fund Direct Growth",
+  "amc_name": "Axis Mutual Fund",
+  "aliases": [
+    "Axis Multicap",
+    "Axis Multi Cap"
+  ],
+  "plan_type": "Direct - Growth",
+  "category": "Multi-Cap",
+  "aum": "₹12234 Cr",
+  "nav": "₹22.41 (as on 07 Dec 2026)",
+  "inception_date": "17 December, 2021",
+  "turnover": "51.03%",
+  "fund_manager": "Shreyash Devalkar, Nitin Arora, Hitesh Das",
+  "about_fund": "The fund’s objective is to generate long term capital appreciation by investing in a diversified portfolio of equity and equity related instruments across market capitalization. However, there is no assurance or guarantee that the investment objective of the scheme will be achieved.",
+  "investment_objective": "To generate long term capital appreciation by investing in a diversified portfolio of equity and equity related instruments across market capitalization. However, there can be no assurance or guarantee that the investment objective of the Scheme will be achieved.",
+  "holdings": "Axis Multicap Fund Direct has allocated its funds majorly in Cash Equivalent, Financial Services, Consumer Cyclical, Industrial, Health, Tech, Basic Materials, Consumer Defensive, Communication, Energy, Utilities, Real Estate. Its top holdings are ICICI Bank Ltd, Eternal Ltd, Ather Energy Ltd, Sona BLW Precision Forgings Ltd, HDFC Bank Ltd",
+  "taxation": "As it is a multi-cap mutual fund the taxation is as follows: For short term (less than a year) capital gains will be taxed at 20% For long term (more than 1 year) capital gains will be taxed at 12.5% without indexation benefit Dividends will always be taxed at slab rate. Long term gains upto Rs 1 lakh are exempt capital gains tax.",
+  "expense_ratio": "0.92%",
+  "exit_load": "The exit load is 1% if redeemed in 0-12 Months.",
+  "min_sip": "₹100",
+  "min_lumpsum": "₹100",
+  "lock_in_period": "No Lock-in",
+  "riskometer": "Very High Risk",
+  "benchmark": "Nifty 500 Multicap 50:25:25 TR INR",
+  "faqs": [
+    {
+      "question": "What is the current NAV of Axis Multicap Fund Direct?",
+      "answer": "The NAV of the fund today is ₹22.41. NAV or Net Asset Value is the per unit price of a mutual fund. For example, if the NAV of a fund is ₹10, it means you can get 1000 units of that mutual fund at ₹10,000."
+    },
+    {
+      "question": "Who is the fund manager of Axis Multicap Fund Direct?",
+      "answer": "The fund managers are Shreyash Devalkar, Nitin Arora, Hitesh Das."
+    },
+    {
+      "question": "What is the exit load of the fund?",
+      "answer": "The exit load is 1% if redeemed in 0-12 Months. Exit load is a fee levied for ‘exiting’ the fund earlier than a stipulated period, usually 1 year."
+    },
+    {
+      "question": "What is the expense ratio of the fund?",
+      "answer": "The expense ratio is 0.92%. The Expense Ratio is a fee charged for managing the fund. This includes commissions, administrative costs etc."
+    },
+    {
+      "question": "What is the AUM of the fund?",
+      "answer": "The AUM of the fund is ₹12234 Cr. AUM stands for Assets Under Management. It refers to the total assets managed by the fund."
+    },
+    {
+      "question": "What are the top holdings of Axis Multicap Fund Direct?",
+      "answer": "The top 3 holdings of the fund are ICICI Bank Ltd(3.37%), Eternal Ltd(3.05%), Ather Energy Ltd(2.69%)"
+    }
+  ],
+  "source_url": "https://www.indmoney.com/mutual-funds/axis-multicap-fund-direct-growth",
+  "scraped_at": "2026-12-10",
+  "content_sha256": "cccb43ff922089dfc10ffca40c6d4f2cb7b4d47fd4d8fc5b2e30509b0556d8e2"
+}

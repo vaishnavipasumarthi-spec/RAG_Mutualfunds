@@ -1,0 +1,25 @@
+{
+  "last_run_at": "2026-12-14T12:42:45Z",
+  "status": "ok",
+  "prefer_live": false,
+  "schemes_updated": 10,
+  "general_updated": 3,
+  "chunks_indexed": 242,
+  "live_fetched": [],
+  "snapshot_fallbacks": [
+    "icici-prudential-large-cap-fund-direct-plan-growth",
+    "hdfc-small-cap-fund-direct-growth-option",
+    "nippon-india-small-cap-fund-direct-plan-growth-plan",
+    "parag-parikh-flexi-cap-fund-direct-growth",
+    "nippon-india-multi-cap-fund-direct-plan-growth",
+    "sbi-contra-fund-direct-growth",
+    "kotak-large-mid-cap-fund-direct-growth",
+    "bandhan-large-mid-cap-fund-direct-plan-growth",
+    "axis-large-mid-cap-fund-direct-growth",
+    "axis-multicap-fund-direct-growth",
+    "elss-lock-in-rules",
+    "capital-gains-statement-download",
+    "sebi-investor-education"
+  ],
+  "failed": {}
+}

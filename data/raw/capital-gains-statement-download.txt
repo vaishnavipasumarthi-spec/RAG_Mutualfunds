@@ -1,0 +1,10 @@
+How to Download Capital-Gains Statement for Mutual Funds
+
+Option 1: Via CAMS Online Portal (Official RTA)
+1. Visit the official CAMS website (www.camsonline.com) and navigate to Services for Investors -> Statements -> Capital Gain / Loss Statement.
+2. Select the required Financial Year (FY) or statement period, mutual fund selection (or All Mutual Funds serviced by CAMS), and preferred format (PDF or Excel).
+3. Enter your registered details and a password on the official CAMS portal and click Submit to receive the password-protected statement at your registered email address.
+
+Option 2: Via INDMoney Tax Centre (Official Platform Report)
+1. Log in to the INDMoney app or web account and open Profile / More -> Tax & Other Reports (Tax Centre).
+2. Under Mutual Funds, choose the relevant Financial Year (FY) and click Download Report to save your capital gains statement PDF.

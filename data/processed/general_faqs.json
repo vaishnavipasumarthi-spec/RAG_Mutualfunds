@@ -1,0 +1,46 @@
+[
+  {
+    "doc_id": "elss-lock-in-rules",
+    "topic": "elss_lock_in",
+    "title": "ELSS Mutual Fund Lock-in Period (Official SEBI/AMFI Rules)",
+    "summary_text": "ELSS Mutual Fund Lock-in Period (Official SEBI/AMFI Guidelines)\nWhat is the ELSS lock-in period?\nELSS (Equity Linked Savings Scheme) mutual funds have a mandatory statutory lock-in period of 3 years, which is the shortest lock-in period among Section 80C tax-saving investments.\nHow does the 3-year lock-in work for lump-sum vs SIP investments?\nFor lump-sum investments in an ELSS fund, the 3-year lock-in period begins from the date of unit allotment. For investments made via a Systematic Investment Plan (SIP), each individual SIP installment has its own separate 3-year lock-in period calculated from that installment's respective allotment date.",
+    "faq_pairs": [
+      {
+        "question": "What is the ELSS lock-in period?",
+        "answer": "ELSS (Equity Linked Savings Scheme) mutual funds have a mandatory statutory lock-in period of 3 years, which is the shortest lock-in period among Section 80C tax-saving investments."
+      },
+      {
+        "question": "How does the 3-year lock-in work for lump-sum vs SIP investments?",
+        "answer": "For lump-sum investments in an ELSS fund, the 3-year lock-in period begins from the date of unit allotment. For investments made via a Systematic Investment Plan (SIP), each individual SIP installment has its own separate 3-year lock-in period calculated from that installment's respective allotment date."
+      }
+    ],
+    "source_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes",
+    "scraped_at": "2026-12-10",
+    "content_sha256": "85cae0652a7189ca378c2e752913a53b4bfb4c11284a22d94d0bf51528809bd7"
+  },
+  {
+    "doc_id": "capital-gains-statement-download",
+    "topic": "capital_gains_statement",
+    "title": "How to Download Capital-Gains & Consolidated Account Statements",
+    "summary_text": "How to Download Capital-Gains Statement for Mutual Funds\nOption 1: Via CAMS Online Portal (Official RTA)\n1. Visit the official CAMS website (www.camsonline.com) and navigate to Services for Investors -> Statements -> Capital Gain / Loss Statement.\n2. Select the required Financial Year (FY) or statement period, mutual fund selection (or All Mutual Funds serviced by CAMS), and preferred format (PDF or Excel).\n3. Enter your registered details and a password on the official CAMS portal and click Submit to receive the password-protected statement at your registered email address.\nOption 2: Via INDMoney Tax Centre (Official Platform Report)\n1. Log in to the INDMoney app or web account and open Profile / More -> Tax & Other Reports (Tax Centre).\n2. Under Mutual Funds, choose the relevant Financial Year (FY) and click Download Report to save your capital gains statement PDF.",
+    "faq_pairs": [],
+    "source_url": "https://www.camsonline.com/Investors/Statements/Capital-Gain&Capital-Loss-statement",
+    "scraped_at": "2026-12-10",
+    "content_sha256": "f875d4ba546b0740d047d4c2e04c3a4f0d665dfce5ffb30c62185ba17975aac6"
+  },
+  {
+    "doc_id": "sebi-investor-education",
+    "topic": "investor_education",
+    "title": "SEBI Investor Education Portal (Facts-Only Reference)",
+    "summary_text": ":: Home | SEBI Investor\nसेबी की निवेशक वेबसाइट पर आपका स्वागत है\nWelcome to Investor website of Securities and Exchange Board of India\nवेबसाइट देखने के लिए अपनी पसंदीदा भाषा चुनें\nSelect your preferred language to access the website\nहिन्दी\nEnglish\nPause\nSamajh Se Investing Simple\n|\nApply to join as Securities Market Trainers(SMARTS)\n|\n⚠️ Toll - Free Helpline Service For Investors:\n1800 266 7575\nor\n1800 22 7575\nSamajh Se Investing Simple\n|\nApply to join as Securities Market Trainers(SMARTS)\n|\n⚠️ Toll - Free Helpline Service For Investors:\n1800 266 7575\nor\n1800 22 7575\nLearn To Manage Your Money For Financial Well-Being\nMoney Matters : Lets Understand\nThis Section Will Provide You Understanding About Money Related Matters\nTo Know More\nInvestment : Avenue To Grow Your Money\nThis section will provide you an essential guide on investments and asset class\nTO KNOW MORE\nSecurities Market Investment : Lets Learn\nThis section helps you to know about investment avenues available in securities market\nTO KNOW MORE\nSamajh Se Investing Simple\nUnderstand before you invest. Choose regulated investment products. Start early, stay invested. Beware of investment frauds.\nExplore Now\nHow jagrook are you?\nTake the SEBI Investor Awareness Test (SIAT) to find your readiness level and get a learning path built for it.\nSTART SIAT NOW\nTopics of Interest\nAdvisory - SME segment\nSecure Your Investment Account\nPodcasts\nNomination\nSMS and Email Alerts to Investors\nApply in IPO through ASBA\nDue Diligence\nConsolidated Account Statement\nMarket Index – Sensex & Nifty\nBull and Bear Market\nSMART Investor\nDabba Trading\nCaution to Investor\nBeware of Fake Trading App Scam\n\"Stock Market Guru\" Scams\nPump and Dump Scam\nAwareness Messages\nVideo Based Learning\nInvestor Charter\nAwareness Programs\nInvestor Support\nRequest for Awareness Program\nVideo Gallery\nEvents\nPartner with SEBI\n<",
+    "faq_pairs": [
+      {
+        "question": "How jagrook are you?",
+        "answer": "Take the SEBI Investor Awareness Test (SIAT) to find your readiness level and get a learning path built for it. START SIAT NOW Topics of Interest Advisory - SME segment Secure Your Investment Account Podcasts"
+      }
+    ],
+    "source_url": "https://investor.sebi.gov.in/",
+    "scraped_at": "2026-12-10",
+    "content_sha256": "d7da63cabf64eeb78014b8017fd888b3f083a3ca6cbf25a7d8bf778d1cb68b86"
+  }
+]

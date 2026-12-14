@@ -1,0 +1,56 @@
+{
+  "scheme_id": "sbi-contra-fund-direct-growth",
+  "scheme_name": "SBI Contra Fund Direct Growth",
+  "amc_name": "SBI Mutual Fund",
+  "aliases": [
+    "SBI Contra",
+    "SBI Contra Fund"
+  ],
+  "plan_type": "Direct - Growth",
+  "category": "Contra",
+  "aum": "₹48040 Cr",
+  "nav": "₹429.20 (as on 09 Dec 2026)",
+  "inception_date": "1 January, 2013",
+  "turnover": "35.67%",
+  "fund_manager": "Dinesh Balachandran",
+  "about_fund": "The SBI Contra Fund is an equity mutual fund from SBI Mutual Fund that invests in out-of-favour or undervalued stocks (a contrarian strategy) to achieve long-term capital appreciation. It employs a combination of top-down and bottom-up analysis to pick stocks across large-cap, mid-cap, and small-cap segments. The primary benchmark for the fund is the BSE 500 Total Return Index (TRI), and its secondary benchmark is the BSE SENSEX TRI. Currently, the Fund size (AUM) stands at approximately ₹49,218 Crore.",
+  "investment_objective": "To provide the investor with the opportunity of long-term capital appreciation by investing in a diversified portfolio of equity and equity related securities following a contrarian investment strategy.",
+  "holdings": "Asset Allocation (as on 14-Nov-26): Equity 94.3%, Debt & Cash 5.7% (Large cap 52.2%, Mid cap 22.5%, Small cap 13.4%). Top Sectors: Financial Services (26.6%), Basic Materials (12%), Energy (10.6%), Health (10.3%), Consumer Cyclical (9.9%), Tech (7.8%), Utilities (6.6%), Consumer Defensive (5.6%), Industrial (4.6%), Communication (4.4%), Real Estate (1.7%). Top 5 Holdings (as on 30-Nov-26): HDFC Bank Ltd (6.6%), ICICI Bank Ltd (5.22%), Reliance Industries Ltd (5.1%), Biocon Ltd (3.05%), Indus Towers Ltd Ordinary Shares (2.54%).",
+  "taxation": null,
+  "expense_ratio": "0.87%",
+  "exit_load": "The exit load is 0.25% if redeemed in 0-30 Days, 0.1% if redeemed in 30-90 Days.",
+  "min_sip": "₹500",
+  "min_lumpsum": "₹5,000",
+  "lock_in_period": "No Lock-in",
+  "riskometer": "Very High Risk",
+  "benchmark": "BSE 500 PR INR",
+  "faqs": [
+    {
+      "question": "What is the current NAV of SBI Contra Fund Direct?",
+      "answer": "The NAV of the fund today is ₹429.20."
+    },
+    {
+      "question": "Who is the fund manager of SBI Contra Fund Direct?",
+      "answer": "The fund manager is Dinesh Balachandran."
+    },
+    {
+      "question": "What is the exit load of the fund?",
+      "answer": "The exit load is 0.25% if redeemed in 0-30 Days, 0.1% if redeemed in 30-90 Days."
+    },
+    {
+      "question": "What is the expense ratio of the fund?",
+      "answer": "The expense ratio is 0.87%."
+    },
+    {
+      "question": "What is the AUM of the fund?",
+      "answer": "The AUM of the fund is ₹48040 Cr."
+    },
+    {
+      "question": "What are the top holdings of SBI Contra Fund Direct?",
+      "answer": "The top 3 holdings of the fund are HDFC Bank Ltd(6.6%), ICICI Bank Ltd(5.22%), Reliance Industries Ltd(5.1%)."
+    }
+  ],
+  "source_url": "https://www.indmoney.com/mutual-funds/sbi-contra-fund-direct-growth",
+  "scraped_at": "2026-12-10",
+  "content_sha256": "0553a7e7b48932e1a0c0d533461aa1d87c304bf84fc6559478b39f2a6442ee4b"
+}

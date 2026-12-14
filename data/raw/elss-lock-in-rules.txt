@@ -1,0 +1,7 @@
+ELSS Mutual Fund Lock-in Period (Official SEBI/AMFI Guidelines)
+
+What is the ELSS lock-in period?
+ELSS (Equity Linked Savings Scheme) mutual funds have a mandatory statutory lock-in period of 3 years, which is the shortest lock-in period among Section 80C tax-saving investments.
+
+How does the 3-year lock-in work for lump-sum vs SIP investments?
+For lump-sum investments in an ELSS fund, the 3-year lock-in period begins from the date of unit allotment. For investments made via a Systematic Investment Plan (SIP), each individual SIP installment has its own separate 3-year lock-in period calculated from that installment's respective allotment date.

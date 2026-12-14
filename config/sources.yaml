@@ -1,0 +1,104 @@
+allowed_domains:
+  - www.indmoney.com
+  - indmoney.com
+  - www.amfiindia.com
+  - investor.sebi.gov.in
+  - www.camsonline.com
+  - mfs.kfintech.com
+
+schemes:
+  - scheme_id: icici-prudential-large-cap-fund-direct-plan-growth
+    scheme_name: ICICI Prudential Large Cap Fund Direct Plan Growth
+    amc_name: ICICI Prudential Mutual Fund
+    aliases:
+      - ICICI Prudential Large Cap
+      - ICICI Large Cap
+      - ICICI Pru Large Cap
+    url: https://www.indmoney.com/mutual-funds/icici-prudential-large-cap-fund-direct-plan-growth
+
+  - scheme_id: hdfc-small-cap-fund-direct-growth-option
+    scheme_name: HDFC Small Cap Fund Direct Growth Option
+    amc_name: HDFC Mutual Fund
+    aliases:
+      - HDFC Small Cap
+      - HDFC Small Cap Fund
+    url: https://www.indmoney.com/mutual-funds/hdfc-small-cap-fund-direct-growth-option
+
+  - scheme_id: nippon-india-small-cap-fund-direct-plan-growth-plan
+    scheme_name: Nippon India Small Cap Fund Direct Plan Growth Plan
+    amc_name: Nippon India Mutual Fund
+    aliases:
+      - Nippon Small Cap
+      - Nippon India Small Cap
+    url: https://www.indmoney.com/mutual-funds/nippon-india-small-cap-fund-direct-plan-growth-plan
+
+  - scheme_id: parag-parikh-flexi-cap-fund-direct-growth
+    scheme_name: Parag Parikh Flexi Cap Fund Direct Growth
+    amc_name: PPFAS Mutual Fund
+    aliases:
+      - Parag Parikh Flexi Cap
+      - PPFAS Flexi Cap
+      - PPFAS
+    url: https://www.indmoney.com/mutual-funds/parag-parikh-flexi-cap-fund-direct-growth
+
+  - scheme_id: nippon-india-multi-cap-fund-direct-plan-growth
+    scheme_name: Nippon India Multi Cap Fund Direct Plan Growth
+    amc_name: Nippon India Mutual Fund
+    aliases:
+      - Nippon Multi Cap
+      - Nippon India Multi Cap
+    url: https://www.indmoney.com/mutual-funds/nippon-india-multi-cap-fund-direct-plan-growth
+
+  - scheme_id: sbi-contra-fund-direct-growth
+    scheme_name: SBI Contra Fund Direct Growth
+    amc_name: SBI Mutual Fund
+    aliases:
+      - SBI Contra
+      - SBI Contra Fund
+    url: https://www.indmoney.com/mutual-funds/sbi-contra-fund-direct-growth
+
+  - scheme_id: kotak-large-mid-cap-fund-direct-growth
+    scheme_name: Kotak Large & Mid Cap Fund Direct Growth
+    amc_name: Kotak Mahindra Mutual Fund
+    aliases:
+      - Kotak Large Mid Cap
+      - Kotak Large & Midcap
+    url: https://www.indmoney.com/mutual-funds/kotak-large-mid-cap-fund-direct-growth
+
+  - scheme_id: bandhan-large-mid-cap-fund-direct-plan-growth
+    scheme_name: Bandhan Large & Mid Cap Fund Direct Plan Growth
+    amc_name: Bandhan Mutual Fund
+    aliases:
+      - Bandhan Large Mid Cap
+      - Bandhan Core Equity
+    url: https://www.indmoney.com/mutual-funds/bandhan-large-mid-cap-fund-direct-plan-growth
+
+  - scheme_id: axis-large-mid-cap-fund-direct-growth
+    scheme_name: Axis Large & Mid Cap Fund Direct Growth
+    amc_name: Axis Mutual Fund
+    aliases:
+      - Axis Large Mid Cap
+      - Axis Growth Opportunities
+    url: https://www.indmoney.com/mutual-funds/axis-large-mid-cap-fund-direct-growth
+
+  - scheme_id: axis-multicap-fund-direct-growth
+    scheme_name: Axis Multicap Fund Direct Growth
+    amc_name: Axis Mutual Fund
+    aliases:
+      - Axis Multicap
+      - Axis Multi Cap
+    url: https://www.indmoney.com/mutual-funds/axis-multicap-fund-direct-growth
+
+general_sources:
+  - doc_id: elss-lock-in-rules
+    topic: elss_lock_in
+    title: ELSS Mutual Fund Lock-in Period (Official SEBI/AMFI Rules)
+    url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+  - doc_id: capital-gains-statement-download
+    topic: capital_gains_statement
+    title: How to Download Capital-Gains & Consolidated Account Statements
+    url: https://www.camsonline.com/Investors/Statements/Capital-Gain&Capital-Loss-statement
+  - doc_id: sebi-investor-education
+    topic: investor_education
+    title: SEBI Investor Education Portal (Facts-Only Reference)
+    url: https://investor.sebi.gov.in/

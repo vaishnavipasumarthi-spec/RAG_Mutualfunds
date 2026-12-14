@@ -1,0 +1,56 @@
+{
+  "scheme_id": "nippon-india-multi-cap-fund-direct-plan-growth",
+  "scheme_name": "Nippon India Multi Cap Fund Direct Plan Growth",
+  "amc_name": "Nippon India Mutual Fund",
+  "aliases": [
+    "Nippon Multi Cap",
+    "Nippon India Multi Cap"
+  ],
+  "plan_type": "Direct - Growth",
+  "category": "Multi-Cap",
+  "aum": "₹52432 Cr",
+  "nav": "₹341.77 (as on 09 Dec 2026)",
+  "inception_date": "1 January, 2013",
+  "turnover": "28.05%",
+  "fund_manager": "Yatin Matta, Kinjal Desai, Sailesh Raj Bhan, Amber Singhania",
+  "about_fund": "Nippon India Multi Cap Fund, launched on March 28, 2005, is a multi-cap mutual fund that invests at least 25% of its assets in large-cap, mid-cap, and small-cap stocks. The remaining 25% is allocated to debt and money market instruments to ensure diversification and maintain liquidity. SEBI classifies stocks by their market capitalization, with large-cap stocks being the top 100, mid-cap stocks ranked 101st to 250th, and small-cap stocks falling beyond 250th. In addition to investing across multiple market caps, the Nippon India Multi Cap Fund also diversifies its portfolio by investing in various themes and sectors, providing investors with broad exposure. The fund is managed by Sailesh Raj Bhan. Currently, the fund maintains a strong focus on sectors such as Financials, Energy, Capital Goods, and Automobiles.",
+  "investment_objective": "The fund manager follows an opportunistic investment approach with risk optimization and a GARP (Growth at a reasonable price) strategy, picking businesses with strong fundamentals and valuations.",
+  "holdings": "Asset Allocation (as on 14-Nov-26): Equity 97.8%, Debt & Cash 2.2% (Large cap 43.5%, Mid cap 28.2%, Small cap 25.6%). Top Sectors: Financial Services (23.8%), Consumer Cyclical (22.2%), Industrial (17.9%), Health (10.1%), Utilities (6.8%), Consumer Defensive (5.9%), Basic Materials (5.4%), Tech (4.7%), Energy (2.1%), Communication (1.2%). Top 5 Holdings (as on 30-Nov-26): HDFC Bank Ltd (7.08%), Axis Bank Ltd (5.16%), Infosys Ltd (3.63%), Larsen & Toubro Ltd (1.84%), Bajaj Finance Ltd (1.81%).",
+  "taxation": "All equity mutual funds sold within 12 months are considered Short-term Capital Gain (STCG), and investments sold after 12 months are considered Long-term Capital Gain (LTCG): Long-term Capital Gain has exemption of up to ₹1,25,000 and then 12.5%; Short-term Capital Gain is taxed at 20%.",
+  "expense_ratio": "0.89%",
+  "exit_load": "The exit load is 1% if redeemed in 0-12 Months.",
+  "min_sip": "₹100",
+  "min_lumpsum": "₹100",
+  "lock_in_period": "No Lock-in",
+  "riskometer": "Very High Risk",
+  "benchmark": "Nifty 500 Multicap 50:25:25 TR INR",
+  "faqs": [
+    {
+      "question": "What is the current NAV of Nippon India Multi Cap Fund Direct?",
+      "answer": "The NAV of the fund today is ₹341.77."
+    },
+    {
+      "question": "Who is the fund manager of Nippon India Multi Cap Fund Direct?",
+      "answer": "The fund managers are Yatin Matta, Kinjal Desai, Sailesh Raj Bhan, Amber Singhania."
+    },
+    {
+      "question": "What is the exit load of the fund?",
+      "answer": "The exit load is 1% if redeemed in 0-12 Months."
+    },
+    {
+      "question": "What is the expense ratio of the fund?",
+      "answer": "The expense ratio is 0.89%."
+    },
+    {
+      "question": "What is the AUM of the fund?",
+      "answer": "The AUM of the fund is ₹52432 Cr."
+    },
+    {
+      "question": "What are the top holdings of Nippon India Multi Cap Fund Direct?",
+      "answer": "The top 3 holdings of the fund are HDFC Bank Ltd(7.08%), Axis Bank Ltd(5.16%), Infosys Ltd(3.63%)."
+    }
+  ],
+  "source_url": "https://www.indmoney.com/mutual-funds/nippon-india-multi-cap-fund-direct-plan-growth",
+  "scraped_at": "2026-12-10",
+  "content_sha256": "10e1e4a23bab909f8588f69e1725efcc3970a2a22564db1f9d632c4c2c497122"
+}

@@ -1,0 +1,57 @@
+{
+  "scheme_id": "icici-prudential-large-cap-fund-direct-plan-growth",
+  "scheme_name": "ICICI Prudential Large Cap Fund Direct Plan Growth",
+  "amc_name": "ICICI Prudential Mutual Fund",
+  "aliases": [
+    "ICICI Prudential Large Cap",
+    "ICICI Large Cap",
+    "ICICI Pru Large Cap"
+  ],
+  "plan_type": "Direct - Growth",
+  "category": "Large-Cap",
+  "aum": "₹83738 Cr",
+  "nav": "₹126.64 (as on 09 Dec 2026)",
+  "inception_date": "1 January, 2013",
+  "turnover": "17.15%",
+  "fund_manager": "Sankaran Naren, Vaibhav Dusad, Sharmila D’mello",
+  "about_fund": "ICICI Prudential Large Cap Fund Direct Plan Growth is an equity fund. This fund was started on 1 January, 2013. The fund is managed by Sankaran Naren, Vaibhav Dusad, Sharmila D’mello.",
+  "investment_objective": "To generate long term capital appreciation and income distribution to investors from a portfolio that is predominantly invested in equity and equity related securities of large cap companies. However, there can be no assurance or guarantee that the investment objective of the Scheme would be achieved.",
+  "holdings": "ICICI Prudential Large Cap Fund Direct has allocated its funds majorly in Cash Equivalent, Financial Services, Consumer Cyclical, Industrial, Basic Materials, Energy, Consumer Defensive, Government, Health, Communication, Tech, Utilities, Real Estate. Its top holdings are ICICI Bank Ltd, HDFC Bank Ltd, Reliance Industries Ltd, Axis Bank Ltd, Larsen & Toubro Ltd",
+  "taxation": "As it is a large-cap mutual fund the taxation is as follows: For short term (less than a year) capital gains will be taxed at 20% For long term (more than 1 year) capital gains will be taxed at 12.5% without indexation benefit Dividends will always be taxed at slab rate. Long term gains upto Rs 1 lakh are exempt capital gains tax.",
+  "expense_ratio": "1.01%",
+  "exit_load": "The exit load is 1% if redeemed in 0-1 Months.",
+  "min_sip": "₹100",
+  "min_lumpsum": "₹100",
+  "lock_in_period": "No Lock-in",
+  "riskometer": "Very High Risk",
+  "benchmark": "Nifty 100 TR INR",
+  "faqs": [
+    {
+      "question": "What is the current NAV of ICICI Prudential Large Cap Fund Direct?",
+      "answer": "The NAV of the fund today is ₹126.64. NAV or Net Asset Value is the per unit price of a mutual fund."
+    },
+    {
+      "question": "Who is the fund manager of ICICI Prudential Large Cap Fund Direct?",
+      "answer": "The fund managers are Sankaran Naren, Vaibhav Dusad, Sharmila D’mello."
+    },
+    {
+      "question": "What is the exit load of the fund?",
+      "answer": "The exit load is 1% if redeemed in 0-1 Months. Exit load is a fee levied for ‘exiting’ the fund earlier than a stipulated period, usually 1 year."
+    },
+    {
+      "question": "What is the expense ratio of the fund?",
+      "answer": "The expense ratio is 1.01%."
+    },
+    {
+      "question": "What is the AUM of the fund?",
+      "answer": "The AUM of the fund is ₹83738 Cr."
+    },
+    {
+      "question": "What are the top holdings of ICICI Prudential Large Cap Fund Direct?",
+      "answer": "The top 3 holdings of the fund are ICICI Bank Ltd(10.16%), HDFC Bank Ltd(9.96%), Reliance Industries Ltd(5.14%)"
+    }
+  ],
+  "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-large-cap-fund-direct-plan-growth",
+  "scraped_at": "2026-12-10",
+  "content_sha256": "797808f227e19dd57bd5ff96a176e25d5c486b85a395acc343fce650fd186456"
+}

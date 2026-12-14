@@ -1,0 +1,56 @@
+{
+  "scheme_id": "hdfc-small-cap-fund-direct-growth-option",
+  "scheme_name": "HDFC Small Cap Fund Direct Growth Option",
+  "amc_name": "HDFC Mutual Fund",
+  "aliases": [
+    "HDFC Small Cap",
+    "HDFC Small Cap Fund"
+  ],
+  "plan_type": "Direct - Growth",
+  "category": "Small-Cap",
+  "aum": "₹40826 Cr",
+  "nav": "₹157.90 (as on 09 Dec 2026)",
+  "inception_date": "1 January, 2013",
+  "turnover": "8.12%",
+  "fund_manager": "Bhagyesh Kagalkar, Gopal Agrawal, Chirag Setalvad, Harish Bihani",
+  "about_fund": "HDFC Small Cap Fund is a small-cap mutual fund. As per SEBI’s classification, small-cap funds are required to invest at least 65% of their assets in small-cap companies, those ranked 251st and below by market capitalization. The fund uses the BSE 250 Small Cap TRI as its benchmark, which helps measure its performance against a broad universe of similar small-cap stocks. The fund has a strong presence in sectors like Healthcare, Technology, Financials, Automobiles, and Infrastructure. HDFC Small Cap Mutual Fund focuses on selecting fundamentally sound businesses with reasonable valuations, aiming to manage risk effectively.",
+  "investment_objective": null,
+  "holdings": "Asset Allocation (as on 14-Nov-26): Equity 91.1%, Debt & Cash 8.9% (Small cap 73.8%, Mid cap 9.3%, Large cap 7.5%). Top Sectors: Industrial (24.5%), Consumer Cyclical (22.7%), Financial Services (14.3%), Health (13.5%), Tech (10.8%), Basic Materials (7.9%), Consumer Defensive (4.4%), Communication (1.8%). Top 5 Holdings (as on 30-Nov-26): Firstsource Solutions Ltd (4%), Aster DM Quality Care Ltd Ordinary Shares (3.7%), Gabriel India Ltd (3.41%), Bank of Baroda (3.25%), eClerx Services Ltd (2.42%).",
+  "taxation": null,
+  "expense_ratio": "0.80%",
+  "exit_load": "The exit load is 1% if redeemed in 0-1 Years.",
+  "min_sip": "₹100",
+  "min_lumpsum": "₹100",
+  "lock_in_period": "No Lock-in",
+  "riskometer": "Very High Risk",
+  "benchmark": "BSE 250 SmallCap TR INR",
+  "faqs": [
+    {
+      "question": "What is the current NAV of HDFC Small Cap Fund Direct?",
+      "answer": "The NAV of the fund today is ₹157.90."
+    },
+    {
+      "question": "Who is the fund manager of HDFC Small Cap Fund Direct?",
+      "answer": "The fund managers are Bhagyesh Kagalkar, Gopal Agrawal, Chirag Setalvad, Harish Bihani."
+    },
+    {
+      "question": "What is the exit load of the fund?",
+      "answer": "The exit load is 1% if redeemed in 0-1 Years."
+    },
+    {
+      "question": "What is the expense ratio of the fund?",
+      "answer": "The expense ratio is 0.80%."
+    },
+    {
+      "question": "What is the AUM of the fund?",
+      "answer": "The AUM of the fund is ₹40826 Cr."
+    },
+    {
+      "question": "What are the top holdings of HDFC Small Cap Fund Direct?",
+      "answer": "The top 3 holdings of the fund are Firstsource Solutions Ltd(4%), Aster DM Quality Care Ltd Ordinary Shares(3.7%), Gabriel India Ltd(3.41%)."
+    }
+  ],
+  "source_url": "https://www.indmoney.com/mutual-funds/hdfc-small-cap-fund-direct-growth-option",
+  "scraped_at": "2026-12-10",
+  "content_sha256": "4389a200228bcc66c7be1a546e9e0dfcad6b23fc8c7a13934430e58f250c4b58"
+}
