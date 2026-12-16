@@ -104,7 +104,7 @@
     "query": "What is the NAV of SBI Contra Fund?",
     "expected_intent": "FACTUAL_SCHEME",
     "expected_scheme_id": "sbi-contra-fund-direct-growth",
-    "expected_substrings": ["429.20"],
+    "expected_substrings": ["₹"],
     "expected_url_domain": "www.indmoney.com"
   },
   {
@@ -149,7 +149,7 @@
     "query": "What is the NAV of Axis Large Mid Cap?",
     "expected_intent": "FACTUAL_SCHEME",
     "expected_scheme_id": "axis-large-mid-cap-fund-direct-growth",
-    "expected_substrings": ["41.10"],
+    "expected_substrings": ["₹"],
     "expected_url_domain": "www.indmoney.com"
   },
   {

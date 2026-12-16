@@ -1,7 +1,7 @@
 """Configuration settings for the Mutual Fund Facts-Only RAG project."""
 
 from pathlib import Path
-from typing import List
+from typing import List, Optional
 from pydantic import BaseModel, Field
 import yaml
 
@@ -21,6 +21,7 @@ class SchemeSourceConfig(BaseModel):
     scheme_id: str
     scheme_name: str
     amc_name: str
+    amfi_scheme_code: Optional[str] = None
     aliases: List[str] = Field(default_factory=list)
     url: str
 

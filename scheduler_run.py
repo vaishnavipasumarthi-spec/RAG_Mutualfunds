@@ -47,6 +47,7 @@ def main(argv: List[str] | None = None) -> int:
     print(f"Status             : {report.status}")
     print(f"Last run (UTC)     : {report.last_run_at}")
     print(f"Schemes updated    : {report.schemes_updated}")
+    print(f"AMFI NAVs updated  : {report.amfi_navs_updated}")
     print(f"General docs       : {report.general_updated}")
     print(f"Chunks indexed     : {report.chunks_indexed}")
     print(f"Live fetched       : {len(report.live_fetched)}")

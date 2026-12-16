@@ -117,13 +117,18 @@ def _split_text_windows(text: str, max_chars: int = 800, overlap: int = 120) -> 
 
     windows: List[str] = []
     start = 0
-    step = max(1, max_chars - overlap)
     while start < len(cleaned):
         end = min(len(cleaned), start + max_chars)
+        if end < len(cleaned):
+            space_idx = cleaned.rfind(" ", start, end)
+            if space_idx > start + max_chars // 2:
+                end = space_idx
         windows.append(cleaned[start:end].strip())
-        if end == len(cleaned):
+        if end >= len(cleaned):
             break
-        start += step
+        next_start = max(start + 1, end - overlap)
+        space_after = cleaned.find(" ", next_start)
+        start = space_after + 1 if space_after != -1 and space_after < end else next_start
     return windows
 
 

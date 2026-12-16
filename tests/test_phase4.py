@@ -73,9 +73,11 @@ def test_phase4_chat_endpoints_and_zero_pii_logging(caplog) -> None:
 def test_phase4_streamlit_ui_renders_and_handles_click(monkeypatch) -> None:
     from streamlit.testing.v1 import AppTest
     from phase3.synthesizer import GroqSynthesizer
+    import phase4.ui as ui_mod
 
-    # Keep AppTest fast inside sandbox by disabling external Groq HTTP calls
+    # Keep AppTest fast inside sandbox by disabling external Groq and live refresh calls
     monkeypatch.setattr(GroqSynthesizer, "_get_client", lambda self: None)
+    monkeypatch.setattr(ui_mod, "ensure_fresh_daily_data", lambda prefer_live=True: None)
 
     at = AppTest.from_file("app.py", default_timeout=15)
     at.run()

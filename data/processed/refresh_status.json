@@ -1,8 +1,9 @@
 {
-  "last_run_at": "2026-12-14T12:42:45Z",
+  "last_run_at": "2026-12-16T20:04:29Z",
   "status": "ok",
   "prefer_live": false,
   "schemes_updated": 10,
+  "amfi_navs_updated": 10,
   "general_updated": 3,
   "chunks_indexed": 242,
   "live_fetched": [],

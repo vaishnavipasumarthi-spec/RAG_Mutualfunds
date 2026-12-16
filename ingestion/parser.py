@@ -281,7 +281,7 @@ def parse_general_document(
         doc_id=config.doc_id,
         topic=config.topic,
         title=config.title,
-        summary_text=sanitized.clean_text[:6000],
+        summary_text=sanitized.clean_text[:20000],
         faq_pairs=sanitized.faq_pairs,
         source_url=fetched.url,
         scraped_at=fetched.scraped_at,

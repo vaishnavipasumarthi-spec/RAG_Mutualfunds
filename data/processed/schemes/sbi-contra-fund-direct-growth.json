@@ -9,7 +9,7 @@
   "plan_type": "Direct - Growth",
   "category": "Contra",
   "aum": "₹48040 Cr",
-  "nav": "₹429.20 (as on 09 Dec 2026)",
+  "nav": "₹425.84 (as on 15 Dec 2026)",
   "inception_date": "1 January, 2013",
   "turnover": "35.67%",
   "fund_manager": "Dinesh Balachandran",
@@ -27,7 +27,7 @@
   "faqs": [
     {
       "question": "What is the current NAV of SBI Contra Fund Direct?",
-      "answer": "The NAV of the fund today is ₹429.20."
+      "answer": "The latest NAV of the fund as on 15 Dec 2026 is ₹425.84."
     },
     {
       "question": "Who is the fund manager of SBI Contra Fund Direct?",
@@ -51,6 +51,6 @@
     }
   ],
   "source_url": "https://www.indmoney.com/mutual-funds/sbi-contra-fund-direct-growth",
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-16",
   "content_sha256": "0553a7e7b48932e1a0c0d533461aa1d87c304bf84fc6559478b39f2a6442ee4b"
 }

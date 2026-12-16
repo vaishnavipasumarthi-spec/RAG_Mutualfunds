@@ -17,7 +17,7 @@ if str(PROJECT_ROOT) not in sys.path:
 from phase2.retriever import HybridRetriever
 from phase2.run import ensure_phase2_index
 from phase3.pipeline import ChatResponse, MutualFundFAQPipeline
-from scheduler.daily_refresh import load_refresh_status, run_daily_refresh
+from scheduler.daily_refresh import ensure_fresh_daily_data, load_refresh_status, run_daily_refresh
 
 
 EXAMPLE_QUESTIONS: List[str] = [
@@ -48,6 +48,7 @@ def _sync_streamlit_secrets() -> None:
 @st.cache_resource
 def _get_pipeline() -> MutualFundFAQPipeline:
     _sync_streamlit_secrets()
+    ensure_fresh_daily_data(prefer_live=True)
     exact_store, vector_store = ensure_phase2_index()
     retriever = HybridRetriever(exact_store=exact_store, vector_store=vector_store)
     return MutualFundFAQPipeline(retriever=retriever)
@@ -91,7 +92,7 @@ def _render_sidebar(pipeline: MutualFundFAQPipeline) -> None:
             st.markdown("- **Last Refresh:** Not yet run")
 
         if st.button("Refresh Data Now", use_container_width=True):
-            run_daily_refresh(prefer_live=False)
+            run_daily_refresh(prefer_live=True)
             _get_pipeline.clear()
             st.rerun()
 

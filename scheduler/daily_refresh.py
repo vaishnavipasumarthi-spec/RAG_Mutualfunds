@@ -1,4 +1,4 @@
-"""Daily data refresh job and scheduler for Phase 1 scraping + Phase 2 re-indexing."""
+"""Daily data refresh job and scheduler for Phase 1 scraping + AMFI NAVs + Phase 2 re-indexing."""
 
 from __future__ import annotations
 
@@ -17,6 +17,12 @@ from config.settings import (
     RAW_DATA_DIR,
     ensure_data_dirs,
     load_sources_registry,
+)
+from ingestion.amfi_nav import (
+    AMFINavEntry,
+    apply_amfi_nav_to_record,
+    fetch_amfi_navs,
+    parse_amfi_navall,
 )
 from ingestion.fetcher import (
     AntiBotChallengeError,
@@ -51,6 +57,7 @@ class RefreshReport(BaseModel):
     status: str
     prefer_live: bool
     schemes_updated: int
+    amfi_navs_updated: int = 0
     general_updated: int
     chunks_indexed: int
     live_fetched: List[str] = Field(default_factory=list)
@@ -66,8 +73,9 @@ def run_daily_refresh(
     vector_dir: Path = DEFAULT_VECTOR_DIR,
     status_path: Optional[Path] = None,
     fetch_fn: Callable[..., FetchedDocument] = fetch_url,
+    amfi_fetch_fn: Optional[Callable[..., Dict[str, AMFINavEntry]]] = fetch_amfi_navs,
 ) -> RefreshReport:
-    """Refresh Phase 1 data (live with snapshot fallback) and rebuild Phase 2 index."""
+    """Refresh Phase 1 data (live AMFI NAVs + snapshots) and rebuild Phase 2 index."""
     ensure_data_dirs()
     registry = load_sources_registry()
     settings = AppSettings()
@@ -78,9 +86,40 @@ def run_daily_refresh(
     snapshot_fallbacks: List[str] = []
     failed: Dict[str, str] = {}
 
+    amfi_entries: Dict[str, AMFINavEntry] = {}
+    if prefer_live and amfi_fetch_fn is not None:
+        try:
+            amfi_entries = amfi_fetch_fn(
+                registry.allowed_domains,
+                settings=settings,
+                raw_dir=raw_dir,
+            )
+            if amfi_entries:
+                live_fetched.append("amfi_navall")
+        except Exception:
+            amfi_entries = {}
+
+    if not amfi_entries:
+        cached_amfi = raw_dir / "amfi_navall.txt"
+        if cached_amfi.exists():
+            mtime_date = datetime.fromtimestamp(
+                cached_amfi.stat().st_mtime, tz=timezone.utc
+            ).strftime("%Y-%m-%d")
+            amfi_entries = parse_amfi_navall(
+                cached_amfi.read_text(encoding="utf-8", errors="replace"),
+                scraped_at=mtime_date,
+            )
+
     def acquire(doc_id: str, url: str) -> Optional[FetchedDocument]:
         txt_snapshot = raw_dir / f"{doc_id}.txt"
         html_snapshot = raw_dir / f"{doc_id}.html"
+        # Broad directory/SPA general pages keep their concise curated .txt snapshots
+        if txt_snapshot.exists() and doc_id in {
+            "elss-lock-in-rules",
+            "capital-gains-statement-download",
+        }:
+            snapshot_fallbacks.append(doc_id)
+            return load_local_snapshot(doc_id, url, registry.allowed_domains, raw_dir=raw_dir)
         if prefer_live:
             try:
                 doc = fetch_fn(
@@ -99,7 +138,6 @@ def run_daily_refresh(
                 time.sleep(0.2)
                 return doc
             except (AntiBotChallengeError, Exception) as exc:
-                # Preserve existing verified local snapshot if live fetch is blocked/unavailable
                 fallback = load_local_snapshot(
                     doc_id,
                     url,
@@ -124,12 +162,17 @@ def run_daily_refresh(
         failed[doc_id] = f"Missing local snapshot for {doc_id}"
         return None
 
+    amfi_navs_updated = 0
     for scheme_cfg in registry.schemes:
         doc = acquire(scheme_cfg.scheme_id, scheme_cfg.url)
         if doc is None:
             continue
         sanitized = sanitize_html(doc.html)
-        schemes.append(parse_scheme_document(scheme_cfg, doc, sanitized))
+        record = parse_scheme_document(scheme_cfg, doc, sanitized)
+        if scheme_cfg.amfi_scheme_code and scheme_cfg.amfi_scheme_code in amfi_entries:
+            record = apply_amfi_nav_to_record(record, amfi_entries[scheme_cfg.amfi_scheme_code])
+            amfi_navs_updated += 1
+        schemes.append(record)
 
     for gen_cfg in registry.general_sources:
         doc = acquire(gen_cfg.doc_id, gen_cfg.url)
@@ -152,6 +195,7 @@ def run_daily_refresh(
         status=overall_status,
         prefer_live=prefer_live,
         schemes_updated=len(schemes),
+        amfi_navs_updated=amfi_navs_updated,
         general_updated=len(general_faqs),
         chunks_indexed=len(chunks),
         live_fetched=live_fetched,
@@ -172,6 +216,25 @@ def load_refresh_status(status_path: Path = DEFAULT_REFRESH_STATUS_PATH) -> Opti
     try:
         return json.loads(status_path.read_text(encoding="utf-8"))
     except json.JSONDecodeError:
+        return None
+
+
+def ensure_fresh_daily_data(
+    status_path: Path = DEFAULT_REFRESH_STATUS_PATH,
+    prefer_live: bool = True,
+) -> Optional[RefreshReport]:
+    """Automatically run a daily refresh if no refresh has succeeded for today's UTC date."""
+    today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    status = load_refresh_status(status_path)
+    if (
+        status
+        and str(status.get("last_run_at", "")).startswith(today_utc)
+        and int(status.get("amfi_navs_updated", 0)) >= 10
+    ):
+        return None
+    try:
+        return run_daily_refresh(prefer_live=prefer_live, status_path=status_path)
+    except Exception:
         return None
 
 
@@ -207,7 +270,8 @@ def run_daily_daemon(
         runs += 1
         print(
             f"[{report.last_run_at}] Refresh status={report.status} "
-            f"schemes={report.schemes_updated} chunks={report.chunks_indexed}"
+            f"schemes={report.schemes_updated} amfi_navs={report.amfi_navs_updated} "
+            f"chunks={report.chunks_indexed}"
         )
         if max_runs is not None and runs >= max_runs:
             return 0
@@ -221,7 +285,8 @@ def run_daily_daemon(
         runs += 1
         print(
             f"[{report.last_run_at}] Refresh status={report.status} "
-            f"schemes={report.schemes_updated} chunks={report.chunks_indexed}"
+            f"schemes={report.schemes_updated} amfi_navs={report.amfi_navs_updated} "
+            f"chunks={report.chunks_indexed}"
         )
         if max_runs is not None and runs >= max_runs:
             break

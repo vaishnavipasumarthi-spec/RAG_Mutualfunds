@@ -9,7 +9,7 @@
   "plan_type": "Direct - Growth",
   "category": "Large & Mid-Cap",
   "aum": "₹30785 Cr",
-  "nav": "₹425.46 (as on 09 Dec 2026)",
+  "nav": "₹423.40 (as on 16 Dec 2026)",
   "inception_date": "1 January, 2013",
   "turnover": "27.77%",
   "fund_manager": "Harsha Upadhyaya",
@@ -27,7 +27,7 @@
   "faqs": [
     {
       "question": "What is the current NAV of Kotak Large & Mid Cap Direct Fund?",
-      "answer": "The NAV of the fund today is ₹425.46."
+      "answer": "The latest NAV of the fund as on 16 Dec 2026 is ₹423.40."
     },
     {
       "question": "Who is the fund manager of Kotak Large & Mid Cap Direct Fund?",
@@ -51,6 +51,6 @@
     }
   ],
   "source_url": "https://www.indmoney.com/mutual-funds/kotak-large-mid-cap-fund-direct-growth",
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-16",
   "content_sha256": "56b1f9ab532fa7a7b5638e49f919dd548931b7fc8ad9c766cca2ee35ab0bf8f8"
 }

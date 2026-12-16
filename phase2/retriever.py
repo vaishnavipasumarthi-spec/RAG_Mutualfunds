@@ -106,12 +106,16 @@ class HybridRetriever:
                     collected_chunks.setdefault(chunk.chunk_id, chunk)
         else:
             # General / procedural FAQ query (e.g., ELSS lock-in, capital-gains statement)
+            # Rank by vector similarity within the matched general topic first so long pages
+            # surface the exact relevant section (e.g., ELSS inside AMFI's categorization page).
             if topic_hint:
-                for chunk in self.exact_store.get_chunks(
+                for chunk, _score in self.vector_store.search(
+                    query=query,
+                    top_k=top_k,
                     source_type="general",
                     topic=topic_hint,
-                )[:top_k]:
-                    collected_chunks[chunk.chunk_id] = chunk
+                ):
+                    collected_chunks.setdefault(chunk.chunk_id, chunk)
 
             for chunk, _score in self.vector_store.search(
                 query=query,
@@ -119,6 +123,13 @@ class HybridRetriever:
                 source_type="general",
             ):
                 collected_chunks.setdefault(chunk.chunk_id, chunk)
+
+            if topic_hint and len(collected_chunks) < top_k:
+                for chunk in self.exact_store.get_chunks(
+                    source_type="general",
+                    topic=topic_hint,
+                )[:top_k]:
+                    collected_chunks.setdefault(chunk.chunk_id, chunk)
 
             # Fallback across all chunks only if no general chunks matched
             if not collected_chunks:

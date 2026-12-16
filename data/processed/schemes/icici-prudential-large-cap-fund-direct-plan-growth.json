@@ -10,7 +10,7 @@
   "plan_type": "Direct - Growth",
   "category": "Large-Cap",
   "aum": "₹83738 Cr",
-  "nav": "₹126.64 (as on 09 Dec 2026)",
+  "nav": "₹126.21 (as on 16 Dec 2026)",
   "inception_date": "1 January, 2013",
   "turnover": "17.15%",
   "fund_manager": "Sankaran Naren, Vaibhav Dusad, Sharmila D’mello",
@@ -28,7 +28,7 @@
   "faqs": [
     {
       "question": "What is the current NAV of ICICI Prudential Large Cap Fund Direct?",
-      "answer": "The NAV of the fund today is ₹126.64. NAV or Net Asset Value is the per unit price of a mutual fund."
+      "answer": "The latest NAV of the fund as on 16 Dec 2026 is ₹126.21."
     },
     {
       "question": "Who is the fund manager of ICICI Prudential Large Cap Fund Direct?",
@@ -52,6 +52,6 @@
     }
   ],
   "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-large-cap-fund-direct-plan-growth",
-  "scraped_at": "2026-12-10",
+  "scraped_at": "2026-12-16",
   "content_sha256": "797808f227e19dd57bd5ff96a176e25d5c486b85a395acc343fce650fd186456"
 }

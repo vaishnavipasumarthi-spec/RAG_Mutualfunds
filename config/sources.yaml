@@ -2,6 +2,7 @@ allowed_domains:
   - www.indmoney.com
   - indmoney.com
   - www.amfiindia.com
+  - portal.amfiindia.com
   - investor.sebi.gov.in
   - www.camsonline.com
   - mfs.kfintech.com
@@ -10,6 +11,7 @@ schemes:
   - scheme_id: icici-prudential-large-cap-fund-direct-plan-growth
     scheme_name: ICICI Prudential Large Cap Fund Direct Plan Growth
     amc_name: ICICI Prudential Mutual Fund
+    amfi_scheme_code: "120586"
     aliases:
       - ICICI Prudential Large Cap
       - ICICI Large Cap
@@ -19,6 +21,7 @@ schemes:
   - scheme_id: hdfc-small-cap-fund-direct-growth-option
     scheme_name: HDFC Small Cap Fund Direct Growth Option
     amc_name: HDFC Mutual Fund
+    amfi_scheme_code: "130503"
     aliases:
       - HDFC Small Cap
       - HDFC Small Cap Fund
@@ -27,6 +30,7 @@ schemes:
   - scheme_id: nippon-india-small-cap-fund-direct-plan-growth-plan
     scheme_name: Nippon India Small Cap Fund Direct Plan Growth Plan
     amc_name: Nippon India Mutual Fund
+    amfi_scheme_code: "118778"
     aliases:
       - Nippon Small Cap
       - Nippon India Small Cap
@@ -35,6 +39,7 @@ schemes:
   - scheme_id: parag-parikh-flexi-cap-fund-direct-growth
     scheme_name: Parag Parikh Flexi Cap Fund Direct Growth
     amc_name: PPFAS Mutual Fund
+    amfi_scheme_code: "122639"
     aliases:
       - Parag Parikh Flexi Cap
       - PPFAS Flexi Cap
@@ -44,6 +49,7 @@ schemes:
   - scheme_id: nippon-india-multi-cap-fund-direct-plan-growth
     scheme_name: Nippon India Multi Cap Fund Direct Plan Growth
     amc_name: Nippon India Mutual Fund
+    amfi_scheme_code: "118650"
     aliases:
       - Nippon Multi Cap
       - Nippon India Multi Cap
@@ -52,6 +58,7 @@ schemes:
   - scheme_id: sbi-contra-fund-direct-growth
     scheme_name: SBI Contra Fund Direct Growth
     amc_name: SBI Mutual Fund
+    amfi_scheme_code: "119835"
     aliases:
       - SBI Contra
       - SBI Contra Fund
@@ -60,6 +67,7 @@ schemes:
   - scheme_id: kotak-large-mid-cap-fund-direct-growth
     scheme_name: Kotak Large & Mid Cap Fund Direct Growth
     amc_name: Kotak Mahindra Mutual Fund
+    amfi_scheme_code: "120158"
     aliases:
       - Kotak Large Mid Cap
       - Kotak Large & Midcap
@@ -68,6 +76,7 @@ schemes:
   - scheme_id: bandhan-large-mid-cap-fund-direct-plan-growth
     scheme_name: Bandhan Large & Mid Cap Fund Direct Plan Growth
     amc_name: Bandhan Mutual Fund
+    amfi_scheme_code: "118419"
     aliases:
       - Bandhan Large Mid Cap
       - Bandhan Core Equity
@@ -76,6 +85,7 @@ schemes:
   - scheme_id: axis-large-mid-cap-fund-direct-growth
     scheme_name: Axis Large & Mid Cap Fund Direct Growth
     amc_name: Axis Mutual Fund
+    amfi_scheme_code: "145110"
     aliases:
       - Axis Large Mid Cap
       - Axis Growth Opportunities
@@ -84,6 +94,7 @@ schemes:
   - scheme_id: axis-multicap-fund-direct-growth
     scheme_name: Axis Multicap Fund Direct Growth
     amc_name: Axis Mutual Fund
+    amfi_scheme_code: "149383"
     aliases:
       - Axis Multicap
       - Axis Multi Cap

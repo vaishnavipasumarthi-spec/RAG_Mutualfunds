@@ -5,7 +5,8 @@ import json
 from pathlib import Path
 import shutil
 
-from config.settings import RAW_DATA_DIR
+from config.settings import RAW_DATA_DIR, load_sources_registry
+from ingestion.amfi_nav import parse_amfi_navall
 from ingestion.fetcher import AntiBotChallengeError
 from phase2.store import ExactSchemeStore
 from scheduler.daily_refresh import (
@@ -61,3 +62,43 @@ def test_daily_refresh_preserves_snapshots_when_live_blocked(tmp_path: Path) -> 
     assert len(store.list_schemes()) == 10
     assert (processed_dir / "schemes" / "axis-multicap-fund-direct-growth.json").exists()
     assert json.loads((processed_dir / "schemes.json").read_text(encoding="utf-8"))
+
+
+def test_amfi_nav_parser_and_overlay(tmp_path: Path) -> None:
+    sample_navall = "\n".join(
+        [
+            "Scheme Code;ISIN Div Payout/ ISIN Growth;ISIN Div Reinvestment;Scheme Name;Plan;Option;Net Asset Value;Date",
+            "120586;INF109K016L0;-;ICICI Prudential Large Cap Fund;Direct Plan;Growth;126.21;16-Dec-2026",
+            "149383;INF846K013E0;-;Axis Multicap Fund;Direct Plan;Growth Option;22.39;16-Dec-2026",
+        ]
+    )
+    entries = parse_amfi_navall(sample_navall, scraped_at="2026-12-17")
+    assert entries["120586"].formatted_nav == "₹126.21 (as on 16 Dec 2026)"
+    assert entries["149383"].formatted_nav == "₹22.39 (as on 16 Dec 2026)"
+
+    raw_dir = tmp_path / "raw"
+    processed_dir = tmp_path / "processed"
+    db_path = tmp_path / "index.db"
+    vec_dir = tmp_path / "vector_db"
+    status_path = processed_dir / "refresh_status.json"
+    shutil.copytree(RAW_DATA_DIR, raw_dir)
+
+    def blocked_fetch(doc_id, url, allowed_domains, **kwargs):
+        raise AntiBotChallengeError(f"Blocked at {url}")
+
+    report = run_daily_refresh(
+        prefer_live=True,
+        raw_dir=raw_dir,
+        processed_dir=processed_dir,
+        index_db_path=db_path,
+        vector_dir=vec_dir,
+        status_path=status_path,
+        fetch_fn=blocked_fetch,
+        amfi_fetch_fn=lambda *args, **kwargs: entries,
+    )
+    assert report.amfi_navs_updated == 2
+    store = ExactSchemeStore(db_path=db_path)
+    icici = store.get_scheme("icici-prudential-large-cap-fund-direct-plan-growth")
+    assert icici is not None
+    assert icici.nav == "₹126.21 (as on 16 Dec 2026)"
+    assert icici.scraped_at == "2026-12-17"
