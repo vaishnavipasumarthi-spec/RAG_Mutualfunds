@@ -30,11 +30,23 @@ def evaluate_case(
     if resp.intent != case["expected_intent"]:
         failures.append(f"intent={resp.intent} != expected={case['expected_intent']}")
 
+    expected_scheme_ids = case.get("expected_scheme_ids")
     expected_scheme = case.get("expected_scheme_id")
-    if expected_scheme is not None and resp.matched_scheme_id != expected_scheme:
-        failures.append(
-            f"matched_scheme_id={resp.matched_scheme_id} != expected={expected_scheme}"
-        )
+    if expected_scheme_ids is not None:
+        if resp.matched_scheme_ids != expected_scheme_ids:
+            failures.append(
+                f"matched_scheme_ids={resp.matched_scheme_ids} != expected={expected_scheme_ids}"
+            )
+    elif expected_scheme is not None:
+        if case["expected_intent"] == "FACTUAL_SCHEME":
+            if resp.matched_scheme_id != expected_scheme:
+                failures.append(
+                    f"matched_scheme_id={resp.matched_scheme_id} != expected={expected_scheme}"
+                )
+        elif expected_scheme not in (resp.matched_scheme_ids or [resp.matched_scheme_id]):
+            failures.append(
+                f"expected scheme '{expected_scheme}' not in matched={resp.matched_scheme_ids}"
+            )
 
     if resp.sentence_count > 3:
         failures.append(f"sentence_count={resp.sentence_count} > 3")

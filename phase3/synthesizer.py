@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import os
-from typing import Any, Optional
+from typing import Any, List, Optional
 from dotenv import load_dotenv
 from pydantic import BaseModel
 
@@ -26,7 +26,8 @@ SYSTEM_PROMPT = (
     "2. Never compute, estimate, or compare returns or historical performance.\n"
     "3. Keep your answer to AT MOST 3 concise sentences.\n"
     "4. Do NOT include any URLs or links in your answer text (the system attaches the verified source link).\n"
-    "5. If the requested fact is not present in the provided context, state clearly that it is unavailable in the retrieved facts."
+    "5. If the requested fact is not present in the provided context, state clearly that it is unavailable in the retrieved facts.\n"
+    "6. If multiple matched schemes are listed in the context, state the requested factual value for EACH matched scheme clearly by its scheme name within the 3-sentence limit."
 )
 
 
@@ -41,23 +42,40 @@ class SynthesisResult(BaseModel):
 
 def _build_context_block(evidence: RetrievedEvidence) -> str:
     """Format retrieved chunks and canonical attributes into a concise grounding prompt."""
-    lines = []
-    if evidence.scheme_records:
-        rec = evidence.scheme_records[0]
-        lines.append(f"Scheme Name: {rec.scheme_name}")
+    lines: List[str] = []
+    if len(evidence.scheme_records) == 1:
+        lines.append(f"Matched Scheme: {evidence.scheme_records[0].scheme_name}")
+    elif len(evidence.scheme_records) > 1:
+        names = "; ".join(r.scheme_name for r in evidence.scheme_records)
+        lines.append(
+            f"Matched Schemes ({len(evidence.scheme_records)} - report facts for ALL of them): {names}"
+        )
+
     for idx, chunk in enumerate(evidence.chunks, start=1):
-        lines.append(f"[Fact {idx} | topic={chunk.topic}] {chunk.text}")
+        scheme_tag = f" | scheme={chunk.scheme_name}" if chunk.scheme_name else ""
+        lines.append(f"[Fact {idx}{scheme_tag} | topic={chunk.topic}] {chunk.text}")
     return "\n".join(lines)
 
 
-def _deterministic_fallback(evidence: RetrievedEvidence) -> str:
+def deterministic_fallback(evidence: RetrievedEvidence) -> str:
     """Build a concise <=3 sentence factual answer directly from top retrieved chunks."""
     if not evidence.chunks:
         return "The requested factual details are not available in the indexed sources."
 
+    if len(evidence.scheme_records) > 1:
+        per_scheme_texts: List[str] = []
+        for rec in evidence.scheme_records[:3]:
+            chunk_for_scheme = next(
+                (c.text.strip() for c in evidence.chunks if c.scheme_id == rec.scheme_id and c.text.strip()),
+                None,
+            )
+            if chunk_for_scheme:
+                per_scheme_texts.append(chunk_for_scheme)
+        if per_scheme_texts:
+            return " ".join(per_scheme_texts)[:700].strip()
+
     selected = [chunk.text.strip() for chunk in evidence.chunks[:2] if chunk.text.strip()]
     joined = " ".join(selected)
-    # Keep concise while preserving exact numbers
     return joined[:500].strip()
 
 
@@ -96,23 +114,37 @@ class GroqSynthesizer:
         client = self._get_client()
         if client is None:
             return SynthesisResult(
-                draft_text=_deterministic_fallback(evidence),
+                draft_text=deterministic_fallback(evidence),
                 used_groq=False,
                 model_name="deterministic-fallback",
             )
 
         context_block = _build_context_block(evidence)
+        if len(evidence.scheme_records) > 1:
+            scheme_names = ", ".join(r.scheme_name for r in evidence.scheme_records)
+            instruction = (
+                f"Multiple indexed schemes match this question ({scheme_names}). "
+                "Provide the requested factual value for EACH matched scheme by name within "
+                "at most 3 concise sentences total (use 1 sentence per scheme, do not omit any "
+                "matched scheme, no URLs, no advice, no return comparisons):"
+            )
+        else:
+            instruction = (
+                "Answer in at most 3 concise sentences using only the facts above "
+                "(no URLs, no advice, no returns):"
+            )
+
         user_prompt = (
             f"Factual Context:\n{context_block}\n\n"
             f"User Question: {query}\n\n"
-            "Answer in at most 3 concise sentences using only the facts above (no URLs, no advice, no returns):"
+            f"{instruction}"
         )
 
         try:
             completion = client.chat.completions.create(
                 model=self.model,
                 temperature=0.0,
-                max_tokens=220,
+                max_tokens=240,
                 messages=[
                     {"role": "system", "content": SYSTEM_PROMPT},
                     {"role": "user", "content": user_prompt},
@@ -121,7 +153,7 @@ class GroqSynthesizer:
             content = (completion.choices[0].message.content or "").strip()
             if not content:
                 return SynthesisResult(
-                    draft_text=_deterministic_fallback(evidence),
+                    draft_text=deterministic_fallback(evidence),
                     used_groq=False,
                     model_name="deterministic-fallback",
                     api_calls_made=1,
@@ -134,7 +166,7 @@ class GroqSynthesizer:
             )
         except Exception:
             return SynthesisResult(
-                draft_text=_deterministic_fallback(evidence),
+                draft_text=deterministic_fallback(evidence),
                 used_groq=False,
                 model_name="deterministic-fallback",
                 api_calls_made=1,

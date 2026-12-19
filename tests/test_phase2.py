@@ -175,3 +175,41 @@ def test_ensure_phase2_index_auto_bootstraps_empty_store(tmp_path: Path) -> None
     exact, vec = ensure_phase2_index(exact_store=empty_exact, vector_store=empty_vec)
     assert len(exact.list_schemes()) == 10
     assert len(vec._chunks) > 200
+
+
+def test_multi_scheme_amc_resolution_and_balanced_retrieval() -> None:
+    resolver = SchemeEntityResolver()
+
+    # Generic AMC queries must return BOTH funds for Axis and Nippon
+    axis_matches = resolver.resolve_active("What is the NAV of Axis fund?")
+    assert [m.scheme_id for m in axis_matches] == [
+        "axis-large-mid-cap-fund-direct-growth",
+        "axis-multicap-fund-direct-growth",
+    ]
+
+    nippon_matches = resolver.resolve_active("expense ratio of Nippon India mutual fund")
+    assert [m.scheme_id for m in nippon_matches] == [
+        "nippon-india-small-cap-fund-direct-plan-growth-plan",
+        "nippon-india-multi-cap-fund-direct-plan-growth",
+    ]
+
+    # Specific single-fund queries must isolate strictly to 1 scheme
+    only_multicap = resolver.resolve_active("What is the NAV of Axis Multicap?")
+    assert [m.scheme_id for m in only_multicap] == ["axis-multicap-fund-direct-growth"]
+
+    only_large_mid = resolver.resolve_active("What is the NAV of Axis Large & Mid Cap?")
+    assert [m.scheme_id for m in only_large_mid] == ["axis-large-mid-cap-fund-direct-growth"]
+
+    # Unindexed sub-categories of an indexed AMC must not match sibling funds
+    assert resolver.resolve_active("What is the NAV of Axis Small Cap?") == []
+    assert resolver.resolve_active("What is the NAV of Axis Liquid Fund?") == []
+
+    # Balanced retrieval brings exact NAV chunks for BOTH Axis funds
+    retriever = HybridRetriever()
+    ev = retriever.retrieve("nav of Axis fund")
+    assert len(ev.scheme_records) == 2
+    chunk_scheme_ids = {c.scheme_id for c in ev.chunks[:2]}
+    assert chunk_scheme_ids == {
+        "axis-large-mid-cap-fund-direct-growth",
+        "axis-multicap-fund-direct-growth",
+    }

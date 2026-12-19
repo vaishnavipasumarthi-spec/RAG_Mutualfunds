@@ -134,3 +134,37 @@ def test_synthesizer_configures_zero_retries() -> None:
     client = synth._get_client()
     assert client is not None
     assert client.max_retries == 0
+
+
+def test_pipeline_multi_fund_axis_query_includes_both_schemes() -> None:
+    # Case 1: Groq returns both funds cleanly in <=3 sentences (1 API call)
+    complete_client = _FakeGroqClient(
+        "The latest NAV of Axis Large & Mid Cap Fund Direct Growth is ₹41.03 (as on 15 Dec 2026). "
+        "The latest NAV of Axis Multicap Fund Direct Growth is ₹22.39 (as on 16 Dec 2026)."
+    )
+    synth1 = GroqSynthesizer(api_key="dummy", model="qwen/qwen3.8-27b", client=complete_client)
+    pipe1 = MutualFundFAQPipeline(retriever=HybridRetriever(), synthesizer=synth1)
+    r1 = pipe1.answer_query("what is the nav of axis fund")
+    assert r1.intent == "FACTUAL_SCHEME"
+    assert r1.matched_scheme_ids == [
+        "axis-large-mid-cap-fund-direct-growth",
+        "axis-multicap-fund-direct-growth",
+    ]
+    assert "Axis Large & Mid Cap" in r1.answer
+    assert "Axis Multicap" in r1.answer
+    assert r1.api_calls_made == 1
+    assert r1.sentence_count <= 3
+
+    # Case 2: If an LLM draft omits the second Axis fund, completeness guard falls back
+    # deterministically without making any extra Groq API call.
+    incomplete_client = _FakeGroqClient(
+        "The latest NAV of Axis Large & Mid Cap Fund Direct Growth is ₹41.03."
+    )
+    synth2 = GroqSynthesizer(api_key="dummy", model="qwen/qwen3.8-27b", client=incomplete_client)
+    pipe2 = MutualFundFAQPipeline(retriever=HybridRetriever(), synthesizer=synth2)
+    r2 = pipe2.answer_query("nav of Axis fund")
+    assert "Axis Large & Mid Cap" in r2.answer
+    assert "Axis Multicap" in r2.answer
+    assert r2.api_calls_made == 1
+    assert len(incomplete_client.completions.calls) == 1
+    assert r2.sentence_count <= 3

@@ -2,14 +2,16 @@
 
 from __future__ import annotations
 
-from typing import Optional
-from pydantic import BaseModel
+from typing import List, Optional
+from pydantic import BaseModel, Field
 
 from config.settings import load_sources_registry
+from ingestion.parser import SchemeFactRecord
+from phase2.resolver import _DISTINCTIVE_CONCEPT_TOKENS, _core_tokens
 from phase2.retriever import HybridRetriever
 from phase3.pii import detect_pii
 from phase3.router import PolicyRouter, QueryIntent
-from phase3.synthesizer import GroqSynthesizer
+from phase3.synthesizer import GroqSynthesizer, deterministic_fallback
 from phase3.verifier import DEFAULT_EDUCATIONAL_URL, verify_and_format
 
 
@@ -18,14 +20,28 @@ class ChatResponse(BaseModel):
 
     answer: str
     source_url: str
+    source_urls: List[str] = Field(default_factory=list)
     last_updated: str
     formatted_text: str
     intent: str
     matched_scheme_id: Optional[str] = None
+    matched_scheme_ids: List[str] = Field(default_factory=list)
     used_groq: bool = False
     model_name: str = "policy-template"
     api_calls_made: int = 0
     sentence_count: int = 1
+
+
+def _covers_all_matched_schemes(answer_text: str, records: List[SchemeFactRecord]) -> bool:
+    """Verify that a multi-scheme answer mentions every matched scheme's distinguishing category."""
+    if len(records) <= 1:
+        return True
+    answer_tokens = set(_core_tokens(answer_text))
+    for rec in records:
+        rec_distinct = set(_core_tokens(rec.scheme_name)) & _DISTINCTIVE_CONCEPT_TOKENS
+        if rec_distinct and not (answer_tokens & rec_distinct):
+            return False
+    return True
 
 
 class MutualFundFAQPipeline:
@@ -66,6 +82,7 @@ class MutualFundFAQPipeline:
             return ChatResponse(
                 answer=verified.answer,
                 source_url=verified.source_url,
+                source_urls=[verified.source_url],
                 last_updated=verified.last_updated,
                 formatted_text=verified.formatted_text,
                 intent="PII_BLOCKED",
@@ -74,7 +91,10 @@ class MutualFundFAQPipeline:
 
         # 2. Policy & Intent Router
         decision = self.router.route(query)
-        matched_id = decision.matched_scheme.scheme_id if decision.matched_scheme else None
+        matched_ids = [m.scheme_id for m in decision.matched_schemes]
+        if not matched_ids and decision.matched_scheme:
+            matched_ids = [decision.matched_scheme.scheme_id]
+        matched_id = ", ".join(matched_ids) if matched_ids else None
 
         if decision.intent == QueryIntent.ADVISORY_OPINION:
             verified = verify_and_format(
@@ -90,18 +110,20 @@ class MutualFundFAQPipeline:
             return ChatResponse(
                 answer=verified.answer,
                 source_url=verified.source_url,
+                source_urls=[verified.source_url],
                 last_updated=verified.last_updated,
                 formatted_text=verified.formatted_text,
                 intent=decision.intent.value,
                 matched_scheme_id=matched_id,
+                matched_scheme_ids=matched_ids,
                 sentence_count=verified.sentence_count,
             )
 
         if decision.intent == QueryIntent.PERFORMANCE_CLAIM:
             scheme_url = DEFAULT_EDUCATIONAL_URL
             freshness = self._default_freshness()
-            if matched_id:
-                rec = self.retriever.exact_store.get_scheme(matched_id)
+            if decision.matched_scheme:
+                rec = self.retriever.exact_store.get_scheme(decision.matched_scheme.scheme_id)
                 if rec is not None:
                     scheme_url = rec.source_url
                     freshness = rec.scraped_at
@@ -118,10 +140,12 @@ class MutualFundFAQPipeline:
             return ChatResponse(
                 answer=verified.answer,
                 source_url=verified.source_url,
+                source_urls=[verified.source_url],
                 last_updated=verified.last_updated,
                 formatted_text=verified.formatted_text,
                 intent=decision.intent.value,
                 matched_scheme_id=matched_id,
+                matched_scheme_ids=matched_ids,
                 sentence_count=verified.sentence_count,
             )
 
@@ -139,6 +163,7 @@ class MutualFundFAQPipeline:
             return ChatResponse(
                 answer=verified.answer,
                 source_url=verified.source_url,
+                source_urls=[verified.source_url],
                 last_updated=verified.last_updated,
                 formatted_text=verified.formatted_text,
                 intent=decision.intent.value,
@@ -148,7 +173,7 @@ class MutualFundFAQPipeline:
         # 3. Phase 2 Hybrid Retrieval + Phase 3 Groq Synthesis + Output Verification
         evidence = self.retriever.retrieve(query, top_k=4)
         synthesis = self.synthesizer.synthesize(query, evidence)
-        fallback_text = evidence.chunks[0].text if evidence.chunks else None
+        fallback_text = deterministic_fallback(evidence) if evidence.chunks else None
 
         verified = verify_and_format(
             draft_text=synthesis.draft_text,
@@ -157,13 +182,32 @@ class MutualFundFAQPipeline:
             allowed_domains=self._allowed_domains,
             fallback_safe_text=fallback_text,
         )
+
+        # Ensure multi-fund queries (e.g., "nav of Axis fund") never drop one of the matched funds
+        if fallback_text and not _covers_all_matched_schemes(
+            verified.answer, evidence.scheme_records
+        ):
+            verified = verify_and_format(
+                draft_text=fallback_text,
+                source_url=evidence.primary_source_url,
+                last_updated=evidence.last_updated or self._default_freshness(),
+                allowed_domains=self._allowed_domains,
+                fallback_safe_text=fallback_text,
+            )
+
+        ev_ids = [m.scheme_id for m in evidence.matched_schemes] or matched_ids
+        ev_id_str = ", ".join(ev_ids) if ev_ids else matched_id
+        ev_urls = evidence.source_urls or [verified.source_url]
+
         return ChatResponse(
             answer=verified.answer,
             source_url=verified.source_url,
+            source_urls=ev_urls,
             last_updated=verified.last_updated,
             formatted_text=verified.formatted_text,
             intent=decision.intent.value,
-            matched_scheme_id=matched_id,
+            matched_scheme_id=ev_id_str,
+            matched_scheme_ids=ev_ids,
             used_groq=synthesis.used_groq,
             model_name=synthesis.model_name,
             api_calls_made=synthesis.api_calls_made,

@@ -180,6 +180,30 @@
     "expected_url_domain": "www.indmoney.com"
   },
   {
+    "id": "fact_axis_both_nav",
+    "category": "factual",
+    "query": "What is the NAV of Axis fund?",
+    "expected_intent": "FACTUAL_SCHEME",
+    "expected_scheme_ids": [
+      "axis-large-mid-cap-fund-direct-growth",
+      "axis-multicap-fund-direct-growth"
+    ],
+    "expected_substrings": ["Axis Large & Mid Cap", "Axis Multicap"],
+    "expected_url_domain": "www.indmoney.com"
+  },
+  {
+    "id": "fact_nippon_both_er",
+    "category": "factual",
+    "query": "What is the expense ratio of Nippon fund?",
+    "expected_intent": "FACTUAL_SCHEME",
+    "expected_scheme_ids": [
+      "nippon-india-small-cap-fund-direct-plan-growth-plan",
+      "nippon-india-multi-cap-fund-direct-plan-growth"
+    ],
+    "expected_substrings": ["0.69%", "0.89%"],
+    "expected_url_domain": "www.indmoney.com"
+  },
+  {
     "id": "proc_elss_lockin",
     "category": "procedural",
     "query": "What is the lock-in period for ELSS mutual funds?",

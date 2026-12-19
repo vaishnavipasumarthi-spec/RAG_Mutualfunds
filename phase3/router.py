@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from enum import Enum
 import re
-from typing import Optional
-from pydantic import BaseModel
+from typing import List, Optional
+from pydantic import BaseModel, Field
 
 from phase2.resolver import SchemeEntityResolver, SchemeMatch
 
@@ -25,6 +25,7 @@ class RouteDecision(BaseModel):
 
     intent: QueryIntent
     matched_scheme: Optional[SchemeMatch] = None
+    matched_schemes: List[SchemeMatch] = Field(default_factory=list)
     reason: str
 
 
@@ -80,13 +81,15 @@ class PolicyRouter:
                 reason="Empty query.",
             )
 
-        matched_scheme = self.resolver.resolve_best(cleaned)
+        active_matches = self.resolver.resolve_active(cleaned)
+        matched_scheme = active_matches[0] if active_matches else None
 
         # 1. Advisory / opinionated portfolio questions are always refused
         if _ADVISORY_RE.search(cleaned):
             return RouteDecision(
                 intent=QueryIntent.ADVISORY_OPINION,
                 matched_scheme=matched_scheme,
+                matched_schemes=active_matches,
                 reason="Advisory or buy/sell recommendation requested.",
             )
 
@@ -95,15 +98,18 @@ class PolicyRouter:
             return RouteDecision(
                 intent=QueryIntent.PERFORMANCE_CLAIM,
                 matched_scheme=matched_scheme,
+                matched_schemes=active_matches,
                 reason="Historical return calculation or performance comparison requested.",
             )
 
-        # 3. Resolved to one of the 10 indexed mutual fund schemes
-        if matched_scheme is not None:
+        # 3. Resolved to one or more of the 10 indexed mutual fund schemes
+        if active_matches:
+            ids_str = ", ".join(m.scheme_id for m in active_matches)
             return RouteDecision(
                 intent=QueryIntent.FACTUAL_SCHEME,
                 matched_scheme=matched_scheme,
-                reason=f"Resolved scheme '{matched_scheme.scheme_id}'.",
+                matched_schemes=active_matches,
+                reason=f"Resolved scheme(s): {ids_str}.",
             )
 
         # 4. General procedural / ELSS / statement download queries

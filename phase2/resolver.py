@@ -1,10 +1,10 @@
-"""Scheme entity resolver: maps full names, partial names, and aliases to exact scheme_id."""
+"""Scheme entity resolver: maps full names, partial names, aliases, and AMC queries to scheme_id(s)."""
 
 from __future__ import annotations
 
 from difflib import SequenceMatcher
 import re
-from typing import Iterable, List, Optional
+from typing import Iterable, List, Optional, Set
 from pydantic import BaseModel
 
 from config.settings import SchemeSourceConfig, load_sources_registry
@@ -18,6 +18,9 @@ except ImportError:  # pragma: no cover - optional acceleration
 _QUERY_FILLER_TOKENS = {
     "what",
     "is",
+    "are",
+    "was",
+    "were",
     "the",
     "of",
     "for",
@@ -26,6 +29,15 @@ _QUERY_FILLER_TOKENS = {
     "to",
     "a",
     "an",
+    "and",
+    "or",
+    "both",
+    "all",
+    "each",
+    "every",
+    "current",
+    "latest",
+    "today",
     "tell",
     "me",
     "about",
@@ -41,9 +53,11 @@ _QUERY_FILLER_TOKENS = {
     "management",
     "size",
     "nav",
+    "navs",
     "net",
     "asset",
     "value",
+    "values",
     "overview",
     "objective",
     "inception",
@@ -57,9 +71,11 @@ _QUERY_FILLER_TOKENS = {
     "show",
     "expense",
     "ratio",
+    "ratios",
     "ter",
     "exit",
     "load",
+    "loads",
     "minimum",
     "min",
     "sip",
@@ -69,6 +85,7 @@ _QUERY_FILLER_TOKENS = {
     "risk",
     "level",
     "benchmark",
+    "benchmarks",
     "index",
     "lock",
     "lockin",
@@ -80,6 +97,9 @@ _QUERY_FILLER_TOKENS = {
     "gains",
     "statement",
     "fund",
+    "funds",
+    "scheme",
+    "schemes",
     "mutual",
     "direct",
     "plan",
@@ -95,6 +115,8 @@ _DISTINCTIVE_CONCEPT_TOKENS = {
     "mid",
     "flexi",
     "contra",
+    "opportunities",
+    "core",
 }
 
 _AMC_BRAND_TOKENS = {
@@ -110,6 +132,16 @@ _AMC_BRAND_TOKENS = {
     "kotak",
     "bandhan",
     "axis",
+}
+
+_AMC_SECONDARY_WORDS = {"india", "mahindra", "equity"}
+
+_COMPOUND_CATEGORY_SPLITS = {
+    "smallcap": ("small", "cap"),
+    "midcap": ("mid", "cap"),
+    "largecap": ("large", "cap"),
+    "flexicap": ("flexi", "cap"),
+    "largemidcap": ("large", "mid", "cap"),
 }
 
 
@@ -130,8 +162,14 @@ def _normalize_text(text: str) -> str:
 
 def _core_tokens(text: str) -> List[str]:
     norm = _normalize_text(text)
-    tokens = [t for t in norm.split() if t not in _QUERY_FILLER_TOKENS]
-    # Normalize "multi cap" -> keep both or handle "multicap" uniformly
+    expanded: List[str] = []
+    for tok in norm.split():
+        if tok in _COMPOUND_CATEGORY_SPLITS:
+            expanded.extend(_COMPOUND_CATEGORY_SPLITS[tok])
+        else:
+            expanded.append(tok)
+
+    tokens = [t for t in expanded if t not in _QUERY_FILLER_TOKENS]
     merged: List[str] = []
     i = 0
     while i < len(tokens):
@@ -153,17 +191,33 @@ def _fuzzy_similarity(a: str, b: str) -> float:
 
 
 class SchemeEntityResolver:
-    """Deterministic + fuzzy resolver preventing cross-fund confusion."""
+    """Deterministic + fuzzy resolver supporting single-scheme and multi-scheme AMC queries."""
 
     def __init__(self, schemes: Optional[Iterable[SchemeSourceConfig]] = None) -> None:
         if schemes is None:
             schemes = load_sources_registry().schemes
         self._schemes: List[SchemeSourceConfig] = list(schemes)
 
+    @staticmethod
+    def _scheme_brand_tokens(scheme: SchemeSourceConfig) -> Set[str]:
+        brands = (
+            set(_core_tokens(scheme.amc_name)) | set(_core_tokens(scheme.scheme_name))
+        ) & _AMC_BRAND_TOKENS
+        for alias in scheme.aliases:
+            brands |= set(_core_tokens(alias)) & _AMC_BRAND_TOKENS
+        return brands
+
+    @staticmethod
+    def _scheme_distinctive_tokens(scheme: SchemeSourceConfig) -> Set[str]:
+        distinct = set(_core_tokens(scheme.scheme_name)) & _DISTINCTIVE_CONCEPT_TOKENS
+        for alias in scheme.aliases:
+            distinct |= set(_core_tokens(alias)) & _DISTINCTIVE_CONCEPT_TOKENS
+        return distinct
+
     def resolve(
         self,
         query: str,
-        top_k: int = 3,
+        top_k: int = 5,
         min_score: float = 0.55,
     ) -> List[SchemeMatch]:
         """Resolve a user query to matching canonical scheme_id(s)."""
@@ -174,6 +228,11 @@ class SchemeEntityResolver:
 
         q_core_str = " ".join(q_tokens)
         q_token_set = set(q_tokens)
+        q_brands = q_token_set & _AMC_BRAND_TOKENS
+        q_distinct = q_token_set & _DISTINCTIVE_CONCEPT_TOKENS
+        non_brand_tokens = q_token_set - _AMC_BRAND_TOKENS - _AMC_SECONDARY_WORDS
+        is_amc_only_query = bool(q_brands) and not non_brand_tokens
+
         matches: List[SchemeMatch] = []
 
         for scheme in self._schemes:
@@ -190,12 +249,28 @@ class SchemeEntityResolver:
 
             # Require at least one AMC/brand token of this scheme so unrelated AMCs
             # (e.g., "Mirae Asset Large Cap") never falsely match an indexed scheme.
-            scheme_brands = (
-                set(_core_tokens(scheme.amc_name)) | set(_core_tokens(scheme.scheme_name))
-            ) & _AMC_BRAND_TOKENS
-            for alias in scheme.aliases:
-                scheme_brands |= set(_core_tokens(alias)) & _AMC_BRAND_TOKENS
+            scheme_brands = self._scheme_brand_tokens(scheme)
             if scheme_brands and not (q_token_set & scheme_brands):
+                continue
+
+            # AMC-only query (e.g., "nav of Axis fund", "expense ratio of Nippon mutual fund"):
+            # match every indexed scheme belonging to that AMC with equal confidence.
+            if is_amc_only_query and (q_brands & scheme_brands):
+                matches.append(
+                    SchemeMatch(
+                        scheme_id=scheme.scheme_id,
+                        scheme_name=scheme.scheme_name,
+                        score=0.88,
+                        matched_via="amc_brand",
+                    )
+                )
+                continue
+
+            # Scheme-level category guard: if the user specified category keywords
+            # (e.g., "Multicap" or "Small Cap"), exclude sibling schemes of the same AMC
+            # whose entire scheme/alias set lacks all of those category keywords.
+            scheme_distinct = self._scheme_distinctive_tokens(scheme)
+            if q_distinct and scheme_distinct and not (q_distinct & scheme_distinct):
                 continue
 
             best_score = 0.0
@@ -205,7 +280,6 @@ class SchemeEntityResolver:
             for idx, cand in enumerate(candidates):
                 norm_cand = _normalize_text(cand)
                 if norm_cand and norm_cand in norm_query:
-                    # Reward longer, more specific alias/name matches
                     specificity = min(0.08, len(norm_cand.split()) * 0.015)
                     score = 0.91 + specificity
                     if score > best_score:
@@ -221,8 +295,6 @@ class SchemeEntityResolver:
                 if not overlap:
                     continue
 
-                # Penalize conflicts on distinctive category words (e.g., small vs multicap)
-                q_distinct = q_token_set & _DISTINCTIVE_CONCEPT_TOKENS
                 c_distinct = cand_set & _DISTINCTIVE_CONCEPT_TOKENS
                 if q_distinct and c_distinct and not (q_distinct & c_distinct):
                     continue
@@ -248,6 +320,26 @@ class SchemeEntityResolver:
 
         matches.sort(key=lambda m: m.score, reverse=True)
         return matches[:top_k]
+
+    def resolve_active(
+        self,
+        query: str,
+        min_score: float = 0.55,
+        multi_gap: float = 0.10,
+    ) -> List[SchemeMatch]:
+        """Return all equally/strongly matched schemes (e.g., both Axis funds on 'Axis fund')."""
+        matches = self.resolve(query, top_k=5, min_score=min_score)
+        if not matches:
+            return []
+        top = matches[0]
+        if len(matches) == 1:
+            return [top]
+
+        active = [top]
+        for candidate in matches[1:]:
+            if candidate.score >= 0.75 and (top.score - candidate.score) <= multi_gap:
+                active.append(candidate)
+        return active
 
     def resolve_best(self, query: str, min_score: float = 0.55) -> Optional[SchemeMatch]:
         """Return the highest-scoring SchemeMatch or None if no scheme matched."""

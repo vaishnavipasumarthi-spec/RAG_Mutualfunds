@@ -133,6 +133,8 @@ def _render_message_pair(item: dict) -> None:
                 {
                     "intent": resp["intent"],
                     "matched_scheme_id": resp["matched_scheme_id"],
+                    "matched_scheme_ids": resp.get("matched_scheme_ids", []),
+                    "source_urls": resp.get("source_urls", [resp["source_url"]]),
                     "used_groq": resp["used_groq"],
                     "api_calls_made": resp.get("api_calls_made", 0),
                     "model_name": resp["model_name"],
