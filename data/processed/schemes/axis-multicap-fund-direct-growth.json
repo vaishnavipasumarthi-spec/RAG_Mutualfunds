@@ -9,7 +9,7 @@
   "plan_type": "Direct - Growth",
   "category": "Multi-Cap",
   "aum": "₹12234 Cr",
-  "nav": "₹22.39 (as on 16 Dec 2026)",
+  "nav": "₹22.52 (as on 21 Dec 2026)",
   "inception_date": "17 December, 2021",
   "turnover": "51.03%",
   "fund_manager": "Shreyash Devalkar, Nitin Arora, Hitesh Das",
@@ -27,7 +27,7 @@
   "faqs": [
     {
       "question": "What is the current NAV of Axis Multicap Fund Direct?",
-      "answer": "The latest NAV of the fund as on 16 Dec 2026 is ₹22.39."
+      "answer": "The latest NAV of the fund as on 21 Dec 2026 is ₹22.52."
     },
     {
       "question": "Who is the fund manager of Axis Multicap Fund Direct?",
@@ -51,6 +51,6 @@
     }
   ],
   "source_url": "https://www.indmoney.com/mutual-funds/axis-multicap-fund-direct-growth",
-  "scraped_at": "2026-12-16",
+  "scraped_at": "2026-12-22",
   "content_sha256": "cccb43ff922089dfc10ffca40c6d4f2cb7b4d47fd4d8fc5b2e30509b0556d8e2"
 }

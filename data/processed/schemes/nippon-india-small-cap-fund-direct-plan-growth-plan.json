@@ -9,7 +9,7 @@
   "plan_type": "Direct - Growth",
   "category": "Small-Cap",
   "aum": "₹76903 Cr",
-  "nav": "₹205.15 (as on 16 Dec 2026)",
+  "nav": "₹205.89 (as on 21 Dec 2026)",
   "inception_date": "1 January, 2013",
   "turnover": "17.28%",
   "fund_manager": "Amber Singhania, Kinjal Desai, Samir Rachh",
@@ -27,7 +27,7 @@
   "faqs": [
     {
       "question": "What is the current NAV of Nippon India Small Cap Fund Direct?",
-      "answer": "The latest NAV of the fund as on 16 Dec 2026 is ₹205.15."
+      "answer": "The latest NAV of the fund as on 21 Dec 2026 is ₹205.89."
     },
     {
       "question": "Who is the fund manager of Nippon India Small Cap Fund Direct?",
@@ -51,6 +51,6 @@
     }
   ],
   "source_url": "https://www.indmoney.com/mutual-funds/nippon-india-small-cap-fund-direct-plan-growth-plan",
-  "scraped_at": "2026-12-16",
+  "scraped_at": "2026-12-22",
   "content_sha256": "1e29053959963398f2238405be49e7b551cc0c454f1b0959a43de64f69f5559a"
 }

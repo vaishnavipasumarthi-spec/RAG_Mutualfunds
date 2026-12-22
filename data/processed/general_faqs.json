@@ -15,7 +15,7 @@
       }
     ],
     "source_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes",
-    "scraped_at": "2026-12-10",
+    "scraped_at": "2026-12-22",
     "content_sha256": "85cae0652a7189ca378c2e752913a53b4bfb4c11284a22d94d0bf51528809bd7"
   },
   {
@@ -25,7 +25,7 @@
     "summary_text": "How to Download Capital-Gains Statement for Mutual Funds\nOption 1: Via CAMS Online Portal (Official RTA)\n1. Visit the official CAMS website (www.camsonline.com) and navigate to Services for Investors -> Statements -> Capital Gain / Loss Statement.\n2. Select the required Financial Year (FY) or statement period, mutual fund selection (or All Mutual Funds serviced by CAMS), and preferred format (PDF or Excel).\n3. Enter your registered details and a password on the official CAMS portal and click Submit to receive the password-protected statement at your registered email address.\nOption 2: Via INDMoney Tax Centre (Official Platform Report)\n1. Log in to the INDMoney app or web account and open Profile / More -> Tax & Other Reports (Tax Centre).\n2. Under Mutual Funds, choose the relevant Financial Year (FY) and click Download Report to save your capital gains statement PDF.",
     "faq_pairs": [],
     "source_url": "https://www.camsonline.com/Investors/Statements/Capital-Gain&Capital-Loss-statement",
-    "scraped_at": "2026-12-10",
+    "scraped_at": "2026-12-22",
     "content_sha256": "f875d4ba546b0740d047d4c2e04c3a4f0d665dfce5ffb30c62185ba17975aac6"
   },
   {
@@ -40,7 +40,7 @@
       }
     ],
     "source_url": "https://investor.sebi.gov.in/",
-    "scraped_at": "2026-12-16",
+    "scraped_at": "2026-12-22",
     "content_sha256": "d7da63cabf64eeb78014b8017fd888b3f083a3ca6cbf25a7d8bf778d1cb68b86"
   }
 ]

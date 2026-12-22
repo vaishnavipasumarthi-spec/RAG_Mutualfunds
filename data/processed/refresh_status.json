@@ -1,12 +1,14 @@
 {
-  "last_run_at": "2026-12-16T20:04:29Z",
+  "last_run_at": "2026-12-22T16:49:22Z",
   "status": "ok",
-  "prefer_live": false,
+  "prefer_live": true,
   "schemes_updated": 10,
   "amfi_navs_updated": 10,
   "general_updated": 3,
   "chunks_indexed": 242,
-  "live_fetched": [],
+  "live_fetched": [
+    "amfi_navall"
+  ],
   "snapshot_fallbacks": [
     "icici-prudential-large-cap-fund-direct-plan-growth",
     "hdfc-small-cap-fund-direct-growth-option",
