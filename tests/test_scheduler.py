@@ -13,6 +13,7 @@ from scheduler.daily_refresh import (
     load_refresh_status,
     run_daily_refresh,
     seconds_until_next_run,
+    verify_refreshed_data,
 )
 
 
@@ -44,6 +45,7 @@ def test_daily_refresh_preserves_snapshots_when_live_blocked(tmp_path: Path) -> 
         vector_dir=vec_dir,
         status_path=status_path,
         fetch_fn=blocked_fetch,
+        amfi_fetch_fn=lambda *args, **kwargs: {},
     )
 
     assert report.status == "ok"
@@ -102,3 +104,4 @@ def test_amfi_nav_parser_and_overlay(tmp_path: Path) -> None:
     assert icici is not None
     assert icici.nav == "₹126.21 (as on 16 Dec 2026)"
     assert icici.scraped_at == "2026-12-17"
+    assert verify_refreshed_data(processed_dir=processed_dir, index_db_path=db_path) == []

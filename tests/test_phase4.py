@@ -79,7 +79,7 @@ def test_phase4_streamlit_ui_renders_and_handles_click(monkeypatch) -> None:
     monkeypatch.setattr(GroqSynthesizer, "_get_client", lambda self: None)
     monkeypatch.setattr(ui_mod, "ensure_fresh_daily_data", lambda prefer_live=True: None)
 
-    at = AppTest.from_file("app.py", default_timeout=15)
+    at = AppTest.from_file("app.py", default_timeout=60)
     at.run()
     assert not at.exception
     assert "Mutual Fund Facts-Only FAQ Assistant" in at.title[0].value

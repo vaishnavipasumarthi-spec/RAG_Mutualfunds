@@ -2,6 +2,4 @@
 
 from phase4.ui import render_ui
 
-
-if __name__ == "__main__":
-    render_ui()
+render_ui()

@@ -33,6 +33,7 @@ from ingestion.fetcher import (
 from ingestion.parser import (
     GeneralFAQRecord,
     SchemeFactRecord,
+    assert_no_performance_claims,
     parse_general_document,
     parse_scheme_document,
     write_processed_outputs,
@@ -207,6 +208,83 @@ def run_daily_refresh(
     out_status_path.parent.mkdir(parents=True, exist_ok=True)
     out_status_path.write_text(report.model_dump_json(indent=2), encoding="utf-8")
     return report
+
+
+def verify_refreshed_data(
+    processed_dir: Path = PROCESSED_DATA_DIR,
+    index_db_path: Path = DEFAULT_INDEX_DB_PATH,
+    expected_schemes: int = 10,
+    expected_general: int = 3,
+) -> List[str]:
+    """Headless integrity check for refreshed Phase 1 JSONs and Phase 2 SQLite index.
+
+    Has zero dependency on Streamlit, FastAPI, or Groq so CI/cron jobs can validate
+    all mutual fund records independently of any frontend service.
+    """
+    errors: List[str] = []
+    schemes_dir = processed_dir / "schemes"
+    schemes_json = processed_dir / "schemes.json"
+    general_json = processed_dir / "general_faqs.json"
+
+    if not schemes_json.exists():
+        errors.append(f"Missing {schemes_json}")
+        return errors
+    if not general_json.exists():
+        errors.append(f"Missing {general_json}")
+        return errors
+
+    raw_schemes = json.loads(schemes_json.read_text(encoding="utf-8"))
+    raw_general = json.loads(general_json.read_text(encoding="utf-8"))
+
+    if len(raw_schemes) != expected_schemes:
+        errors.append(f"Expected {expected_schemes} schemes, found {len(raw_schemes)}")
+    if len(raw_general) != expected_general:
+        errors.append(f"Expected {expected_general} general docs, found {len(raw_general)}")
+
+    required_fields = (
+        "scheme_id",
+        "scheme_name",
+        "nav",
+        "aum",
+        "expense_ratio",
+        "exit_load",
+        "min_sip",
+        "riskometer",
+        "benchmark",
+        "fund_manager",
+        "source_url",
+        "scraped_at",
+    )
+    validated_schemes: List[SchemeFactRecord] = []
+    for item in raw_schemes:
+        rec = SchemeFactRecord(**item)
+        validated_schemes.append(rec)
+        per_file = schemes_dir / f"{rec.scheme_id}.json"
+        if not per_file.exists():
+            errors.append(f"Missing per-scheme JSON file: {per_file.name}")
+        for field_name in required_fields:
+            val = getattr(rec, field_name, None)
+            if not val or not str(val).strip():
+                errors.append(f"Scheme '{rec.scheme_id}' missing required field '{field_name}'")
+
+    validated_general = [GeneralFAQRecord(**g) for g in raw_general]
+    try:
+        assert_no_performance_claims(validated_schemes)
+        assert_no_performance_claims(validated_general)
+    except ValueError as exc:
+        errors.append(str(exc))
+
+    store = ExactSchemeStore(db_path=index_db_path)
+    indexed_schemes = store.list_schemes()
+    if len(indexed_schemes) != expected_schemes:
+        errors.append(
+            f"SQLite index has {len(indexed_schemes)} schemes, expected {expected_schemes}"
+        )
+    indexed_chunks = store.get_chunks()
+    if len(indexed_chunks) < 200:
+        errors.append(f"SQLite index has only {len(indexed_chunks)} chunks (expected >= 200)")
+
+    return errors
 
 
 def load_refresh_status(status_path: Path = DEFAULT_REFRESH_STATUS_PATH) -> Optional[Dict[str, Any]]:

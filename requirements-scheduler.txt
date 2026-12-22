@@ -1,0 +1,11 @@
+# Standalone headless dependencies for the daily data refresh scheduler (Phase 1 + Phase 2).
+# Deliberately excludes Streamlit, FastAPI, Uvicorn, and Groq so scheduled background refreshes
+# run independently of any frontend/UI stack.
+httpx>=0.28.0
+beautifulsoup4>=4.12.0
+pydantic>=2.10.0
+PyYAML>=6.0.0
+python-dotenv>=1.0.0
+numpy>=1.26.0
+rapidfuzz>=3.10.0
+pytest>=8.3.0

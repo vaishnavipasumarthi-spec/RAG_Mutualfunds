@@ -6,7 +6,11 @@ import argparse
 import sys
 from typing import List
 
-from scheduler.daily_refresh import run_daily_daemon, run_daily_refresh
+from scheduler.daily_refresh import (
+    run_daily_daemon,
+    run_daily_refresh,
+    verify_refreshed_data,
+)
 
 
 def main(argv: List[str] | None = None) -> int:
@@ -30,6 +34,11 @@ def main(argv: List[str] | None = None) -> int:
         "--local-only",
         action="store_true",
         help="Skip live HTTP fetch and refresh directly from data/raw/ snapshots.",
+    )
+    parser.add_argument(
+        "--verify",
+        action="store_true",
+        help="Run headless schema, anti-performance, and SQLite index integrity checks after refresh.",
     )
     args = parser.parse_args(argv)
 
@@ -55,6 +64,16 @@ def main(argv: List[str] | None = None) -> int:
     if report.failed:
         print(f"Failed             : {report.failed}")
         return 1
+
+    if args.verify:
+        errors = verify_refreshed_data()
+        if errors:
+            print("Data verification FAILED:")
+            for err in errors:
+                print(f"  - {err}")
+            return 1
+        print("Verification       : PASSED (all 10 schemes + 3 general FAQs + SQLite index valid)")
+
     return 0
 
 
