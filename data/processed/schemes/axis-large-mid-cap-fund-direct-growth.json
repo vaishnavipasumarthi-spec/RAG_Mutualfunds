@@ -9,7 +9,7 @@
   "plan_type": "Direct - Growth",
   "category": "Large & Mid-Cap",
   "aum": "₹16290 Cr",
-  "nav": "₹40.65 (as on 22 Dec 2026)",
+  "nav": "₹40.86 (as on 23 Dec 2026)",
   "inception_date": "22 October, 2018",
   "turnover": "63.82%",
   "fund_manager": "Krishnaa N, Shreyash Devalkar, Mayank Hyanki",
@@ -27,7 +27,7 @@
   "faqs": [
     {
       "question": "What is the current NAV of Axis Large & Mid Cap Fund Direct?",
-      "answer": "The latest NAV of the fund as on 22 Dec 2026 is ₹40.65."
+      "answer": "The latest NAV of the fund as on 23 Dec 2026 is ₹40.86."
     },
     {
       "question": "Who is the fund manager of Axis Large & Mid Cap Fund Direct?",
@@ -47,6 +47,6 @@
     }
   ],
   "source_url": "https://www.indmoney.com/mutual-funds/axis-large-mid-cap-fund-direct-growth",
-  "scraped_at": "2026-12-23",
+  "scraped_at": "2026-12-24",
   "content_sha256": "bc46185e3985516f5a0dfcb9ae8f15d183585d4709361b13cd34451f284ea8c0"
 }
