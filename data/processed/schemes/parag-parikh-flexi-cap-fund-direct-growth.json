@@ -10,7 +10,7 @@
   "plan_type": "Direct - Growth",
   "category": "Flexi Cap",
   "aum": "₹146785 Cr",
-  "nav": "₹96.32 (as on 23 Dec 2026)",
+  "nav": "₹95.64 (as on 24 Dec 2026)",
   "inception_date": "24 May, 2013",
   "turnover": "22.93%",
   "fund_manager": "Raj Mehta, Rukun Tarachandani, Aishwarya Dhar, Raunak Onkar, Mansi Kariya, Tejas Soman, Rajeev Thakkar",
@@ -28,7 +28,7 @@
   "faqs": [
     {
       "question": "What is the current NAV of Parag Parikh Flexi Cap Direct Fund?",
-      "answer": "The latest NAV of the fund as on 23 Dec 2026 is ₹96.32."
+      "answer": "The latest NAV of the fund as on 24 Dec 2026 is ₹95.64."
     },
     {
       "question": "Who is the fund manager of Parag Parikh Flexi Cap Direct Fund?",
@@ -52,6 +52,6 @@
     }
   ],
   "source_url": "https://www.indmoney.com/mutual-funds/parag-parikh-flexi-cap-fund-direct-growth",
-  "scraped_at": "2026-12-24",
+  "scraped_at": "2026-12-25",
   "content_sha256": "5f7b5c46dd7ac9d4964e3f990bdecf86a5604c1a9c2f05e8cb987960c4225932"
 }
