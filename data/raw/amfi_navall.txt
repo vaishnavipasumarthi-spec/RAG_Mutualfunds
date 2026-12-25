@@ -541,20 +541,20 @@ Open Ended Schemes(Debt Scheme - Liquid Fund)
 Bandhan Mutual Fund
  
 108694;INF194K01VP5;INF194K01VO8;BANDHAN LIQUID Fund;;;0;02-Oct-2008
-108692;INF194K01VZ4;INF194K01VY7;BANDHAN LIQUID Fund;Regular Plan;Daily IDCW;1001.4161;24-Dec-2026
-108690;INF194K01VX9;-;BANDHAN LIQUID Fund;Regular Plan;Growth;3449.0028;24-Dec-2026
-108693;INF194K01WF4;INF194K01WE7;BANDHAN LIQUID Fund;Regular Plan;Monthly IDCW;1004.5652;24-Dec-2026
-115489;INF194K01WC1;INF194K01WB3;BANDHAN LIQUID Fund;Regular Plan;Periodic IDCW;1489.0720;24-Dec-2026
-108691;INF194K01WI8;INF194K01WH0;BANDHAN LIQUID Fund;Regular Plan;Weekly IDCW;1002.2406;24-Dec-2026
-139582;INF194KA14C0;-;BANDHAN LIQUID Fund;;Unclaimed IDCW Less than 3 years;1.8589;24-Dec-2026
-139583;INF194KA15C7;-;BANDHAN LIQUID Fund;;Unclaimed IDCW More than 3 years;1.0000;24-Dec-2026
-139584;INF194KA12C4;-;BANDHAN LIQUID Fund;;Unclaimed Redemption Less than 3 years;1.8589;24-Dec-2026
-139585;INF194KA13C2;-;BANDHAN LIQUID Fund;;Unclaimed Redemption More than 3 years;1.0000;24-Dec-2026
-118365;INF194K01J36;INF194K01J28;BANDHAN LIQUID Fund;Direct Plan;Monthly IDCW;1012.1359;24-Dec-2026
-118367;INF194KB1JT8;INF194K01J51;BANDHAN LIQUID Fund;Direct Plan;Weekly IDCW;1008.0069;24-Dec-2026
-118366;-;INF194K01I78;BANDHAN LIQUID Fund;Direct Plan;Daily IDCW;1001.6663;24-Dec-2026
-118364;INF194K01I60;-;BANDHAN LIQUID Fund;Direct Plan;Growth;3490.2952;24-Dec-2026
-118363;INF194K01J02;INF194K01I94;BANDHAN LIQUID Fund;Direct Plan;Periodic IDCW;1406.1222;24-Dec-2026
+108692;INF194K01VZ4;INF194K01VY7;BANDHAN LIQUID Fund;Regular Plan;Daily IDCW;1001.4161;27-Dec-2026
+108690;INF194K01VX9;-;BANDHAN LIQUID Fund;Regular Plan;Growth;3451.0816;27-Dec-2026
+108693;INF194K01WF4;INF194K01WE7;BANDHAN LIQUID Fund;Regular Plan;Monthly IDCW;1005.1706;27-Dec-2026
+115489;INF194K01WC1;INF194K01WB3;BANDHAN LIQUID Fund;Regular Plan;Periodic IDCW;1489.9695;27-Dec-2026
+108691;INF194K01WI8;INF194K01WH0;BANDHAN LIQUID Fund;Regular Plan;Weekly IDCW;1001.9792;27-Dec-2026
+139582;INF194KA14C0;-;BANDHAN LIQUID Fund;;Unclaimed IDCW Less than 3 years;1.8601;27-Dec-2026
+139583;INF194KA15C7;-;BANDHAN LIQUID Fund;;Unclaimed IDCW More than 3 years;1.0000;27-Dec-2026
+139584;INF194KA12C4;-;BANDHAN LIQUID Fund;;Unclaimed Redemption Less than 3 years;1.8601;27-Dec-2026
+139585;INF194KA13C2;-;BANDHAN LIQUID Fund;;Unclaimed Redemption More than 3 years;1.0000;27-Dec-2026
+118365;INF194K01J36;INF194K01J28;BANDHAN LIQUID Fund;Direct Plan;Monthly IDCW;1012.7593;27-Dec-2026
+118367;INF194KB1JT8;INF194K01J51;BANDHAN LIQUID Fund;Direct Plan;Weekly IDCW;1007.7329;27-Dec-2026
+118366;-;INF194K01I78;BANDHAN LIQUID Fund;Direct Plan;Daily IDCW;1001.6663;27-Dec-2026
+118364;INF194K01I60;-;BANDHAN LIQUID Fund;Direct Plan;Growth;3492.4447;27-Dec-2026
+118363;INF194K01J02;INF194K01I94;BANDHAN LIQUID Fund;Direct Plan;Periodic IDCW;1406.9881;27-Dec-2026
  
 Bank of India Mutual Fund
  
@@ -576,37 +576,37 @@ Capitalmind Mutual Fund
  
 Edelweiss Mutual Fund
  
-140194;INF754K01GY9;-;Edelweiss Liquid Fund;Direct Plan;Bonus;2174.9755;24-Dec-2026
-140196;INF754K01GM4;-;Edelweiss Liquid Fund;Direct Plan;Growth;3738.482;24-Dec-2026
-140198;INF754K01GO0;INF754K01GN2;Edelweiss Liquid Fund;Direct Plan;IDCW;3584.5105;24-Dec-2026
-140192;INF754K01GX1;INF754K01GT9;Edelweiss Liquid Fund;Direct Plan;Annual IDCW;3584.469;24-Dec-2026
-140193;-;INF754K01GP7;Edelweiss Liquid Fund;Direct Plan;Daily IDCW;1194.0574;24-Dec-2026
-140199;INF754K01GV5;INF754K01GR3;Edelweiss Liquid Fund;Direct Plan;Fortnightly IDCW;2477.5032;24-Dec-2026
-140197;INF754K01GW3;INF754K01GS1;Edelweiss Liquid Fund;Direct Plan;Monthly IDCW;1009.6266;24-Dec-2026
-140195;INF754K01GU7;INF754K01GQ5;Edelweiss Liquid Fund;Direct Plan;Weekly IDCW;2173.6549;24-Dec-2026
-140189;INF754K01HR1;-;Edelweiss Liquid Fund;;;2131.4577;24-Dec-2026
-140182;INF754K01GZ6;-;Edelweiss Liquid Fund;Regular Plan;Growth;3658.9361;24-Dec-2026
-140190;INF754K01GK8;INF754K01GL6;Edelweiss Liquid Fund;Regular Plan;IDCW;3505.0042;24-Dec-2026
-140188;INF754K01HQ3;INF754K01HP5;Edelweiss Liquid Fund;Regular Plan;Annual IDCW;2377.7306;24-Dec-2026
-140181;-;INF754K01HA7;Edelweiss Liquid Fund;Regular Plan;IDCW;1354.7989;24-Dec-2026
-140184;INF754K01HK6;INF754K01HC3;Edelweiss Liquid Fund;Regular Plan;Fortnightly IDCW;2156.5714;24-Dec-2026
-140183;INF754K01HL4;INF754K01HD1;Edelweiss Liquid Fund;Regular Plan;Monthly IDCW;1088.1296;24-Dec-2026
-140185;INF754K01HJ8;INF754K01HB5;Edelweiss Liquid Fund;Regular Plan;Weekly IDCW;1215.5367;24-Dec-2026
-140176;INF754K01HE9;-;Edelweiss Liquid Fund;;;3327.5315;24-Dec-2026
-140178;-;INF754K01HG4;Edelweiss Liquid Fund;;;1231.3004;24-Dec-2026
-140177;-;INF754K01HF6;Edelweiss Liquid Fund;;;1192.6335;24-Dec-2026
-140180;-;INF754K01HI0;Edelweiss Liquid Fund;;;1250.1338;24-Dec-2026
+140194;INF754K01GY9;-;Edelweiss Liquid Fund;Direct Plan;Bonus;2176.3205;27-Dec-2026
+140196;INF754K01GM4;-;Edelweiss Liquid Fund;Direct Plan;Growth;3740.7937;27-Dec-2026
+140198;INF754K01GO0;INF754K01GN2;Edelweiss Liquid Fund;Direct Plan;IDCW;3586.727;27-Dec-2026
+140192;INF754K01GX1;INF754K01GT9;Edelweiss Liquid Fund;Direct Plan;Annual IDCW;3586.6854;27-Dec-2026
+140193;-;INF754K01GP7;Edelweiss Liquid Fund;Direct Plan;Daily IDCW;1194.0574;27-Dec-2026
+140199;INF754K01GV5;INF754K01GR3;Edelweiss Liquid Fund;Direct Plan;Fortnightly IDCW;2479.0351;27-Dec-2026
+140197;INF754K01GW3;INF754K01GS1;Edelweiss Liquid Fund;Direct Plan;Monthly IDCW;1004.6821;27-Dec-2026
+140195;INF754K01GU7;INF754K01GQ5;Edelweiss Liquid Fund;Direct Plan;Weekly IDCW;2174.9989;27-Dec-2026
+140189;INF754K01HR1;-;Edelweiss Liquid Fund;;;2132.7611;27-Dec-2026
+140182;INF754K01GZ6;-;Edelweiss Liquid Fund;Regular Plan;Growth;3661.1759;27-Dec-2026
+140190;INF754K01GK8;INF754K01GL6;Edelweiss Liquid Fund;Regular Plan;IDCW;3507.1498;27-Dec-2026
+140188;INF754K01HQ3;INF754K01HP5;Edelweiss Liquid Fund;Regular Plan;Annual IDCW;2379.1861;27-Dec-2026
+140181;-;INF754K01HA7;Edelweiss Liquid Fund;Regular Plan;IDCW;1355.6282;27-Dec-2026
+140184;INF754K01HK6;INF754K01HC3;Edelweiss Liquid Fund;Regular Plan;Fortnightly IDCW;2157.8915;27-Dec-2026
+140183;INF754K01HL4;INF754K01HD1;Edelweiss Liquid Fund;Regular Plan;Monthly IDCW;1082.8611;27-Dec-2026
+140185;INF754K01HJ8;INF754K01HB5;Edelweiss Liquid Fund;Regular Plan;Weekly IDCW;1216.2807;27-Dec-2026
+140176;INF754K01HE9;-;Edelweiss Liquid Fund;;;3329.569;27-Dec-2026
+140178;-;INF754K01HG4;Edelweiss Liquid Fund;;;1232.0543;27-Dec-2026
+140177;-;INF754K01HF6;Edelweiss Liquid Fund;;;1193.368;27-Dec-2026
+140180;-;INF754K01HI0;Edelweiss Liquid Fund;;;1244.0819;27-Dec-2026
  
 Franklin Templeton Mutual Fund
  
 100541;-;INF090I01BA3;Franklin India Liquid Fund;Regular Plan;Daily IDCW;1508.8499;24-Dec-2026
-100538;INF090I01BB1;-;Franklin India Liquid Fund;Regular Plan;Growth;6417.9247;24-Dec-2026
+100538;INF090I01BB1;-;Franklin India Liquid Fund;Regular Plan;Growth;6419.0908;25-Dec-2026
 100537;INF090I01BL0;INF090I01BI6;Franklin India Liquid Fund;Regular Plan;Weekly IDCW;1244.8634;24-Dec-2026
-118577;INF090I01JV2;-;Franklin India Liquid Fund;Direct Plan;Super Institutional Growth;4348.9110;24-Dec-2026
+118577;INF090I01JV2;-;Franklin India Liquid Fund;Direct Plan;Super Institutional Growth;4349.7874;25-Dec-2026
 100547;-;INF090I01BF2;Franklin India Liquid Fund;Regular Plan;Super Institutional Daily IDCW;1000.0000;24-Dec-2026
 118578;INF090I01JW0;-;Franklin India Liquid Fund;Direct Plan;Super Institutional Daily IDCW;1002.7792;24-Dec-2026
 118579;INF090I01JX8;INF090I01JY6;Franklin India Liquid Fund;Direct Plan;Super Institutional Weekly IDCW;1022.5161;24-Dec-2026
-100546;INF090I01BG0;-;Franklin India Liquid Fund;Regular Plan;Super Institutional Growth;4309.2941;24-Dec-2026
+100546;INF090I01BG0;-;Franklin India Liquid Fund;Regular Plan;Super Institutional Growth;4310.1558;25-Dec-2026
 100548;INF090I01BM8;INF090I01BH8;Franklin India Liquid Fund;Regular Plan;Super Institutional Weekly IDCW;1039.9251;24-Dec-2026
 139892;INF090I01LR6;-;Franklin India Liquid Fund;Regular Plan;Unclaimed IDCW Investor Education Plan - Growth;10.0000;24-Dec-2026
 139890;INF090I01LP0;-;Franklin India Liquid Fund;Regular Plan;Unclaimed IDCW Plan - Growth;18.3513;24-Dec-2026
@@ -618,14 +618,14 @@ Franklin Templeton Mutual Fund
  
 HDFC Mutual Fund
  
-119091;INF179KB1HP9;-;HDFC Liquid Fund;Direct Plan;Growth Option;5675.726;24-Dec-2026
-100868;INF179KB1HK0;-;HDFC Liquid Fund;Regular Plan;Growth Option;5607.3052;24-Dec-2026
-100875;-;INF179KB1IC5;HDFC Liquid Fund;Regular Plan;IDCW Daily;1019.82;24-Dec-2026
-119089;-;INF179KB1HV7;HDFC Liquid Fund;Direct Plan;IDCW Daily;1019.82;24-Dec-2026
-100876;INF179KB1HM6;INF179KB1HL8;HDFC Liquid Fund;Regular Plan;IDCW Monthly;1030.8242;24-Dec-2026
-119090;INF179KB1HO2;INF179KB1HQ7;HDFC Liquid Fund;Direct Plan;IDCW Monthly;1030.8885;24-Dec-2026
-100874;INF179KB1ID3;-;HDFC Liquid Fund;Regular Plan;IDCW Plan Weekly;1031.3711;24-Dec-2026
-119088;-;-;HDFC Liquid Fund;Direct Plan;IDCW Weekly;1031.3791;24-Dec-2026
+119091;INF179KB1HP9;-;HDFC Liquid Fund;Direct Plan;Growth Option;5679.1206;27-Dec-2026
+100868;INF179KB1HK0;-;HDFC Liquid Fund;Regular Plan;Growth Option;5610.6154;27-Dec-2026
+100875;-;INF179KB1IC5;HDFC Liquid Fund;Regular Plan;IDCW Daily;1019.82;27-Dec-2026
+119089;-;INF179KB1HV7;HDFC Liquid Fund;Direct Plan;IDCW Daily;1019.82;27-Dec-2026
+100876;INF179KB1HM6;INF179KB1HL8;HDFC Liquid Fund;Regular Plan;IDCW Monthly;1031.4327;27-Dec-2026
+119090;INF179KB1HO2;INF179KB1HQ7;HDFC Liquid Fund;Direct Plan;IDCW Monthly;1031.5051;27-Dec-2026
+100874;INF179KB1ID3;-;HDFC Liquid Fund;Regular Plan;IDCW Plan Weekly;1031.9799;27-Dec-2026
+119088;-;-;HDFC Liquid Fund;Direct Plan;IDCW Weekly;1031.996;27-Dec-2026
 100878;INF179K01KP9;-;HDFC Liquid Fund;;;10;14-Apr-2015
 100881;INF179K01KS3;-;HDFC Liquid Fund;;;10;14-May-2012
 100872;INF179K01KQ7;-;HDFC Liquid Fund;;;10.0000;17-Dec-2012
@@ -635,25 +635,25 @@ ICICI Prudential Mutual Fund
 100357;INF109K01UU5;INF109K01UT7;ICICI Prudential Liquid Fund;;;101.4288;16-Sep-2022
 100359;INF109K01VJ6;-;ICICI Prudential Liquid Fund;;;118.5152;24-Apr-2020
 130933;INF109KA1G94;-;ICICI Prudential Liquid Fund -;;;121.0704;08-Mar-2017
-103343;INF109K01VP3;-;ICICI Prudential Liquid Fund -;Regular Plan;Daily IDCW;100.1482;24-Dec-2026
+103343;INF109K01VP3;-;ICICI Prudential Liquid Fund -;Regular Plan;Daily IDCW;100.1482;27-Dec-2026
 120198;INF109K01P99;INF109K01Q07;ICICI Prudential Liquid Fund -;;;103.9850;16-Sep-2022
 120187;INF109K01Q56;INF109K01Q64;ICICI Prudential Liquid Fund -;;;106.7325;16-Sep-2022
-120191;INF109K01Q31;INF109K01Q23;ICICI Prudential Liquid Fund -;Direct Plan;IDCW;198.3777;24-Dec-2026
-120188;-;INF109K01Q15;ICICI Prudential Liquid Fund -;Direct Plan;Daily IDCW;100.1082;24-Dec-2026
-120197;INF109K01Q49;-;ICICI Prudential Liquid Fund -;Direct Plan;Growth;427.7241;24-Dec-2026
+120191;INF109K01Q31;INF109K01Q23;ICICI Prudential Liquid Fund -;Direct Plan;IDCW;198.4993;27-Dec-2026
+120188;-;INF109K01Q15;ICICI Prudential Liquid Fund -;Direct Plan;Daily IDCW;100.1082;27-Dec-2026
+120197;INF109K01Q49;-;ICICI Prudential Liquid Fund -;Direct Plan;Growth;427.9864;27-Dec-2026
 120189;INF109K01R06;-;ICICI Prudential Liquid Fund -;;;100.4287;16-Sep-2022
 120196;INF109K01Q72;INF109K01Q80;ICICI Prudential Liquid Fund -;;;102.2043;16-Sep-2022
-120190;INF109K01Q98;-;ICICI Prudential Liquid Fund -;Direct Plan;Weekly IDCW;100.2146;24-Dec-2026
+120190;INF109K01Q98;-;ICICI Prudential Liquid Fund -;Direct Plan;Weekly IDCW;100.2761;27-Dec-2026
 130934;INF109KA1G86;-;ICICI Prudential Liquid Fund -;;;149.1904;24-Apr-2020
-103340;INF109K01VQ1;-;ICICI Prudential Liquid Fund -;Regular Plan;Growth;422.9722;24-Dec-2026
+103340;INF109K01VQ1;-;ICICI Prudential Liquid Fund -;Regular Plan;Growth;423.2281;27-Dec-2026
 104308;INF109K01UX9;INF109K01UW1;ICICI Prudential Liquid Fund -;;;105.6475;16-Sep-2022
-115505;INF109K01VU3;INF109K01VT5;ICICI Prudential Liquid Fund -;Regular Plan;IDCW Others;196.5754;24-Dec-2026
+115505;INF109K01VU3;INF109K01VT5;ICICI Prudential Liquid Fund -;Regular Plan;IDCW Others;196.6943;27-Dec-2026
 103344;INF109K01VH0;-;ICICI Prudential Liquid Fund -;;;275.6151;24-Apr-2020
 139434;INF109KB1WR9;-;ICICI Prudential Liquid Fund -;;;137.2884;30-Nov-2021
 139432;INF109KB1WS7;-;ICICI Prudential Liquid Fund -;;;100.0000;30-Nov-2021
 139433;INF109KB1WQ1;-;ICICI Prudential Liquid Fund -;;;137.2884;30-Nov-2021
 139431;INF109KB1WT5;-;ICICI Prudential Liquid Fund -;;;100.0000;30-Nov-2021
-103342;INF109K01VS7;-;ICICI Prudential Liquid Fund -;Regular Plan;Weekly IDCW;100.1887;24-Dec-2026
+103342;INF109K01VS7;-;ICICI Prudential Liquid Fund -;Regular Plan;Weekly IDCW;100.2493;27-Dec-2026
 103341;INF109K01VR9;-;ICICI Prudential Liquid Fund -;;;100.3202;16-Sep-2022
 112119;INF109K01VD9;INF109K01VC1;ICICI Prudential Liquid Fund -;;;103.8506;16-Sep-2022
 101748;INF109K01VE7;-;ICICI Prudential Liquid Fund-;;;118.5022;24-Apr-2020
@@ -667,28 +667,28 @@ ICICI Prudential Mutual Fund
 ITI Mutual Fund
  
 147161;INF00XX01366;INF00XX01333;ITI Liquid Fund;Direct Plan;Annually IDCW Option;1499.6381;20-Dec-2026
-147158;-;INF00XX01291;ITI Liquid Fund;Direct Plan;Daily IDCW Option;1001.0001;24-Dec-2026
+147158;-;INF00XX01291;ITI Liquid Fund;Direct Plan;Daily IDCW Option;1001.0000;27-Dec-2026
 147160;INF00XX01341;INF00XX01317;ITI Liquid Fund;Direct Plan;Fortnightly IDCW Option;1003.0408;24-Aug-2026
-147157;INF00XX01283;-;ITI Liquid Fund;Direct Plan;Growth Option;1498.3886;24-Dec-2026
-147163;INF00XX01358;INF00XX01325;ITI Liquid Fund;Direct Plan;Monthly IDCW Option;1005.4732;24-Dec-2026
-147159;-;INF00XX01309;ITI Liquid Fund;Direct Plan;Weekly IDCW Option;1001.2490;24-Dec-2026
+147157;INF00XX01283;-;ITI Liquid Fund;Direct Plan;Growth Option;1499.2528;27-Dec-2026
+147163;INF00XX01358;INF00XX01325;ITI Liquid Fund;Direct Plan;Monthly IDCW Option;1001.1924;27-Dec-2026
+147159;-;INF00XX01309;ITI Liquid Fund;Direct Plan;Weekly IDCW Option;1001.8268;27-Dec-2026
 147162;INF00XX01275;INF00XX01242;ITI Liquid Fund;Regular Plan;Annually IDCW Option;1493.3766;20-Dec-2026
-147154;-;INF00XX01200;ITI Liquid Fund;Regular Plan;Daily IDCW Option;1001.0000;24-Dec-2026
+147154;-;INF00XX01200;ITI Liquid Fund;Regular Plan;Daily IDCW Option;1001.0000;27-Dec-2026
 147155;INF00XX01259;INF00XX01226;ITI Liquid Fund;Regular Plan;Fortnightly Income Distribution cum capital withdrawal option Option;1002.8013;20-Dec-2026
-147153;INF00XX01192;-;ITI Liquid Fund;Regular Plan;Growth Option;1483.0881;24-Dec-2026
-147156;INF00XX01267;INF00XX01234;ITI Liquid Fund;Regular Plan;Monthly IDCW Option;1000.8951;24-Dec-2026
-147164;-;INF00XX01218;ITI Liquid Fund;Regular Plan;Weekly IDCW Option;1001.2464;24-Dec-2026
+147153;INF00XX01192;-;ITI Liquid Fund;Regular Plan;Growth Option;1483.9338;27-Dec-2026
+147156;INF00XX01267;INF00XX01234;ITI Liquid Fund;Regular Plan;Monthly IDCW Option;1001.2028;27-Dec-2026
+147164;-;INF00XX01218;ITI Liquid Fund;Regular Plan;Weekly IDCW Option;1001.8176;27-Dec-2026
  
 LIC Mutual Fund
  
-120248;INF767K01DL5;INF767K01DM3;LIC MF Liquid Fund;Direct Plan;Daily IDCW;1035.2975;25-Dec-2026
-120249;INF767K01DN1;-;LIC MF Liquid Fund;Direct Plan;Growth;5248.8384;25-Dec-2026
-151930;INF397L01AK7;INF397L01AJ9;LIC MF Liquid Fund;Direct Plan;Monthly IDCW;1273.5181;25-Dec-2026
-151932;INF397L01AM3;INF397L01AL5;LIC MF Liquid Fund;Direct Plan;Weekly IDCW;1138.0744;25-Dec-2026
-101184;INF767K01IQ3;INF767K01IR1;LIC MF Liquid Fund;Regular Plan;Daily IDCW;1000.1751;25-Dec-2026
-101185;INF767K01IS9;-;LIC MF Liquid Fund;Regular Plan;Growth;5168.0948;25-Dec-2026
-151928;INF397L01976;INF397L01968;LIC MF Liquid Fund;Regular Plan;Monthly IDCW;1251.4222;25-Dec-2026
-151927;INF397L01950;INF397L01943;LIC MF Liquid Fund;Regular Plan;Weekly IDCW;1002.5518;25-Dec-2026
+120248;INF767K01DL5;INF767K01DM3;LIC MF Liquid Fund;Direct Plan;Daily IDCW;1035.2975;27-Dec-2026
+120249;INF767K01DN1;-;LIC MF Liquid Fund;Direct Plan;Growth;5250.981;27-Dec-2026
+151930;INF397L01AK7;INF397L01AJ9;LIC MF Liquid Fund;Direct Plan;Monthly IDCW;1274.038;27-Dec-2026
+151932;INF397L01AM3;INF397L01AL5;LIC MF Liquid Fund;Direct Plan;Weekly IDCW;1138.539;27-Dec-2026
+101184;INF767K01IQ3;INF767K01IR1;LIC MF Liquid Fund;Regular Plan;Daily IDCW;1000.1751;27-Dec-2026
+101185;INF767K01IS9;-;LIC MF Liquid Fund;Regular Plan;Growth;5170.1845;27-Dec-2026
+151928;INF397L01976;INF397L01968;LIC MF Liquid Fund;Regular Plan;Monthly IDCW;1251.9282;27-Dec-2026
+151927;INF397L01950;INF397L01943;LIC MF Liquid Fund;Regular Plan;Weekly IDCW;1002.9572;27-Dec-2026
  
 Motilal Oswal Mutual Fund
  
@@ -711,16 +711,16 @@ Motilal Oswal Mutual Fund
  
 Navi Mutual Fund
  
-119163;-;INF959L01GK1;Navi Liquid Fund;Direct Plan;Daily IDCW - ReInvestment;10.0129;24-Dec-2026
-119161;INF959L01GG9;INF959L01GH7;Navi Liquid Fund;Direct Plan;Monthly IDCW - Payout;10.0583;24-Dec-2026
-119162;INF959L01GI5;INF959L01GJ3;Navi Liquid Fund;Direct Plan;Weekly IDCW - Payout;10.0087;24-Dec-2026
-112645;-;INF959L01GM7;Navi Liquid Fund;Regular Plan;Daily IDCW;10.0129;24-Dec-2026
-112647;INF959L01GN5;INF959L01GO3;Navi Liquid Fund;Regular Plan;Monthly IDCW;10.0578;24-Dec-2026
-112646;INF959L01GP0;INF959L01GQ8;Navi Liquid Fund;Regular Plan;Weekly IDCW;10.0091;24-Dec-2026
-119164;INF959L01GF1;-;Navi Liquid Fund;;;31.1266;24-Dec-2026
-112636;INF959L01GL9;-;Navi Liquid Fund;Regular Plan;Growth Option;30.8271;24-Dec-2026
-140437;INF959L01CO2;-;Navi Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan less than 3 years;10;24-Dec-2026
-139386;INF959L01CN4;-;Navi Liquid Fund;Regular Plan;Unclaimed Redemption and Dividend Plan less than 3 years;31.0297;24-Dec-2026
+119163;-;INF959L01GK1;Navi Liquid Fund;Direct Plan;Daily IDCW - ReInvestment;10.0129;27-Dec-2026
+119161;INF959L01GG9;INF959L01GH7;Navi Liquid Fund;Direct Plan;Monthly IDCW - Payout;10.0182;27-Dec-2026
+119162;INF959L01GI5;INF959L01GJ3;Navi Liquid Fund;Direct Plan;Weekly IDCW - Payout;10.0144;27-Dec-2026
+112645;-;INF959L01GM7;Navi Liquid Fund;Regular Plan;Daily IDCW;10.0129;27-Dec-2026
+112647;INF959L01GN5;INF959L01GO3;Navi Liquid Fund;Regular Plan;Monthly IDCW;10.0181;27-Dec-2026
+112646;INF959L01GP0;INF959L01GQ8;Navi Liquid Fund;Regular Plan;Weekly IDCW;10.0147;27-Dec-2026
+119164;INF959L01GF1;-;Navi Liquid Fund;;;31.1443;27-Dec-2026
+112636;INF959L01GL9;-;Navi Liquid Fund;Regular Plan;Growth Option;30.8444;27-Dec-2026
+140437;INF959L01CO2;-;Navi Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan less than 3 years;10;27-Dec-2026
+139386;INF959L01CN4;-;Navi Liquid Fund;Regular Plan;Unclaimed Redemption and Dividend Plan less than 3 years;31.0475;27-Dec-2026
  
 Nippon India Mutual Fund
  
@@ -775,25 +775,25 @@ PGIM India Mutual Fund
  
 PPFAS Mutual Fund
  
-143263;-;INF879O01118;Parag Parikh Liquid Fund;Direct Plan;Daily Reinvestment of IDCW;1000.5405;26-Dec-2026
-143269;INF879O01068;-;Parag Parikh Liquid Fund;Direct Plan;Growth;1598.9243;26-Dec-2026
-143262;INF879O01076;INF879O01084;Parag Parikh Liquid Fund;Direct Plan;Monthly IDCW Payout;1007.9516;26-Dec-2026
-143265;-;INF879O01134;Parag Parikh Liquid Fund;Direct Plan;Weekly Reinvestment of IDCW;1001.7778;26-Dec-2026
-143264;-;INF879O01126;Parag Parikh Liquid Fund;Regular Plan;Daily Reinvestment of IDCW;1000.5404;26-Dec-2026
-143260;INF879O01035;-;Parag Parikh Liquid Fund;Regular Plan;Growth;1585.1459;26-Dec-2026
-143261;INF879O01043;INF879O01050;Parag Parikh Liquid Fund;Regular Plan;Monthly IDCW Payout;1007.8840;26-Dec-2026
-143266;-;INF879O01142;Parag Parikh Liquid Fund;Regular Plan;Weekly Reinvestment of IDCW;1001.7636;26-Dec-2026
+143263;-;INF879O01118;Parag Parikh Liquid Fund;Direct Plan;Daily Reinvestment of IDCW;1000.5405;27-Dec-2026
+143269;INF879O01068;-;Parag Parikh Liquid Fund;Direct Plan;Growth;1599.2453;27-Dec-2026
+143262;INF879O01076;INF879O01084;Parag Parikh Liquid Fund;Direct Plan;Monthly IDCW Payout;1008.1540;27-Dec-2026
+143265;-;INF879O01134;Parag Parikh Liquid Fund;Direct Plan;Weekly Reinvestment of IDCW;1001.9790;27-Dec-2026
+143264;-;INF879O01126;Parag Parikh Liquid Fund;Regular Plan;Daily Reinvestment of IDCW;1000.5404;27-Dec-2026
+143260;INF879O01035;-;Parag Parikh Liquid Fund;Regular Plan;Growth;1585.4601;27-Dec-2026
+143261;INF879O01043;INF879O01050;Parag Parikh Liquid Fund;Regular Plan;Monthly IDCW Payout;1008.0838;27-Dec-2026
+143266;-;INF879O01142;Parag Parikh Liquid Fund;Regular Plan;Weekly Reinvestment of IDCW;1001.9622;27-Dec-2026
  
 quant Mutual Fund
  
-120837;INF966L01820;-;Quant Liquid Fund;Direct Plan;Growth Option;46.2502;24-Dec-2026
-103225;INF966L01317;-;Quant Liquid Fund;Regular Plan;Growth Option;44.8787;24-Dec-2026
-120838;INF966L01796;INF966L01812;Quant Liquid Fund;Direct Plan;Monthly IDCW Option;15.8528;24-Dec-2026
-103228;INF966L01291;INF966L01309;Quant Liquid Fund;Regular Plan;Monthly IDCW Option;15.2194;24-Dec-2026
-120839;INF966L01788;INF966L01804;Quant Liquid Fund;Direct Plan;Weekly IDCW Option;14.7331;24-Dec-2026
-103227;INF966L01499;INF966L01283;Quant Liquid Fund;Regular Plan;Weekly IDCW Option;14.5277;24-Dec-2026
-120836;-;INF966L01770;Quant Liquid Fund;Direct Plan;Daily IDCW Option;13.1238;24-Dec-2026
-103226;-;INF966L01275;Quant Liquid Fund;Regular Plan;Daily IDCW Option;12.5619;24-Dec-2026
+120837;INF966L01820;-;Quant Liquid Fund;Direct Plan;Growth Option;46.2776;27-Dec-2026
+103225;INF966L01317;-;Quant Liquid Fund;Regular Plan;Growth Option;44.9042;27-Dec-2026
+120838;INF966L01796;INF966L01812;Quant Liquid Fund;Direct Plan;Monthly IDCW Option;15.8621;27-Dec-2026
+103228;INF966L01291;INF966L01309;Quant Liquid Fund;Regular Plan;Monthly IDCW Option;15.2281;27-Dec-2026
+120839;INF966L01788;INF966L01804;Quant Liquid Fund;Direct Plan;Weekly IDCW Option;14.7418;27-Dec-2026
+103227;INF966L01499;INF966L01283;Quant Liquid Fund;Regular Plan;Weekly IDCW Option;14.536;27-Dec-2026
+120836;-;INF966L01770;Quant Liquid Fund;Direct Plan;Daily IDCW Option;13.1315;27-Dec-2026
+103226;-;INF966L01275;Quant Liquid Fund;Regular Plan;Daily IDCW Option;12.5691;27-Dec-2026
 148513;-;-;Quant Liquid Fund;Direct Plan;Unclaimed Dividend Investor Education Plan-Growth Option;10;15-Dec-2025
 148510;-;-;Quant Liquid Fund;Direct Plan;Unclaimed Dividend-Growth Option;13.5232;15-Dec-2025
 148511;-;-;Quant Liquid Fund;Direct Plan;Unclaimed Redemption Investor Education Plan;10;15-Dec-2025
@@ -814,16 +814,16 @@ Quantum Mutual Fund
  
 SBI Mutual Fund
  
-119804;INF200K01UR8;INF200K01US6;SBI LIQUID FUND;Direct Plan;IDCW;1475.6205;24-Dec-2026
-119805;-;INF200K01UQ0;SBI LIQUID FUND;Direct Plan;IDCW;1144.0475;24-Dec-2026
-119799;INF200K01UU2;INF200K01UV0;SBI LIQUID FUND;Direct Plan;IDCW;1385.4972;24-Dec-2026
-119800;INF200K01UT4;-;SBI LIQUID FUND;Direct Plan;Growth;4518.8149;24-Dec-2026
-105274;INF200K01LU1;-;SBI LIQUID FUND;Regular Plan;Growth;4508.5608;24-Dec-2026
-105275;-;INF200K01LR7;SBI LIQUID FUND;Regular Plan;IDCW;1448.4399;24-Dec-2026
-105281;-;INF200K01LX5;SBI LIQUID FUND;Regular Plan;IDCW;1140.7352;24-Dec-2026
-105283;INF200K01LY3;INF200K01LZ0;SBI LIQUID FUND;Regular Plan;IDCW;1465.7659;24-Dec-2026
-105282;INF200K01MB9;INF200K01MC7;SBI LIQUID FUND;Regular Plan;IDCW;1378.6058;24-Dec-2026
-105280;INF200K01MA1;-;SBI LIQUID FUND;Regular Plan;Growth;4466.3287;24-Dec-2026
+119804;INF200K01UR8;INF200K01US6;SBI LIQUID FUND;Direct Plan;IDCW;1475.9180;25-Dec-2026
+119805;-;INF200K01UQ0;SBI LIQUID FUND;Direct Plan;IDCW;1144.2781;25-Dec-2026
+119799;INF200K01UU2;INF200K01UV0;SBI LIQUID FUND;Direct Plan;IDCW;1385.7765;25-Dec-2026
+119800;INF200K01UT4;-;SBI LIQUID FUND;Direct Plan;Growth;4519.7258;25-Dec-2026
+105274;INF200K01LU1;-;SBI LIQUID FUND;Regular Plan;Growth;4509.4578;25-Dec-2026
+105275;-;INF200K01LR7;SBI LIQUID FUND;Regular Plan;IDCW;1448.7282;25-Dec-2026
+105281;-;INF200K01LX5;SBI LIQUID FUND;Regular Plan;IDCW;1140.9622;25-Dec-2026
+105283;INF200K01LY3;INF200K01LZ0;SBI LIQUID FUND;Regular Plan;IDCW;1466.0576;25-Dec-2026
+105282;INF200K01MB9;INF200K01MC7;SBI LIQUID FUND;Regular Plan;IDCW;1378.8802;25-Dec-2026
+105280;INF200K01MA1;-;SBI LIQUID FUND;Regular Plan;Growth;4467.2175;25-Dec-2026
  
 Sundaram Mutual Fund
  
@@ -831,10 +831,10 @@ Sundaram Mutual Fund
 149742;-;INF903JA1JI7;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;Bonus;1274.1205;27-Jun-2025
 149663;-;INF173K01GT2;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.6367;13-Sep-2024
 149658;-;INF173K01DB7;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.8893;13-Sep-2024
-149664;INF173K01GU0;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;GROWTH;2556.4487;24-Dec-2026
-149660;INF173K01DD3;INF173K01DE1;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1052.3215;24-Dec-2026
-149662;INF173K01GV8;INF173K01GW6;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1056.3865;24-Dec-2026
-149661;INF173K01DA9;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;GROWTH;2519.1575;24-Dec-2026
+149664;INF173K01GU0;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;GROWTH;2557.9940;27-Dec-2026
+149660;INF173K01DD3;INF173K01DE1;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1052.9383;27-Dec-2026
+149662;INF173K01GV8;INF173K01GW6;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1057.0251;27-Dec-2026
+149661;INF173K01DA9;-;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;GROWTH;2520.6341;27-Dec-2026
 149738;-;INF903JA1JJ5;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1028.1920;13-Sep-2024
 149737;-;INF903JA1JH9;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;Bonus;1280.5417;27-Jun-2025
 149739;-;INF903JA1JF3;Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1028.0322;13-Sep-2024
@@ -845,12 +845,12 @@ Sundaram Mutual Fund
  
 Tata Mutual Fund
  
-153689;-;INF277KA1EE2;Tata Liquid Fund;Direct Plan;Weekly IDCW Reinvestment Option;1070.7520;24-Dec-2026
-153688;-;INF277KA1EF9;Tata Liquid Fund;Regular Plan;Weekly IDCW Reinvestment Option;1065.6442;24-Dec-2026
-102672;INF277K01YD8;-;Tata Liquid Fund;Regular Plan;Growth Option;4501.3622;24-Dec-2026
-119862;-;INF277K012D2;Tata Liquid Fund;Direct Plan;Daily Reinvestment of IDCW Option;1001.5187;24-Dec-2026
-119861;INF277K01YE6;-;Tata Liquid Fund;Direct Plan;Growth Option;4563.7298;24-Dec-2026
-101714;-;INF277K011D4;Tata Liquid Fund;Regular Plan;Daily Reinvestment of IDCW Option;1001.5157;24-Dec-2026
+153689;-;INF277KA1EE2;Tata Liquid Fund;Direct Plan;Weekly IDCW Reinvestment Option;1071.4130;27-Dec-2026
+153688;-;INF277KA1EF9;Tata Liquid Fund;Regular Plan;Weekly IDCW Reinvestment Option;1066.2881;27-Dec-2026
+102672;INF277K01YD8;-;Tata Liquid Fund;Regular Plan;Growth Option;4504.0819;27-Dec-2026
+119862;-;INF277K012D2;Tata Liquid Fund;Direct Plan;Daily Reinvestment of IDCW Option;1001.5187;27-Dec-2026
+119861;INF277K01YE6;-;Tata Liquid Fund;Direct Plan;Growth Option;4566.5472;27-Dec-2026
+101714;-;INF277K011D4;Tata Liquid Fund;Regular Plan;Daily Reinvestment of IDCW Option;1001.5157;27-Dec-2026
  
 Taurus Mutual Fund
  
@@ -859,14 +859,14 @@ Taurus Mutual Fund
  
 The Wealth Company Mutual Fund
  
-153887;-;INF2F0001073;The Wealth Company Liquid Fund;Direct Plan;Daily IDCW;1002.0034;24-Dec-2026
-153883;INF2F0001081;-;The Wealth Company Liquid Fund;Direct Plan;Growth;1079.5486;24-Dec-2026
-153884;INF2F0001107;INF2F0001099;The Wealth Company Liquid Fund;Direct Plan;Monthly IDCW;1007.2016;24-Dec-2026
-153889;INF2F0001123;INF2F0001115;The Wealth Company Liquid Fund;Direct Plan;Weekly IDCW;1002.2685;24-Dec-2026
-153886;-;INF2F0001131;The Wealth Company Liquid Fund;Regular Plan;Daily IDCW;1002;24-Dec-2026
-153888;INF2F0001149;-;The Wealth Company Liquid Fund;Regular Plan;Growth;1077.4584;24-Dec-2026
-153890;INF2F0001164;INF2F0001156;The Wealth Company Liquid Fund;Regular Plan;Monthly IDCW;1007.0348;24-Dec-2026
-153885;INF2F0001180;INF2F0001172;The Wealth Company Liquid Fund;Regular Plan;Weekly IDCW;1002.2435;24-Dec-2026
+153887;-;INF2F0001073;The Wealth Company Liquid Fund;Direct Plan;Daily IDCW;1002.0034;27-Dec-2026
+153883;INF2F0001081;-;The Wealth Company Liquid Fund;Direct Plan;Growth;1080.2071;27-Dec-2026
+153884;INF2F0001107;INF2F0001099;The Wealth Company Liquid Fund;Direct Plan;Monthly IDCW;1002.0001;27-Dec-2026
+153889;INF2F0001123;INF2F0001115;The Wealth Company Liquid Fund;Direct Plan;Weekly IDCW;1002.8803;27-Dec-2026
+153886;-;INF2F0001131;The Wealth Company Liquid Fund;Regular Plan;Daily IDCW;1002;27-Dec-2026
+153888;INF2F0001149;-;The Wealth Company Liquid Fund;Regular Plan;Growth;1078.1001;27-Dec-2026
+153890;INF2F0001164;INF2F0001156;The Wealth Company Liquid Fund;Regular Plan;Monthly IDCW;1002;27-Dec-2026
+153885;INF2F0001180;INF2F0001172;The Wealth Company Liquid Fund;Regular Plan;Weekly IDCW;1002.8403;27-Dec-2026
  
 Trust Mutual Fund
  
@@ -881,25 +881,25 @@ Trust Mutual Fund
  
 Unifi Mutual Fund
  
-153570;INF1MIY01056;-;UNIFI LIQUID FUND;Direct Plan;GROWTH;1091.6804;24-Dec-2026
-153571;INF1MIY01064;-;UNIFI LIQUID FUND;Regular Plan;GROWTH;1090.6088;24-Dec-2026
+153570;INF1MIY01056;-;UNIFI LIQUID FUND;Direct Plan;GROWTH;1092.2177;27-Dec-2026
+153571;INF1MIY01064;-;UNIFI LIQUID FUND;Regular Plan;GROWTH;1091.1402;27-Dec-2026
  
 Union Mutual Fund
  
-115401;-;INF582M01021;Union Liquid Fund;Regular Plan;Daily IDCW Option;1001.4576;24-Dec-2026
-119301;-;INF582M01682;Union Liquid Fund;Direct Plan;Daily IDCW Option;1005.9572;24-Dec-2026
-119305;INF582M01724;INF582M01708;Union Liquid Fund;Direct Plan;Fortnightly IDCW Option;1003.7431;24-Dec-2026
-119303;INF582M01674;-;Union Liquid Fund;Direct Plan;Growth Option;2789.0026;24-Dec-2026
-119302;INF582M01732;INF582M01716;Union Liquid Fund;Direct Plan;Monthly IDCW Option;1006.4233;24-Dec-2026
-119304;-;INF582M01690;Union Liquid Fund;Direct Plan;Weekly IDCW Option;1001.6467;24-Dec-2026
-115399;INF582M01062;INF582M01047;Union Liquid Fund;Regular Plan;Fortnightly IDCW Option;1003.6929;24-Dec-2026
-115398;INF582M01013;-;Union Liquid Fund;Regular Plan;Growth Option;2751.3816;24-Dec-2026
-115400;INF582M01070;INF582M01054;Union Liquid Fund;Regular Plan;Monthly IDCW Option;1005.9170;24-Dec-2026
+115401;-;INF582M01021;Union Liquid Fund;Regular Plan;Daily IDCW Option;1001.4576;27-Dec-2026
+119301;-;INF582M01682;Union Liquid Fund;Direct Plan;Daily IDCW Option;1006.5722;27-Dec-2026
+119305;INF582M01724;INF582M01708;Union Liquid Fund;Direct Plan;Fortnightly IDCW Option;1004.3568;27-Dec-2026
+119303;INF582M01674;-;Union Liquid Fund;Direct Plan;Growth Option;2790.7078;27-Dec-2026
+119302;INF582M01732;INF582M01716;Union Liquid Fund;Direct Plan;Monthly IDCW Option;1007.0386;27-Dec-2026
+119304;-;INF582M01690;Union Liquid Fund;Direct Plan;Weekly IDCW Option;1002.2616;27-Dec-2026
+115399;INF582M01062;INF582M01047;Union Liquid Fund;Regular Plan;Fortnightly IDCW Option;1004.2983;27-Dec-2026
+115398;INF582M01013;-;Union Liquid Fund;Regular Plan;Growth Option;2753.0411;27-Dec-2026
+115400;INF582M01070;INF582M01054;Union Liquid Fund;Regular Plan;Monthly IDCW Option;1006.5237;27-Dec-2026
 142345;-;-;Union Liquid Fund;;Unclaimed Amounts Plan - IDCW Beyond 3 years;1000.0000;30-Nov-2021
 142344;-;-;Union Liquid Fund;;Unclaimed Amounts Plan - IDCW Upto 3 years;1167.6169;30-Nov-2021
 142343;-;-;Union Liquid Fund;;Unclaimed Amounts Plan - Redemption Beyond 3 years;1000.0000;30-Nov-2021
 142342;-;-;Union Liquid Fund;;Unclaimed Amounts Plan - Redemption Upto 3 years;1167.3290;30-Nov-2021
-115402;-;INF582M01039;Union Liquid Fund;Regular Plan;Weekly IDCW Option;1001.8893;24-Dec-2026
+115402;-;INF582M01039;Union Liquid Fund;Regular Plan;Weekly IDCW Option;1002.4937;27-Dec-2026
  
 Open Ended Schemes(Debt Scheme - Long Duration Fund)
  
@@ -1196,16 +1196,16 @@ Aditya Birla Sun Life Mutual Fund
  
 Bandhan Mutual Fund
  
-146190;INF194KB1462;INF194KB1470;BANDHAN Overnight Fund;Direct Plan;Daily IDCW;1000.0098;24-Dec-2026
-146191;INF194KB1447;-;BANDHAN Overnight Fund;Direct Plan;Growth;1492.8106;24-Dec-2026
-146183;INF194KB1496;INF194KB1504;BANDHAN Overnight Fund;Direct Plan;Monthly IDCW;1004.3889;24-Dec-2026
-146184;INF194KB1520;INF194KB1538;BANDHAN Overnight Fund;Direct Plan;Periodic IDCW;1360.4066;24-Dec-2026
-146192;INF194KB1553;INF194KB1561;BANDHAN Overnight Fund;Direct Plan;Weekly IDCW;1001.0124;24-Dec-2026
-146188;INF194KB1330;INF194KB1348;BANDHAN Overnight Fund;Regular Plan;Daily IDCW;1000.0098;24-Dec-2026
-146187;INF194KB1314;-;BANDHAN Overnight Fund;Regular Plan;Growth;1480.1815;24-Dec-2026
-146185;INF194KB1363;INF194KB1371;BANDHAN Overnight Fund;Regular Plan;Monthly IDCW;1004.3342;24-Dec-2026
-146189;INF194KB1421;INF194KB1439;BANDHAN Overnight Fund;Regular Plan;Weekly IDCW;1001.9197;24-Dec-2026
-146186;INF194KB1397;INF194KB1405;BANDHAN Overnight Fund;Regular Plan;Periodic IDCW;1354.3889;24-Dec-2026
+146190;INF194KB1462;INF194KB1470;BANDHAN Overnight Fund;Direct Plan;Daily IDCW;1000.0098;27-Dec-2026
+146191;INF194KB1447;-;BANDHAN Overnight Fund;Direct Plan;Growth;1493.5585;27-Dec-2026
+146183;INF194KB1496;INF194KB1504;BANDHAN Overnight Fund;Direct Plan;Monthly IDCW;1004.8933;27-Dec-2026
+146184;INF194KB1520;INF194KB1538;BANDHAN Overnight Fund;Direct Plan;Periodic IDCW;1361.0882;27-Dec-2026
+146192;INF194KB1553;INF194KB1561;BANDHAN Overnight Fund;Direct Plan;Weekly IDCW;1000.5096;27-Dec-2026
+146188;INF194KB1330;INF194KB1348;BANDHAN Overnight Fund;Regular Plan;Daily IDCW;1000.0098;27-Dec-2026
+146187;INF194KB1314;-;BANDHAN Overnight Fund;Regular Plan;Growth;1480.9109;27-Dec-2026
+146185;INF194KB1363;INF194KB1371;BANDHAN Overnight Fund;Regular Plan;Monthly IDCW;1004.8302;27-Dec-2026
+146189;INF194KB1421;INF194KB1439;BANDHAN Overnight Fund;Regular Plan;Weekly IDCW;1001.4276;27-Dec-2026
+146186;INF194KB1397;INF194KB1405;BANDHAN Overnight Fund;Regular Plan;Periodic IDCW;1355.0569;27-Dec-2026
  
 Bank of India Mutual Fund
  
@@ -1224,35 +1224,35 @@ Bank of India Mutual Fund
  
 DSP Mutual Fund
  
-146062;INF740KA1MC8;-;DSP Overnight Fund;Direct Plan;Growth;1499.2192;24-Dec-2026
-146065;-;INF740KA1OR2;DSP Overnight Fund;Direct Plan;Daily IDCW;1000.0099;24-Dec-2026
+146062;INF740KA1MC8;-;DSP Overnight Fund;Direct Plan;Growth;1499.9672;27-Dec-2026
+146065;-;INF740KA1OR2;DSP Overnight Fund;Direct Plan;Daily IDCW;1000.0099;27-Dec-2026
 146064;INF740KA1OS0;INF740KA1OT8;DSP Overnight Fund;Direct Plan;Weekly IDCW;1000.8946;22-May-2023
-146061;INF740KA1MB0;-;DSP Overnight Fund;Regular Plan;Growth;1489.7980;24-Dec-2026
-146066;-;INF740KA1OU6;DSP Overnight Fund;Regular Plan;Daily IDCW;1000.0099;24-Dec-2026
-146063;INF740KA1OV4;INF740KA1OW2;DSP Overnight Fund;Regular Plan;Weekly IDCW;1001.0619;24-Dec-2026
-149313;-;-;DSP Overnight Fund;;;10.0000;24-Dec-2026
-149312;-;-;DSP Overnight Fund;;;13.3547;24-Dec-2026
-149311;-;-;DSP Overnight Fund;;;10.0000;24-Dec-2026
-149310;-;-;DSP Overnight Fund;;;13.3547;24-Dec-2026
+146061;INF740KA1MB0;-;DSP Overnight Fund;Regular Plan;Growth;1490.5325;27-Dec-2026
+146066;-;INF740KA1OU6;DSP Overnight Fund;Regular Plan;Daily IDCW;1000.0099;27-Dec-2026
+146063;INF740KA1OV4;INF740KA1OW2;DSP Overnight Fund;Regular Plan;Weekly IDCW;1001.1747;27-Dec-2026
+149313;-;-;DSP Overnight Fund;;;10.0000;27-Dec-2026
+149312;-;-;DSP Overnight Fund;;;13.3613;27-Dec-2026
+149311;-;-;DSP Overnight Fund;;;10.0000;27-Dec-2026
+149310;-;-;DSP Overnight Fund;;;13.3613;27-Dec-2026
  
 Edelweiss Mutual Fund
  
-147551;INF754K01KD5;INF754K01KC7;Edelweiss Overnight Fund;Direct Plan;Annual IDCW;1376.6795;24-Dec-2026
-147557;-;INF754K01JW7;Edelweiss Overnight Fund;Direct Plan;Daily IDCW;1000.2666;24-Dec-2026
-147550;INF754K01JZ0;INF754K01JY3;Edelweiss Overnight Fund;Direct Plan;Fortnightly IDCW;1364.2236;24-Dec-2026
-147570;INF754K01JV9;-;Edelweiss Overnight Fund;Direct Plan;Growth;1447.7631;24-Dec-2026
-147554;INF754K01KB9;INF754K01KA1;Edelweiss Overnight Fund;Direct Plan;Monthly IDCW;1062.3921;24-Dec-2026
-147558;-;INF754K01JX5;Edelweiss Overnight Fund;Direct Plan;Weekly IDCW;1378.7737;24-Dec-2026
-147556;INF754K01KM6;INF754K01KL8;Edelweiss Overnight Fund;Regular Plan;Annual IDCW;1370.3766;24-Dec-2026
-147552;-;INF754K01KF0;Edelweiss Overnight Fund;Regular Plan;Daily IDCW;1008.3848;24-Dec-2026
-147549;INF754K01KI4;INF754K01KH6;Edelweiss Overnight Fund;Regular Plan;Fortnightly IDCW;1096.9263;24-Dec-2026
-147569;INF754K01KE3;-;Edelweiss Overnight Fund;Regular Plan;Growth;1441.9199;24-Dec-2026
-147555;INF754K01KK0;INF754K01KJ2;Edelweiss Overnight Fund;Regular Plan;Monthly IDCW;1009.0371;24-Dec-2026
-147553;-;INF754K01KG8;Edelweiss Overnight Fund;Regular Plan;Weekly IDCW;1016.8852;24-Dec-2026
-149476;-;-;Edelweiss Overnight Fund;;;1000;24-Dec-2026
-149477;-;-;Edelweiss Overnight Fund;;;1324.6242;24-Dec-2026
-149479;-;-;Edelweiss Overnight Fund;;;1000;24-Dec-2026
-149478;-;-;Edelweiss Overnight Fund;;;1324.6225;24-Dec-2026
+147551;INF754K01KD5;INF754K01KC7;Edelweiss Overnight Fund;Direct Plan;Annual IDCW;1377.3601;27-Dec-2026
+147557;-;INF754K01JW7;Edelweiss Overnight Fund;Direct Plan;Daily IDCW;1000.267;27-Dec-2026
+147550;INF754K01JZ0;INF754K01JY3;Edelweiss Overnight Fund;Direct Plan;Fortnightly IDCW;1364.9039;27-Dec-2026
+147570;INF754K01JV9;-;Edelweiss Overnight Fund;Direct Plan;Growth;1448.4787;27-Dec-2026
+147554;INF754K01KB9;INF754K01KA1;Edelweiss Overnight Fund;Direct Plan;Monthly IDCW;1057.8592;27-Dec-2026
+147558;-;INF754K01JX5;Edelweiss Overnight Fund;Direct Plan;Weekly IDCW;1379.4553;27-Dec-2026
+147556;INF754K01KM6;INF754K01KL8;Edelweiss Overnight Fund;Regular Plan;Annual IDCW;1371.0479;27-Dec-2026
+147552;-;INF754K01KF0;Edelweiss Overnight Fund;Regular Plan;Daily IDCW;1008.3848;27-Dec-2026
+147549;INF754K01KI4;INF754K01KH6;Edelweiss Overnight Fund;Regular Plan;Fortnightly IDCW;1097.4641;27-Dec-2026
+147569;INF754K01KE3;-;Edelweiss Overnight Fund;Regular Plan;Growth;1442.6266;27-Dec-2026
+147555;INF754K01KK0;INF754K01KJ2;Edelweiss Overnight Fund;Regular Plan;Monthly IDCW;1004.7719;27-Dec-2026
+147553;-;INF754K01KG8;Edelweiss Overnight Fund;Regular Plan;Weekly IDCW;1017.3836;27-Dec-2026
+149476;-;-;Edelweiss Overnight Fund;;;1000;27-Dec-2026
+149477;-;-;Edelweiss Overnight Fund;;;1325.2789;27-Dec-2026
+149479;-;-;Edelweiss Overnight Fund;;;1000;27-Dec-2026
+149478;-;-;Edelweiss Overnight Fund;;;1325.2772;27-Dec-2026
  
 Franklin Templeton Mutual Fund
  
@@ -1260,8 +1260,8 @@ Franklin Templeton Mutual Fund
 147212;-;INF090I01ST7;Franklin India Overnight Fund;Direct Plan;Daily IDCW;1000.0007;24-Dec-2026
 147211;INF090I01SR1;INF090I01SQ3;Franklin India Overnight Fund;Direct Plan;Weekly IDCW;1000.6559;24-Dec-2026
 147216;INF090I01SN0;INF090I01SP5;Franklin India Overnight Fund;Regular Plan;Weekly IDCW;1000.6536;24-Dec-2026
-147213;INF090I01SO8;-;Franklin India Overnight Fund;Regular Plan;Growth;1455.0097;24-Dec-2026
-147214;INF090I01SS9;-;Franklin India Overnight Fund;Direct Plan;Growth;1460.3873;24-Dec-2026
+147213;INF090I01SO8;-;Franklin India Overnight Fund;Regular Plan;Growth;1455.2448;25-Dec-2026
+147214;INF090I01SS9;-;Franklin India Overnight Fund;Direct Plan;Growth;1460.6251;25-Dec-2026
 149445;-;-;Franklin India Overnight Fund;Regular Plan;Unclaimed IDCW Investor Education;10.0000;24-Dec-2026
 149443;-;-;Franklin India Overnight Fund;Regular Plan;Unclaimed IDCW;13.2546;24-Dec-2026
 149444;-;-;Franklin India Overnight Fund;Regular Plan;Unclaimed Redemption Investor Education;10.0000;24-Dec-2026
@@ -1269,66 +1269,66 @@ Franklin Templeton Mutual Fund
  
 HDFC Mutual Fund
  
-119109;-;INF179KB1HY1;HDFC Overnight Fund;Direct Plan;IDCW Option;1042.66;24-Dec-2026
-101996;INF179KB1HS3;-;HDFC Overnight Fund;Regular Plan;Growth Option;4102.6367;24-Dec-2026
-119110;INF179KB1HT1;-;HDFC Overnight Fund;Direct Plan;Growth Option;4148.084;24-Dec-2026
-101997;-;INF179KB1IF8;HDFC Overnight Fund;Regular Plan;IDCW Option (Daily);1042.66;24-Dec-2026
+119109;-;INF179KB1HY1;HDFC Overnight Fund;Direct Plan;IDCW Option;1042.66;27-Dec-2026
+101996;INF179KB1HS3;-;HDFC Overnight Fund;Regular Plan;Growth Option;4104.6232;27-Dec-2026
+119110;INF179KB1HT1;-;HDFC Overnight Fund;Direct Plan;Growth Option;4150.1243;27-Dec-2026
+101997;-;INF179KB1IF8;HDFC Overnight Fund;Regular Plan;IDCW Option (Daily);1042.66;27-Dec-2026
  
 ICICI Prudential Mutual Fund
  
 145546;INF109KC19F6;INF109KC10G3;ICICI Prudential Overnight Fund;;;1032.7746;16-Sep-2022
-145547;-;INF109KC18E1;ICICI Prudential Overnight Fund;Regular Plan;Daily IDCW;1000.0050;24-Dec-2026
+145547;-;INF109KC18E1;ICICI Prudential Overnight Fund;Regular Plan;Daily IDCW;1000.0050;27-Dec-2026
 145550;INF109KC13H5;INF109KC14H3;ICICI Prudential Overnight Fund;;;1033.5731;16-Sep-2022
-145537;-;INF109KC12G9;ICICI Prudential Overnight Fund;Direct Plan;Daily IDCW;1000.0050;24-Dec-2026
+145537;-;INF109KC12G9;ICICI Prudential Overnight Fund;Direct Plan;Daily IDCW;1000.0050;27-Dec-2026
 145541;INF109KC18G6;INF109KC17G8;ICICI Prudential Overnight Fund;;;1000.1497;16-Sep-2022
-145536;INF109KC11G1;-;ICICI Prudential Overnight Fund;Direct Plan;Growth;1508.1818;24-Dec-2026
+145536;INF109KC11G1;-;ICICI Prudential Overnight Fund;Direct Plan;Growth;1508.9282;27-Dec-2026
 145545;INF109KC11H9;INF109KC12H7;ICICI Prudential Overnight Fund;;;1015.7798;16-Sep-2022
 145542;INF109KC13G7;INF109KC14G5;ICICI Prudential Overnight Fund;;;1002.3996;16-Sep-2022
 145544;INF109KC19G4;INF109KC10H1;ICICI Prudential Overnight Fund;;;1005.9571;16-Sep-2022
-149411;INF109KC18H4;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Stable Scheme;1000.0000;24-Dec-2026
-149408;INF109KC16H8;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Transitory Scheme;1330.6955;24-Dec-2026
-149409;INF109KC17H6;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Stable Scheme;1000.0000;24-Dec-2026
-149410;INF109KC15H0;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Transitory Scheme;1330.7060;24-Dec-2026
-145539;INF109KC16G0;INF109KC15G2;ICICI Prudential Overnight Fund;Direct Plan;Weekly IDCW;1000.5028;24-Dec-2026
+149411;INF109KC18H4;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Stable Scheme;1000.0000;27-Dec-2026
+149408;INF109KC16H8;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Transitory Scheme;1331.3541;27-Dec-2026
+149409;INF109KC17H6;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Stable Scheme;1000.0000;27-Dec-2026
+149410;INF109KC15H0;-;ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Transitory Scheme;1331.3646;27-Dec-2026
+145539;INF109KC16G0;INF109KC15G2;ICICI Prudential Overnight Fund;Direct Plan;Weekly IDCW;1000.9979;27-Dec-2026
 145540;INF109KC14F7;INF109KC13F9;ICICI Prudential Overnight Fund;;;1000.1472;16-Sep-2022
-145535;INF109KC17E3;-;ICICI Prudential Overnight Fund;Regular Plan;Growth;1498.2573;24-Dec-2026
+145535;INF109KC17E3;-;ICICI Prudential Overnight Fund;Regular Plan;Growth;1498.9914;27-Dec-2026
 145549;INF109KC17F0;INF109KC18F8;ICICI Prudential Overnight Fund;;;1015.4753;16-Sep-2022
 145548;INF109KC19E9;INF109KC10F5;ICICI Prudential Overnight Fund;;;1002.3577;16-Sep-2022
 145543;INF109KC15F4;INF109KC16F2;ICICI Prudential Overnight Fund;;;1004.0152;16-Sep-2022
-145538;INF109KC12F1;INF109KC11F3;ICICI Prudential Overnight Fund;Regular Plan;Weekly IDCW;1000.4982;24-Dec-2026
+145538;INF109KC12F1;INF109KC11F3;ICICI Prudential Overnight Fund;Regular Plan;Weekly IDCW;1000.9884;27-Dec-2026
  
 ITI Mutual Fund
  
 147707;INF00XX01648;INF00XX01614;ITI Overnight Fund;Direct Plan;Annual IDCW Option;1029.0900;24-Aug-2026
-147708;-;INF00XX01572;ITI Overnight Fund;Direct Plan;Daily IDCW Option;1001.0004;24-Dec-2026
+147708;-;INF00XX01572;ITI Overnight Fund;Direct Plan;Daily IDCW Option;1001.0002;27-Dec-2026
 147710;INF00XX01622;INF00XX01598;ITI Overnight Fund;Direct Plan;Fortnightly IDCW Option;1002.6798;24-Aug-2026
-147713;INF00XX01564;-;ITI Overnight Fund;Direct Plan;Growth Option;1414.3057;24-Dec-2026
-147717;INF00XX01630;INF00XX01606;ITI Overnight Fund;Direct Plan;Monthly IDCW Option;1005.3664;24-Dec-2026
-147711;-;INF00XX01580;ITI Overnight Fund;Direct Plan;Weekly IDCW option;1001.3164;24-Dec-2026
+147713;INF00XX01564;-;ITI Overnight Fund;Direct Plan;Growth Option;1414.9786;27-Dec-2026
+147717;INF00XX01630;INF00XX01606;ITI Overnight Fund;Direct Plan;Monthly IDCW Option;1001.1586;27-Dec-2026
+147711;-;INF00XX01580;ITI Overnight Fund;Direct Plan;Weekly IDCW option;1001.7979;27-Dec-2026
 147715;INF00XX01556;INF00XX01523;ITI Overnight Fund;Regular Plan;Annual IDCW Option;1015.1960;17-May-2026
-147709;-;INF00XX01481;ITI Overnight Fund;Regular Plan;Daily IDCW Option;1001.0001;24-Dec-2026
+147709;-;INF00XX01481;ITI Overnight Fund;Regular Plan;Daily IDCW Option;1000.9999;27-Dec-2026
 147716;INF00XX01531;INF00XX01507;ITI Overnight Fund;Regular Plan;Fortnightly IDCW Option;1002.4245;20-Dec-2026
-147714;INF00XX01473;-;ITI Overnight Fund;Regular Plan;Growth Option;1404.3007;24-Dec-2026
-147718;INF00XX01549;INF00XX01515;ITI Overnight Fund;Regular Plan;Monthly IDCW Option;1005.0000;24-Dec-2026
-147712;-;INF00XX01499;ITI Overnight Fund;Regular Plan;Weekly IDCW Option;1001.3090;24-Dec-2026
+147714;INF00XX01473;-;ITI Overnight Fund;Regular Plan;Growth Option;1404.9597;27-Dec-2026
+147718;INF00XX01549;INF00XX01515;ITI Overnight Fund;Regular Plan;Monthly IDCW Option;1001.0714;27-Dec-2026
+147712;-;INF00XX01499;ITI Overnight Fund;Regular Plan;Weekly IDCW Option;1001.7789;27-Dec-2026
  
 Kotak Mahindra Mutual Fund
  
-146141;INF174KA1BF9;-;Kotak Overnight Fund;Direct Plan;Growth;1493.4133;24-Dec-2026
-146142;INF174KA1BC6;-;Kotak Overnight Fund;Regular Plan;Growth;1482.5346;24-Dec-2026
-146140;-;INF174KA1BE2;Kotak Overnight Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1003.6055;24-Dec-2026
-146138;-;INF174KA1BB8;Kotak Overnight Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1004.7568;24-Dec-2026
+146141;INF174KA1BF9;-;Kotak Overnight Fund;Direct Plan;Growth;1494.1589;27-Dec-2026
+146142;INF174KA1BC6;-;Kotak Overnight Fund;Regular Plan;Growth;1483.2674;27-Dec-2026
+146140;-;INF174KA1BE2;Kotak Overnight Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1003.6055;27-Dec-2026
+146138;-;INF174KA1BB8;Kotak Overnight Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1004.7568;27-Dec-2026
  
 LIC Mutual Fund
  
-147516;-;INF767K01QG7;LIC MF Overnight Fund;Direct Plan;Daily IDCW;1143.823;25-Dec-2026
-147515;INF767K01QI3;-;LIC MF Overnight Fund;Direct Plan;Growth;1451.0548;25-Dec-2026
-147513;INF767K01QE2;INF767K01QF9;LIC MF Overnight Fund;Direct Plan;IDCW;1451.1116;25-Dec-2026
-147514;-;INF767K01QH5;LIC MF Overnight Fund;Direct Plan;Weekly IDCW;1117.7591;25-Dec-2026
-147517;-;INF767K01QB8;LIC MF Overnight Fund;Regular Plan;Daily IDCW;1143.6607;25-Dec-2026
-147519;INF767K01QD4;-;LIC MF Overnight Fund;Regular Plan;Growth;1438.6047;25-Dec-2026
-147512;INF767K01PZ9;INF767K01QA0;LIC MF Overnight Fund;Regular Plan;IDCW;1272.3852;25-Dec-2026
-147518;-;INF767K01QC6;LIC MF Overnight Fund;Regular Plan;Weekly IDCW;1179.8426;25-Dec-2026
+147516;-;INF767K01QG7;LIC MF Overnight Fund;Direct Plan;Daily IDCW;1144.1975;27-Dec-2026
+147515;INF767K01QI3;-;LIC MF Overnight Fund;Direct Plan;Growth;1451.5304;27-Dec-2026
+147513;INF767K01QE2;INF767K01QF9;LIC MF Overnight Fund;Direct Plan;IDCW;1451.5872;27-Dec-2026
+147514;-;INF767K01QH5;LIC MF Overnight Fund;Direct Plan;Weekly IDCW;1118.128;27-Dec-2026
+147517;-;INF767K01QB8;LIC MF Overnight Fund;Regular Plan;Daily IDCW;1144.0327;27-Dec-2026
+147519;INF767K01QD4;-;LIC MF Overnight Fund;Regular Plan;Growth;1439.0725;27-Dec-2026
+147512;INF767K01PZ9;INF767K01QA0;LIC MF Overnight Fund;Regular Plan;IDCW;1272.7994;27-Dec-2026
+147518;-;INF767K01QC6;LIC MF Overnight Fund;Regular Plan;Weekly IDCW;1180.2264;27-Dec-2026
  
 Mahindra Manulife Mutual Fund
  
@@ -1363,30 +1363,30 @@ PGIM India Mutual Fund
  
 quant Mutual Fund
  
-151190;INF966L01AZ7;-;quant Overnight Fund;Direct Plan;Growth Option;12.7736;24-Dec-2026
-151195;INF966L01BC4;-;quant Overnight Fund;Regular Plan;Growth Option;12.723;24-Dec-2026
-151193;INF966L01BA8;INF966L01BB6;quant Overnight Fund;Direct Plan;IDCW Option;12.7787;24-Dec-2026
-151191;INF966L01BD2;INF966L01BE0;quant Overnight Fund;Regular Plan;IDCW Option;12.7111;24-Dec-2026
-154083;-;-;quant Overnight Fund;Direct Plan;Unclaimed IDCW Greater than 3 years;10;24-Dec-2026
-154086;-;-;quant Overnight Fund;Direct Plan;Unclaimed IDCW Less than 3 years;10.5253;24-Dec-2026
-154085;-;-;quant Overnight Fund;Direct Plan;Unclaimed Redemption Greater than 3 years;10;24-Dec-2026
-154084;-;-;quant Overnight Fund;Direct Plan;Unclaimed Redemption Less than 3 years;10.5207;24-Dec-2026
+151190;INF966L01AZ7;-;quant Overnight Fund;Direct Plan;Growth Option;12.7796;27-Dec-2026
+151195;INF966L01BC4;-;quant Overnight Fund;Regular Plan;Growth Option;12.729;27-Dec-2026
+151193;INF966L01BA8;INF966L01BB6;quant Overnight Fund;Direct Plan;IDCW Option;12.7847;27-Dec-2026
+151191;INF966L01BD2;INF966L01BE0;quant Overnight Fund;Regular Plan;IDCW Option;12.7171;27-Dec-2026
+154083;-;-;quant Overnight Fund;Direct Plan;Unclaimed IDCW Greater than 3 years;10;27-Dec-2026
+154086;-;-;quant Overnight Fund;Direct Plan;Unclaimed IDCW Less than 3 years;10.5303;27-Dec-2026
+154085;-;-;quant Overnight Fund;Direct Plan;Unclaimed Redemption Greater than 3 years;10;27-Dec-2026
+154084;-;-;quant Overnight Fund;Direct Plan;Unclaimed Redemption Less than 3 years;10.5257;27-Dec-2026
  
 SBI Mutual Fund
  
-119831;-;INF200K01TJ7;SBI OVERNIGHT FUND;Direct Plan;IDCW;1412.3694;24-Dec-2026
-119833;INF200K01TK5;-;SBI OVERNIGHT FUND;Direct Plan;Growth;4550.3412;24-Dec-2026
-119832;INF200K01TL3;INF200K01TM1;SBI OVERNIGHT FUND;Direct Plan;IDCW;1442.2318;24-Dec-2026
-114297;-;INF200K01LN6;SBI OVERNIGHT FUND;Regular Plan;IDCW;1405.5517;24-Dec-2026
-101206;INF200K01LQ9;-;SBI OVERNIGHT FUND;Regular Plan;Growth;4487.7409;24-Dec-2026
-103140;INF200K01LO4;INF200K01LP1;SBI OVERNIGHT FUND;Regular Plan;IDCW;1435.1639;24-Dec-2026
+119831;-;INF200K01TJ7;SBI OVERNIGHT FUND;Direct Plan;IDCW;1412.6022;25-Dec-2026
+119833;INF200K01TK5;-;SBI OVERNIGHT FUND;Direct Plan;Growth;4551.0912;25-Dec-2026
+119832;INF200K01TL3;INF200K01TM1;SBI OVERNIGHT FUND;Direct Plan;IDCW;1442.4695;25-Dec-2026
+114297;-;INF200K01LN6;SBI OVERNIGHT FUND;Regular Plan;IDCW;1405.7816;25-Dec-2026
+101206;INF200K01LQ9;-;SBI OVERNIGHT FUND;Regular Plan;Growth;4488.4748;25-Dec-2026
+103140;INF200K01LO4;INF200K01LP1;SBI OVERNIGHT FUND;Regular Plan;IDCW;1435.3986;25-Dec-2026
  
 Tata Mutual Fund
  
-146978;-;INF277K019T3;Tata Overnight Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1000.0017;24-Dec-2026
-146979;-;INF277K017T7;Tata Overnight Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1000.0017;24-Dec-2026
-146980;INF277K018T5;-;Tata Overnight Fund;Direct Plan;Growth Option;1477.8199;24-Dec-2026
-146977;INF277K016T9;-;Tata Overnight Fund;Regular Plan;Growth Option;1464.7666;24-Dec-2026
+146978;-;INF277K019T3;Tata Overnight Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1000.0004;27-Dec-2026
+146979;-;INF277K017T7;Tata Overnight Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1000.0005;27-Dec-2026
+146980;INF277K018T5;-;Tata Overnight Fund;Direct Plan;Growth Option;1478.5504;27-Dec-2026
+146977;INF277K016T9;-;Tata Overnight Fund;Regular Plan;Growth Option;1465.4749;27-Dec-2026
  
 Trust Mutual Fund
  
@@ -1398,17 +1398,17 @@ Trust Mutual Fund
  
 Union Mutual Fund
  
-147002;-;INF582M01FB0;Union Overnight Fund;Direct Plan;Daily IDCW Option;1000.8125;24-Dec-2026
-147003;INF582M01FA2;-;Union Overnight Fund;Direct Plan;Growth Option;1473.2532;24-Dec-2026
-147006;INF582M01FG9;INF582M01FE4;Union Overnight Fund;Direct Plan;Monthly IDCW Option;1005.2400;24-Dec-2026
-146998;-;INF582M01FK1;Union Overnight Fund;Regular Plan;Daily IDCW Option;1001.2621;24-Dec-2026
-146997;INF582M01FJ3;-;Union Overnight Fund;Regular Plan;Growth Option;1462.0375;24-Dec-2026
-147000;INF582M01FP0;INF582M01FN5;Union Overnight Fund;Regular Plan;Monthly IDCW Option;1005.1616;24-Dec-2026
+147002;-;INF582M01FB0;Union Overnight Fund;Direct Plan;Daily IDCW Option;1000.8125;27-Dec-2026
+147003;INF582M01FA2;-;Union Overnight Fund;Direct Plan;Growth Option;1473.9820;27-Dec-2026
+147006;INF582M01FG9;INF582M01FE4;Union Overnight Fund;Direct Plan;Monthly IDCW Option;1005.7367;27-Dec-2026
+146998;-;INF582M01FK1;Union Overnight Fund;Regular Plan;Daily IDCW Option;1001.2621;27-Dec-2026
+146997;INF582M01FJ3;-;Union Overnight Fund;Regular Plan;Growth Option;1462.7486;27-Dec-2026
+147000;INF582M01FP0;INF582M01FN5;Union Overnight Fund;Regular Plan;Monthly IDCW Option;1005.6513;27-Dec-2026
 146999;-;INF582M01FL9;Union Overnight Fund;Regular Plan;Weekly IDCW Option;1000.3600;06-Aug-2026
-149451;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - IDCW Beyond 3 years;1000.0000;24-Dec-2026
-149452;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - IDCW Upto 3 years;1326.9524;24-Dec-2026
-149453;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - Redemption Beyond 3 years;1000.0000;24-Dec-2026
-149454;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - Redemption Upto 3 years;1326.9533;24-Dec-2026
+149451;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - IDCW Beyond 3 years;1000.0000;27-Dec-2026
+149452;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - IDCW Upto 3 years;1327.6087;27-Dec-2026
+149453;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - Redemption Beyond 3 years;1000.0000;27-Dec-2026
+149454;-;-;Union Overnight Fund;;Unclaimed Amounts Plan - Redemption Upto 3 years;1327.6097;27-Dec-2026
  
 UTI Mutual Fund
  
@@ -5283,12 +5283,12 @@ DSP Mutual Fund
  
 Groww Mutual Fund
  
-152891;INF666M01IP5;-;Groww Nifty 1D Rate Liquid ETF;;;112.2793;24-Dec-2026
+152891;INF666M01IP5;-;Groww Nifty 1D Rate Liquid ETF;;;112.3312;27-Dec-2026
  
 Mirae Asset Mutual Fund
  
-153045;INF769K01MY5;-;Mirae Asset Nifty 1D Rate Liquid ETF - Growth;;;1119.3804;24-Dec-2026
-151908;-;INF769K01KS1;Mirae Asset Nifty 1D Rate Liquid ETF-IDCW;;;1000.0000;24-Dec-2026
+153045;INF769K01MY5;-;Mirae Asset Nifty 1D Rate Liquid ETF - Growth;;;1119.9173;27-Dec-2026
+151908;-;INF769K01KS1;Mirae Asset Nifty 1D Rate Liquid ETF-IDCW;;;1000.0000;27-Dec-2026
 151695;INF769K01KF8;-;Mirae Asset Nifty 8-13 yr G-Sec ETF;;;30.4048;24-Dec-2026
  
 Motilal Oswal Mutual Fund
@@ -5297,7 +5297,7 @@ Motilal Oswal Mutual Fund
  
 Shriram Mutual Fund
  
-152741;INF680P01422;-;Shriram Nifty 1D Rate Liquid ETF;Direct Plan;Growth;1137.2006;25-Dec-2026
+152741;INF680P01422;-;Shriram Nifty 1D Rate Liquid ETF;Direct Plan;Growth;1137.5459;27-Dec-2026
  
 UTI Mutual Fund
  
@@ -5307,7 +5307,7 @@ UTI Mutual Fund
  
 Zerodha CASE Mutual Fund
  
-152327;INF0R8F01034;-;Zerodha CASE Nifty 1D Rate Liquid ETF;Direct Plan;Growth Option;117.6014;24-Dec-2026
+152327;INF0R8F01034;-;Zerodha CASE Nifty 1D Rate Liquid ETF;Direct Plan;Growth Option;117.6563;27-Dec-2026
 153811;INF0R8F01133;-;Zerodha CASE Nifty 8-13 Yr G-Sec ETF;Direct Plan;;30.4240;24-Dec-2026
  
 Open Ended Schemes(Exchange Traded Funds (ETFs) - Equity ETF)
@@ -5479,7 +5479,7 @@ Open Ended Schemes(Exchange Traded Funds (ETFs) - Gold ETF)
  
 Angel One Mutual Fund
  
-153826;INF1J2R01114;-;ANGEL ONE GOLD ETF;Direct Plan;;11.5385;23-Dec-2026
+153826;INF1J2R01114;-;ANGEL ONE GOLD ETF;Direct Plan;;11.6723;24-Dec-2026
  
 Axis Mutual Fund
  
@@ -5535,7 +5535,7 @@ Open Ended Schemes(Exchange Traded Funds (ETFs) - Other ETF)
  
 Angel One Mutual Fund
  
-153451;INF1J2R01056;-;ANGEL ONE NIFTY 1D RATE LIQUID ETF - GROWTH;Direct Plan;Growth;1092.4318;24-Dec-2026
+153451;INF1J2R01056;-;ANGEL ONE NIFTY 1D RATE LIQUID ETF - GROWTH;Direct Plan;Growth;1092.9514;27-Dec-2026
  
 Groww Mutual Fund
  
@@ -5580,7 +5580,7 @@ Open Ended Schemes(Exchange Traded Funds (ETFs) - Silver ETF)
  
 Angel One Mutual Fund
  
-154205;INF1J2R01171;-;ANGEL ONE SILVER ETF;Direct Plan;;5.5631;23-Dec-2026
+154205;INF1J2R01171;-;ANGEL ONE SILVER ETF;Direct Plan;;5.6995;24-Dec-2026
  
 Axis Mutual Fund
  
@@ -8823,12 +8823,12 @@ Open Ended Schemes(Income/Debt Oriented Schemes - Liquid Fund)
  
 360 ONE Mutual Fund
  
-125349;-;INF579M01688;360 ONE Liquid Fund;Direct Plan;IDCW Option;1000.0427;24-Dec-2026
-125345;INF579M01621;-;360 ONE Liquid Fund;Direct Plan;GROWTH Option;2210.6970;24-Dec-2026
-125343;INF579M01639;INF579M01696;360 ONE Liquid Fund;Direct Plan;IDCW Option;1005.3127;24-Dec-2026
-125342;-;INF579M01563;360 ONE Liquid Fund;Regular Plan;IDCW Option;1000.0701;24-Dec-2026
-125259;INF579M01506;-;360 ONE Liquid Fund;Regular Plan;GROWTH Option;2193.4529;24-Dec-2026
-125337;INF579M01514;INF579M01571;360 ONE Liquid Fund;Regular Plan;IDCW Option;1005.2939;24-Dec-2026
+125349;-;INF579M01688;360 ONE Liquid Fund;Direct Plan;IDCW Option;1000.0427;27-Dec-2026
+125345;INF579M01621;-;360 ONE Liquid Fund;Direct Plan;GROWTH Option;2211.9978;27-Dec-2026
+125343;INF579M01639;INF579M01696;360 ONE Liquid Fund;Direct Plan;IDCW Option;1005.9041;27-Dec-2026
+125342;-;INF579M01563;360 ONE Liquid Fund;Regular Plan;IDCW Option;1000.0701;27-Dec-2026
+125259;INF579M01506;-;360 ONE Liquid Fund;Regular Plan;GROWTH Option;2194.7218;27-Dec-2026
+125337;INF579M01514;INF579M01571;360 ONE Liquid Fund;Regular Plan;IDCW Option;1005.8756;27-Dec-2026
  
 Abakkus Mutual Fund
  
@@ -8869,31 +8869,31 @@ ASK MUTUAL FUND
 Axis Mutual Fund
  
 128954;INF846K01NH4;-;Axis Liquid Fund;Direct Plan;Bonus Option;2215.5705;05-May-2020
-120388;-;INF846K01DA0;Axis Liquid Fund;Direct Plan;Daily IDCW Option;1000.9560;24-Dec-2026
-120389;INF846K01CX4;-;Axis Liquid Fund;Direct Plan;Growth Option;3217.7316;24-Dec-2026
-120391;INF846K01CY2;INF846K01CZ9;Axis Liquid Fund;Direct Plan;Monthly IDCW Option;1005.9922;24-Dec-2026
-120390;INF846K01DB8;INF846K01DC6;Axis Liquid Fund;Direct Plan;Weekly IDCW Option;1002.4102;24-Dec-2026
-112211;-;INF846K01420;Axis Liquid Fund;Regular Plan;Daily IDCW Option;1001.3998;24-Dec-2026
-112210;INF846K01412;-;Axis Liquid Fund;Regular Plan;Growth Option;3185.8039;24-Dec-2026
-112213;INF846K01453;INF846K01461;Axis Liquid Fund;Regular Plan;Monthly IDCW Option;1006.5009;24-Dec-2026
-112212;INF846K01438;INF846K01446;Axis Liquid Fund;Regular Plan;Weekly IDCW Option;1002.4014;24-Dec-2026
-112712;-;INF846K01362;Axis Liquid Fund;;Daily IDCW Option;1000.9559;24-Dec-2026
-112713;INF846K01354;-;Axis Liquid Fund;;Growth Option;2896.0516;24-Dec-2026
-112714;INF846K01396;INF846K01404;Axis Liquid Fund;;Monthly IDCW Option;1005.5838;24-Dec-2026
-112715;INF846K01370;INF846K01388;Axis Liquid Fund;;Weekly IDCW Option;1000.7843;24-Dec-2026
+120388;-;INF846K01DA0;Axis Liquid Fund;Direct Plan;Daily IDCW Option;1000.9560;27-Dec-2026
+120389;INF846K01CX4;-;Axis Liquid Fund;Direct Plan;Growth Option;3219.7240;27-Dec-2026
+120391;INF846K01CY2;INF846K01CZ9;Axis Liquid Fund;Direct Plan;Monthly IDCW Option;1006.6151;27-Dec-2026
+120390;INF846K01DB8;INF846K01DC6;Axis Liquid Fund;Direct Plan;Weekly IDCW Option;1003.0308;27-Dec-2026
+112211;-;INF846K01420;Axis Liquid Fund;Regular Plan;Daily IDCW Option;1001.3998;27-Dec-2026
+112210;INF846K01412;-;Axis Liquid Fund;Regular Plan;Growth Option;3187.7488;27-Dec-2026
+112213;INF846K01453;INF846K01461;Axis Liquid Fund;Regular Plan;Monthly IDCW Option;1007.1153;27-Dec-2026
+112212;INF846K01438;INF846K01446;Axis Liquid Fund;Regular Plan;Weekly IDCW Option;1003.0133;27-Dec-2026
+112712;-;INF846K01362;Axis Liquid Fund;;Daily IDCW Option;1000.9559;27-Dec-2026
+112713;INF846K01354;-;Axis Liquid Fund;;Growth Option;2897.7045;27-Dec-2026
+112714;INF846K01396;INF846K01404;Axis Liquid Fund;;Monthly IDCW Option;1006.1619;27-Dec-2026
+112715;INF846K01370;INF846K01388;Axis Liquid Fund;;Weekly IDCW Option;1001.3725;27-Dec-2026
  
 Bajaj Finserv Mutual Fund
  
-151835;-;INF0QA701029;Bajaj Finserv Liquid Fund;Direct Plan;Daily - IDCW;1034.6939;24-Dec-2026
-151838;INF0QA701078;INF0QA701045;Bajaj Finserv Liquid Fund;Direct Plan;Fortnightly - IDCW;1036.5854;24-Dec-2026
-151833;INF0QA701011;-;Bajaj Finserv Liquid Fund;Direct Plan;Growth;1262.1040;24-Dec-2026
-151836;INF0QA701086;INF0QA701052;Bajaj Finserv Liquid Fund;Direct Plan;Monthly - IDCW;1036.3640;24-Dec-2026
-151834;INF0QA701060;INF0QA701037;Bajaj Finserv Liquid Fund;Direct Plan;Weekly - IDCW;1035.0203;24-Dec-2026
-151839;-;INF0QA701136;Bajaj Finserv Liquid Fund;Regular Plan;Daily - IDCW;1033.8241;24-Dec-2026
-151841;INF0QA701151;INF0QA701110;Bajaj Finserv Liquid Fund;Regular Plan;Fortnightly - IDCW;1035.6614;24-Dec-2026
-151837;INF0QA701094;-;Bajaj Finserv Liquid Fund;Regular Plan;Growth;1254.2721;24-Dec-2026
-151842;INF0QA701169;INF0QA701128;Bajaj Finserv Liquid Fund;Regular Plan;Monthly - IDCW;1035.4408;24-Dec-2026
-151840;INF0QA701144;INF0QA701102;Bajaj Finserv Liquid Fund;Regular Plan;Weekly - IDCW;1034.1488;24-Dec-2026
+151835;-;INF0QA701029;Bajaj Finserv Liquid Fund;Direct Plan;Daily - IDCW;1034.6939;27-Dec-2026
+151838;INF0QA701078;INF0QA701045;Bajaj Finserv Liquid Fund;Direct Plan;Fortnightly - IDCW;1037.2034;27-Dec-2026
+151833;INF0QA701011;-;Bajaj Finserv Liquid Fund;Direct Plan;Growth;1262.8564;27-Dec-2026
+151836;INF0QA701086;INF0QA701052;Bajaj Finserv Liquid Fund;Direct Plan;Monthly - IDCW;1036.9817;27-Dec-2026
+151834;INF0QA701060;INF0QA701037;Bajaj Finserv Liquid Fund;Direct Plan;Weekly - IDCW;1035.6374;27-Dec-2026
+151839;-;INF0QA701136;Bajaj Finserv Liquid Fund;Regular Plan;Daily - IDCW;1033.8241;27-Dec-2026
+151841;INF0QA701151;INF0QA701110;Bajaj Finserv Liquid Fund;Regular Plan;Fortnightly - IDCW;1036.2616;27-Dec-2026
+151837;INF0QA701094;-;Bajaj Finserv Liquid Fund;Regular Plan;Growth;1254.9991;27-Dec-2026
+151842;INF0QA701169;INF0QA701128;Bajaj Finserv Liquid Fund;Regular Plan;Monthly - IDCW;1036.0409;27-Dec-2026
+151840;INF0QA701144;INF0QA701102;Bajaj Finserv Liquid Fund;Regular Plan;Weekly - IDCW;1034.7484;27-Dec-2026
  
 Baroda BNP Paribas Mutual Fund
  
@@ -8915,61 +8915,61 @@ Baroda BNP Paribas Mutual Fund
  
 Canara Robeco Mutual Fund
  
-118307;-;INF760K01FS0;Canara Robeco Liquid Fund;Direct Plan;DAILY IDCW (Reinvestment);1005.5000;24-Dec-2026
-118305;INF760K01FU6;-;Canara Robeco Liquid Fund;Direct Plan;GROWTH OPTION;3464.6260;24-Dec-2026
-118304;INF760K01FT8;-;Canara Robeco Liquid Fund;Direct Plan;IDCW (Payout/Reinvestment);2306.0187;24-Dec-2026
-118306;INF760K01FV4;INF760K01FW2;Canara Robeco Liquid Fund;Direct Plan;MONTHLY IDCW (Payout/Reinvestment);1005.4893;24-Dec-2026
-118308;INF760K01FY8;INF760K01FX0;Canara Robeco Liquid Fund;Direct Plan;WEEKLY IDCW (Payout/Reinvestment);1000.2753;24-Dec-2026
-109349;-;INF760K01CU3;Canara Robeco Liquid Fund;Regular Plan;DAILY IDCW (Reinvestment);1005.5000;24-Dec-2026
-109353;INF760K01CW9;-;Canara Robeco Liquid Fund;Regular Plan;GROWTH OPTION;3440.6308;24-Dec-2026
-109351;INF760K01CX7;INF760K01CY5;Canara Robeco Liquid Fund;Regular Plan;MONTHLY IDCW (Payout/Reinvestment);1005.2431;24-Dec-2026
-109350;INF760K01BZ4;INF760K01CZ2;Canara Robeco Liquid Fund;Regular Plan;WEEKLY IDCW (Payout/Reinvestment);1000.2731;24-Dec-2026
-139235;INF760K01IC8;-;Canara Robeco Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan-Growth Option;1891.0250;24-Dec-2026
+118307;-;INF760K01FS0;Canara Robeco Liquid Fund;Direct Plan;DAILY IDCW (Reinvestment);1005.5000;27-Dec-2026
+118305;INF760K01FU6;-;Canara Robeco Liquid Fund;Direct Plan;GROWTH OPTION;3466.7170;27-Dec-2026
+118304;INF760K01FT8;-;Canara Robeco Liquid Fund;Direct Plan;IDCW (Payout/Reinvestment);2249.8557;27-Dec-2026
+118306;INF760K01FV4;INF760K01FW2;Canara Robeco Liquid Fund;Direct Plan;MONTHLY IDCW (Payout/Reinvestment);1006.0962;27-Dec-2026
+118308;INF760K01FY8;INF760K01FX0;Canara Robeco Liquid Fund;Direct Plan;WEEKLY IDCW (Payout/Reinvestment);1000.8791;27-Dec-2026
+109349;-;INF760K01CU3;Canara Robeco Liquid Fund;Regular Plan;DAILY IDCW (Reinvestment);1005.5000;27-Dec-2026
+109353;INF760K01CW9;-;Canara Robeco Liquid Fund;Regular Plan;GROWTH OPTION;3442.6840;27-Dec-2026
+109351;INF760K01CX7;INF760K01CY5;Canara Robeco Liquid Fund;Regular Plan;MONTHLY IDCW (Payout/Reinvestment);1005.8430;27-Dec-2026
+109350;INF760K01BZ4;INF760K01CZ2;Canara Robeco Liquid Fund;Regular Plan;WEEKLY IDCW (Payout/Reinvestment);1000.8700;27-Dec-2026
+139235;INF760K01IC8;-;Canara Robeco Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan-Growth Option;1892.1712;27-Dec-2026
  
 Carnelian Mutual Fund
  
-154784;-;INF30CN01046;Carnelian Liquid Fund;Direct Plan;Daily IDCW Reinvest;1000;26-Dec-2026
-154782;INF30CN01038;-;Carnelian Liquid Fund;Direct Plan;Growth;1010.3942;26-Dec-2026
-154783;-;INF30CN01053;Carnelian Liquid Fund;Direct Plan;Weekly IDCW Reinvest;1000.4553;26-Dec-2026
-154781;-;INF30CN01079;Carnelian Liquid Fund;Regular Plan;Daily IDCW Reinvest;1000;26-Dec-2026
-154780;INF30CN01061;-;Carnelian Liquid Fund;Regular Plan;Growth;1010.276;26-Dec-2026
+154784;-;INF30CN01046;Carnelian Liquid Fund;Direct Plan;Daily IDCW Reinvest;1000;27-Dec-2026
+154782;INF30CN01038;-;Carnelian Liquid Fund;Direct Plan;Growth;1010.55;27-Dec-2026
+154783;-;INF30CN01053;Carnelian Liquid Fund;Direct Plan;Weekly IDCW Reinvest;1000.6099;27-Dec-2026
+154781;-;INF30CN01079;Carnelian Liquid Fund;Regular Plan;Daily IDCW Reinvest;1000;27-Dec-2026
+154780;INF30CN01061;-;Carnelian Liquid Fund;Regular Plan;Growth;1010.4312;27-Dec-2026
  
 DSP Mutual Fund
  
-119125;INF740K01QL4;-;DSP Liquid Fund;Direct Plan;Growth;4135.8205;24-Dec-2026
-119124;-;INF740KA1OB6;DSP Liquid Fund;Direct Plan;Daily IDCW;1001.4663;24-Dec-2026
-119123;INF740KA1OC4;INF740KA1OD2;DSP Liquid Fund;Direct Plan;Weekly IDCW;1001.4509;24-Dec-2026
-103347;INF740K01FK9;-;DSP Liquid Fund;Regular Plan;Growth;4083.3333;24-Dec-2026
-103348;INF740K01FM5;INF740K01FL7;DSP Liquid Fund;Regular Plan;Weekly IDCW;1001.4509;24-Dec-2026
-103349;-;INF740KA1OE0;DSP Liquid Fund;Regular Plan;Daily IDCW;1001.4663;24-Dec-2026
+119125;INF740K01QL4;-;DSP Liquid Fund;Direct Plan;Growth;4138.3937;27-Dec-2026
+119124;-;INF740KA1OB6;DSP Liquid Fund;Direct Plan;Daily IDCW;1001.4663;27-Dec-2026
+119123;INF740KA1OC4;INF740KA1OD2;DSP Liquid Fund;Direct Plan;Weekly IDCW;1002.0739;27-Dec-2026
+103347;INF740K01FK9;-;DSP Liquid Fund;Regular Plan;Growth;4085.8429;27-Dec-2026
+103348;INF740K01FM5;INF740K01FL7;DSP Liquid Fund;Regular Plan;Weekly IDCW;1002.0664;27-Dec-2026
+103349;-;INF740KA1OE0;DSP Liquid Fund;Regular Plan;Daily IDCW;1001.4663;27-Dec-2026
  
 Groww Mutual Fund
  
-119135;INF666M01451;-;Groww Liquid Fund;Direct Plan;Growth;2803.6064;24-Dec-2026
-119136;-;INF666M01469;Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal;1002.0907;24-Dec-2026
-115991;INF666M01014;-;Groww Liquid Fund;Regular Plan;Growth;2765.5724;24-Dec-2026
-119138;INF666M01501;INF666M01485;Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1004.3515;24-Dec-2026
-119139;INF666M01519;INF666M01493;Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1033.8084;24-Dec-2026
-119137;INF666M01527;INF666M01477;Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.1396;24-Dec-2026
-115992;-;INF666M01022;Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal;1002.0894;24-Dec-2026
-115995;INF666M01071;INF666M01055;Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1005.9772;24-Dec-2026
-115993;INF666M01089;INF666M01030;Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1002.1306;24-Dec-2026
-115994;INF666M01063;INF666M01048;Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1004.3115;24-Dec-2026
+119135;INF666M01451;-;Groww Liquid Fund;Direct Plan;Growth;2805.3347;27-Dec-2026
+119136;-;INF666M01469;Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal;1002.0907;27-Dec-2026
+115991;INF666M01014;-;Groww Liquid Fund;Regular Plan;Growth;2767.2541;27-Dec-2026
+119138;INF666M01501;INF666M01485;Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1004.9707;27-Dec-2026
+119139;INF666M01519;INF666M01493;Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1034.4457;27-Dec-2026
+119137;INF666M01527;INF666M01477;Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.7574;27-Dec-2026
+115992;-;INF666M01022;Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal;1002.0894;27-Dec-2026
+115995;INF666M01071;INF666M01055;Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1006.589;27-Dec-2026
+115993;INF666M01089;INF666M01030;Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1002.74;27-Dec-2026
+115994;INF666M01063;INF666M01048;Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1004.9222;27-Dec-2026
  
 HSBC Mutual Fund
  
-120038;INF336L01CC8;-;HSBC Liquid Fund;Regular Plan;Direct;2880.0229;24-Dec-2026
-120037;-;INF336L01CB0;HSBC Liquid Fund;Direct Plan;Daily IDCW;1001.576;24-Dec-2026
-120039;INF336L01BZ1;INF336L01CA2;HSBC Liquid Fund;Direct Plan;Monthly IDCW;1043.3528;24-Dec-2026
-120040;INF336L01LK2;INF336L01CD6;HSBC Liquid Fund;Direct Plan;Weekly IDCW;1195.4703;24-Dec-2026
-118907;INF336L01BL1;-;HSBC Liquid Fund;Regular Plan;Growth;4111.2689;24-Dec-2026
-118906;-;INF336L01BK3;HSBC Liquid Fund;Regular Plan;IDCW;1019.3;24-Dec-2026
-118909;-;INF336L01BS6;HSBC Liquid Fund;Regular Plan;Institutional Daily IDCW;1562.8262;24-Dec-2026
-118901;-;INF336L01BM9;HSBC Liquid Fund;Regular Plan;Daily IDCW;1001.3789;24-Dec-2026
-118902;INF336L01BN7;-;HSBC Liquid Fund;Regular Plan;Growth;2849.4986;24-Dec-2026
-118903;INF336L01BP2;INF336L01BO5;HSBC Liquid Fund;Regular Plan;Monthly IDCW;1007.5054;24-Dec-2026
-118904;INF336L01LJ4;INF336L01BQ0;HSBC Liquid Fund;Regular Plan;Weekly IDCW;1107.7525;24-Dec-2026
-118908;-;INF336L01BR8;HSBC Liquid Fund;Regular Plan;Weekly IDCW;1001.5636;24-Dec-2026
+120038;INF336L01CC8;-;HSBC Liquid Fund;Regular Plan;Direct;2881.8187;27-Dec-2026
+120037;-;INF336L01CB0;HSBC Liquid Fund;Direct Plan;Daily IDCW;1001.576;27-Dec-2026
+120039;INF336L01BZ1;INF336L01CA2;HSBC Liquid Fund;Direct Plan;Monthly IDCW;1044.0033;27-Dec-2026
+120040;INF336L01LK2;INF336L01CD6;HSBC Liquid Fund;Direct Plan;Weekly IDCW;1196.2157;27-Dec-2026
+118907;INF336L01BL1;-;HSBC Liquid Fund;Regular Plan;Growth;4113.8005;27-Dec-2026
+118906;-;INF336L01BK3;HSBC Liquid Fund;Regular Plan;IDCW;1019.3;27-Dec-2026
+118909;-;INF336L01BS6;HSBC Liquid Fund;Regular Plan;Institutional Daily IDCW;1562.8262;27-Dec-2026
+118901;-;INF336L01BM9;HSBC Liquid Fund;Regular Plan;Daily IDCW;1001.3789;27-Dec-2026
+118902;INF336L01BN7;-;HSBC Liquid Fund;Regular Plan;Growth;2851.2533;27-Dec-2026
+118903;INF336L01BP2;INF336L01BO5;HSBC Liquid Fund;Regular Plan;Monthly IDCW;1008.1258;27-Dec-2026
+118904;INF336L01LJ4;INF336L01BQ0;HSBC Liquid Fund;Regular Plan;Weekly IDCW;1108.4346;27-Dec-2026
+118908;-;INF336L01BR8;HSBC Liquid Fund;Regular Plan;Weekly IDCW;1002.1804;27-Dec-2026
  
 Invesco Mutual Fund
  
@@ -8990,25 +8990,25 @@ Invesco Mutual Fund
  
 Jio BlackRock Mutual Fund
  
-153651;INF22M001010;-;JioBlackRock Liquid Fund;Direct Plan;Growth Option;1096.7660;24-Dec-2026
-154117;INF22M001127;INF22M001135;JioBlackRock Liquid Fund;Direct Plan;Weekly IDCW Option;1001.3488;24-Dec-2026
-154645;INF22M001267;-;JioBlackRock Liquid Fund;Regular Plan;Growth Option;1021.4963;24-Dec-2026
+153651;INF22M001010;-;JioBlackRock Liquid Fund;Direct Plan;Growth Option;1097.4284;27-Dec-2026
+154117;INF22M001127;INF22M001135;JioBlackRock Liquid Fund;Direct Plan;Weekly IDCW Option;1001.9536;27-Dec-2026
+154645;INF22M001267;-;JioBlackRock Liquid Fund;Regular Plan;Growth Option;1022.1023;27-Dec-2026
  
 JM Financial Mutual Fund
  
 120410;INF192K01CN4;-;JM Liquid Fund;;;22.4898;27-Jan-2025
-120411;-;INF192K01CH6;JM Liquid Fund;Direct Plan;Daily IDCW Option;10.4302;25-Dec-2026
-120406;INF192K01CM6;-;JM Liquid Fund;Direct Plan;Growth Option;78.8794;25-Dec-2026
-120408;INF192K01CK0;INF192K01CL8;JM Liquid Fund;Direct Plan;Quarterly IDCW Option;44.783;25-Dec-2026
-120407;INF192K01CI4;INF192K01CJ2;JM Liquid Fund;Direct Plan;Weekly IDCW Option;11.0111;25-Dec-2026
-101549;INF192K01890;-;JM Liquid Fund;Regular Plan;Bonus Option - Principal Units;24.9535;25-Dec-2026
-101078;-;INF192K01833;JM Liquid Fund;Regular Plan;Daily IDCW Option;10.4302;25-Dec-2026
-100244;INF192K01866;INF192K01874;JM Liquid Fund;Regular Plan;Quarterly IDCW Option;44.1092;25-Dec-2026
-100247;INF192K01981;-;JM Liquid Fund;Regular Plan;Super Institutional Plan - Growth Option;44.8077;25-Dec-2026
-100233;INF192K01841;INF192K01858;JM Liquid Fund;Regular Plan;Weekly IDCW Option;11.0085;25-Dec-2026
-100234;INF192K01882;-;JM Liquid Fund;Regular Plan;Growth Option;77.93;25-Dec-2026
-148414;-;-;JM Liquid Fund;Direct Plan;Unclaimed Application Refund Amount I.E.F - Growth Plan;41.4437;25-Dec-2026
-148413;-;-;JM Liquid Fund;Direct Plan;Unclaimed Brokerage I.E.F - Growth Plan;41.4437;25-Dec-2026
+120411;-;INF192K01CH6;JM Liquid Fund;Direct Plan;Daily IDCW Option;10.4302;27-Dec-2026
+120406;INF192K01CM6;-;JM Liquid Fund;Direct Plan;Growth Option;78.911;27-Dec-2026
+120408;INF192K01CK0;INF192K01CL8;JM Liquid Fund;Direct Plan;Quarterly IDCW Option;44.801;27-Dec-2026
+120407;INF192K01CI4;INF192K01CJ2;JM Liquid Fund;Direct Plan;Weekly IDCW Option;11.0155;27-Dec-2026
+101549;INF192K01890;-;JM Liquid Fund;Regular Plan;Bonus Option - Principal Units;24.9633;27-Dec-2026
+101078;-;INF192K01833;JM Liquid Fund;Regular Plan;Daily IDCW Option;10.4302;27-Dec-2026
+100244;INF192K01866;INF192K01874;JM Liquid Fund;Regular Plan;Quarterly IDCW Option;44.1266;27-Dec-2026
+100247;INF192K01981;-;JM Liquid Fund;Regular Plan;Super Institutional Plan - Growth Option;44.8254;27-Dec-2026
+100233;INF192K01841;INF192K01858;JM Liquid Fund;Regular Plan;Weekly IDCW Option;11.0129;27-Dec-2026
+100234;INF192K01882;-;JM Liquid Fund;Regular Plan;Growth Option;77.9609;27-Dec-2026
+148414;-;-;JM Liquid Fund;Direct Plan;Unclaimed Application Refund Amount I.E.F - Growth Plan;41.4437;27-Dec-2026
+148413;-;-;JM Liquid Fund;Direct Plan;Unclaimed Brokerage I.E.F - Growth Plan;41.4437;27-Dec-2026
 148415;-;-;JM Liquid Fund;;;41.4437;27-Mar-2025
 139258;INF192K01LB0;-;JM Liquid Fund;;;57.8229;24-Jan-2022
 139260;INF192K01LD6;-;JM Liquid Fund;;;41.4437;24-Jan-2022
@@ -9017,14 +9017,14 @@ JM Financial Mutual Fund
  
 Kotak Mahindra Mutual Fund
  
-154606;INF174KA1E09;INF174KA1D83;Kotak Liquid Fund;Direct Plan;IDCW;1023.4843;24-Dec-2026
-119764;-;INF174K01NH1;Kotak Liquid Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1222.81;24-Dec-2026
-119766;INF174K01NE8;-;Kotak Liquid Fund;Direct Plan;Growth;5840.63;24-Dec-2026
-153585;INF174KA1WL3;INF174KA1WJ7;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1013.8863;24-Dec-2026
-100833;-;INF174K01NL3;Kotak Liquid Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1286.8394;24-Dec-2026
-100835;INF174K01NI9;-;Kotak Liquid Fund;Regular Plan;Growth;5774.3526;24-Dec-2026
-153586;INF174KA1WK5;INF174KA1WM1;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1044.2844;24-Dec-2026
-154605;INF174KA1D91;INF174KA1E17;Kotak Liquid Fund;;;1018.5561;24-Dec-2026
+154606;INF174KA1E09;INF174KA1D83;Kotak Liquid Fund;Direct Plan;IDCW;1024.1338;27-Dec-2026
+119764;-;INF174K01NH1;Kotak Liquid Fund;Direct Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1222.81;27-Dec-2026
+119766;INF174K01NE8;-;Kotak Liquid Fund;Direct Plan;Growth;5844.3361;27-Dec-2026
+153585;INF174KA1WL3;INF174KA1WJ7;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1014.5296;27-Dec-2026
+100833;-;INF174K01NL3;Kotak Liquid Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option;1287.638;27-Dec-2026
+100835;INF174K01NI9;-;Kotak Liquid Fund;Regular Plan;Growth;5777.936;27-Dec-2026
+153586;INF174KA1WK5;INF174KA1WM1;Kotak Liquid Fund;Direct Plan;Weekly - Reinvestment & Payout of Income Distribution cum capital withdrawal option;1044.9324;27-Dec-2026
+154605;INF174KA1D91;INF174KA1E17;Kotak Liquid Fund;;;1019.1882;27-Dec-2026
  
 Mahindra Manulife Mutual Fund
  
@@ -9039,23 +9039,23 @@ Mahindra Manulife Mutual Fund
  
 Mirae Asset Mutual Fund
  
-118861;-;INF769K01CO7;Mirae Asset Liquid Fund;Direct Plan;Daily IDCW;1075.8332;24-Dec-2026
-118859;INF769K01CM1;-;Mirae Asset Liquid Fund;Direct Plan;Growth;3051.6651;24-Dec-2026
-118860;INF769K01CN9;INF769K01CQ2;Mirae Asset Liquid Fund;Direct Plan;Monthly IDCW;1134.6543;24-Dec-2026
-118862;INF769K01PD2;INF769K01CP4;Mirae Asset Liquid Fund;Direct Plan;Weekly IDCW;1216.3145;24-Dec-2026
-111647;-;INF769K01804;Mirae Asset Liquid Fund;Regular Plan;Daily IDCW;1066.4347;24-Dec-2026
-111646;INF769K01788;-;Mirae Asset Liquid Fund;Regular Plan;Growth;2995.2047;24-Dec-2026
-111645;INF769K01838;INF769K01820;Mirae Asset Liquid Fund;Regular Plan;Monthly IDCW;1152.3028;24-Dec-2026
-111644;INF769K01PC4;INF769K01812;Mirae Asset Liquid Fund;Regular Plan;Weekly IDCW;1152.6474;24-Dec-2026
+118861;-;INF769K01CO7;Mirae Asset Liquid Fund;Direct Plan;Daily IDCW;1075.8332;27-Dec-2026
+118859;INF769K01CM1;-;Mirae Asset Liquid Fund;Direct Plan;Growth;3053.5965;27-Dec-2026
+118860;INF769K01CN9;INF769K01CQ2;Mirae Asset Liquid Fund;Direct Plan;Monthly IDCW;1135.3744;27-Dec-2026
+118862;INF769K01PD2;INF769K01CP4;Mirae Asset Liquid Fund;Direct Plan;Weekly IDCW;1217.0843;27-Dec-2026
+111647;-;INF769K01804;Mirae Asset Liquid Fund;Regular Plan;Daily IDCW;1066.4347;27-Dec-2026
+111646;INF769K01788;-;Mirae Asset Liquid Fund;Regular Plan;Growth;2997.0758;27-Dec-2026
+111645;INF769K01838;INF769K01820;Mirae Asset Liquid Fund;Regular Plan;Monthly IDCW;1153.0289;27-Dec-2026
+111644;INF769K01PC4;INF769K01812;Mirae Asset Liquid Fund;Regular Plan;Weekly IDCW;1153.3674;27-Dec-2026
  
 Shriram Mutual Fund
  
-153035;INF680P01430;-;Shriram Liquid Fund;Direct Plan;Growth;1141.423;25-Dec-2026
-153036;INF680P01448;-;Shriram Liquid Fund;Regular Plan;Growth;1138.0801;25-Dec-2026
-153282;-;-;Shriram Liquid Fund;Direct Plan;;1113.2817;25-Dec-2026
-153283;-;-;Shriram Liquid Fund;Direct Plan;;1000;25-Dec-2026
-153280;-;-;Shriram Liquid Fund;Direct Plan;;1126.0834;25-Dec-2026
-153281;-;-;Shriram Liquid Fund;Direct Plan;;1000;25-Dec-2026
+153035;INF680P01430;-;Shriram Liquid Fund;Direct Plan;Growth;1141.8709;27-Dec-2026
+153036;INF680P01448;-;Shriram Liquid Fund;Regular Plan;Growth;1138.5187;27-Dec-2026
+153282;-;-;Shriram Liquid Fund;Direct Plan;;1113.7468;27-Dec-2026
+153283;-;-;Shriram Liquid Fund;Direct Plan;;1000;27-Dec-2026
+153280;-;-;Shriram Liquid Fund;Direct Plan;;1126.5243;27-Dec-2026
+153281;-;-;Shriram Liquid Fund;Direct Plan;;1000;27-Dec-2026
  
 UTI Mutual Fund
  
@@ -9657,36 +9657,36 @@ Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)
  
 360 ONE Mutual Fund
  
-153703;INF579M01BG4;-;360 ONE Overnight Fund;Direct Plan;GROWTH Option;1080.2976;24-Dec-2026
-153700;INF579M01BD1;-;360 ONE Overnight Fund;Regular Plan;GROWTH Option;1079.0365;24-Dec-2026
-153702;INF579M01BE9;INF579M01BF6;360 ONE Overnight Fund;Regular Plan;IDCW Option;1079.0365;24-Dec-2026
-153701;INF579M01BH2;INF579M01BI0;360 ONE Overnight Fund;Direct Plan;IDCW Option;1080.2976;24-Dec-2026
+153703;INF579M01BG4;-;360 ONE Overnight Fund;Direct Plan;GROWTH Option;1080.8291;27-Dec-2026
+153700;INF579M01BD1;-;360 ONE Overnight Fund;Regular Plan;GROWTH Option;1079.5602;27-Dec-2026
+153702;INF579M01BE9;INF579M01BF6;360 ONE Overnight Fund;Regular Plan;IDCW Option;1079.5602;27-Dec-2026
+153701;INF579M01BH2;INF579M01BI0;360 ONE Overnight Fund;Direct Plan;IDCW Option;1080.8291;27-Dec-2026
  
 Axis Mutual Fund
  
-146679;-;INF846K01N99;Axis Overnight Fund;Direct Plan;Daily IDCW Option;1000.5073;24-Dec-2026
-146675;INF846K01N65;-;Axis Overnight Fund;Direct Plan;Growth Option;1481.7925;24-Dec-2026
-146677;INF846K01N73;INF846K01N81;Axis Overnight Fund;Direct Plan;Monthly IDCW Option;1005.5187;24-Dec-2026
-146676;INF846K01N40;INF846K01N57;Axis Overnight Fund;Direct Plan;Weekly IDCW Option;1001.1978;24-Dec-2026
-146682;-;INF846K01O56;Axis Overnight Fund;Regular Plan;Daily IDCW Option;1000.5032;24-Dec-2026
-146678;INF846K01O23;-;Axis Overnight Fund;Regular Plan;Growth Option;1475.9198;24-Dec-2026
-146681;INF846K01O31;INF846K01O49;Axis Overnight Fund;Regular Plan;Monthly IDCW Option;1005.4853;24-Dec-2026
-146680;INF846K01O07;INF846K01O15;Axis Overnight Fund;Regular Plan;Weekly IDCW Option;1001.1651;24-Dec-2026
+146679;-;INF846K01N99;Axis Overnight Fund;Direct Plan;Daily IDCW Option;1000.5073;27-Dec-2026
+146675;INF846K01N65;-;Axis Overnight Fund;Direct Plan;Growth Option;1482.5332;27-Dec-2026
+146677;INF846K01N73;INF846K01N81;Axis Overnight Fund;Direct Plan;Monthly IDCW Option;1006.0213;27-Dec-2026
+146676;INF846K01N40;INF846K01N57;Axis Overnight Fund;Direct Plan;Weekly IDCW Option;1001.6983;27-Dec-2026
+146682;-;INF846K01O56;Axis Overnight Fund;Regular Plan;Daily IDCW Option;1000.5032;27-Dec-2026
+146678;INF846K01O23;-;Axis Overnight Fund;Regular Plan;Growth Option;1476.6533;27-Dec-2026
+146681;INF846K01O31;INF846K01O49;Axis Overnight Fund;Regular Plan;Monthly IDCW Option;1005.9850;27-Dec-2026
+146680;INF846K01O07;INF846K01O15;Axis Overnight Fund;Regular Plan;Weekly IDCW Option;1001.6626;27-Dec-2026
  
 Bajaj Finserv Mutual Fund
  
-153437;INF0QA701AE3;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years IDCW Plan;1091.9828;24-Dec-2026
-153438;INF0QA701AF0;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years Redemption Plan;1097.9571;24-Dec-2026
-151843;-;INF0QA701185;Bajaj Finserv Overnight Fund;Direct Plan;Daily - IDCW;1033.1412;24-Dec-2026
-151850;INF0QA701235;INF0QA701201;Bajaj Finserv Overnight Fund;Direct Plan;Fortnightly - IDCW;1034.8851;24-Dec-2026
-151849;INF0QA701177;-;Bajaj Finserv Overnight Fund;Direct Plan;Growth;1228.6323;24-Dec-2026
-151845;INF0QA701243;INF0QA701219;Bajaj Finserv Overnight Fund;Direct Plan;Monthly - IDCW;1034.7206;24-Dec-2026
-151844;INF0QA701227;INF0QA701193;Bajaj Finserv Overnight Fund;Direct Plan;Weekly - IDCW;1033.6628;24-Dec-2026
-151852;-;INF0QA701292;Bajaj Finserv Overnight Fund;Regular Plan;Daily - IDCW;1032.8859;24-Dec-2026
-151847;INF0QA701318;INF0QA701276;Bajaj Finserv Overnight Fund;Regular Plan;Fortnightly - IDCW;1034.6223;24-Dec-2026
-151851;INF0QA701250;-;Bajaj Finserv Overnight Fund;Regular Plan;Growth;1226.5006;24-Dec-2026
-151848;INF0QA701326;INF0QA701284;Bajaj Finserv Overnight Fund;Regular Plan;Monthly - IDCW;1034.4558;24-Dec-2026
-151846;INF0QA701300;INF0QA701268;Bajaj Finserv Overnight Fund;Regular Plan;Weekly - IDCW;1033.4108;24-Dec-2026
+153437;INF0QA701AE3;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years IDCW Plan;1092.5000;27-Dec-2026
+153438;INF0QA701AF0;-;Bajaj Finserv Overnight Fund;Direct Plan;Unclaimed less than 3 years Redemption Plan;1098.4932;27-Dec-2026
+151843;-;INF0QA701185;Bajaj Finserv Overnight Fund;Direct Plan;Daily - IDCW;1033.1412;27-Dec-2026
+151850;INF0QA701235;INF0QA701201;Bajaj Finserv Overnight Fund;Direct Plan;Fortnightly - IDCW;1035.3899;27-Dec-2026
+151849;INF0QA701177;-;Bajaj Finserv Overnight Fund;Direct Plan;Growth;1229.2322;27-Dec-2026
+151845;INF0QA701243;INF0QA701219;Bajaj Finserv Overnight Fund;Direct Plan;Monthly - IDCW;1035.2272;27-Dec-2026
+151844;INF0QA701227;INF0QA701193;Bajaj Finserv Overnight Fund;Direct Plan;Weekly - IDCW;1034.1674;27-Dec-2026
+151852;-;INF0QA701292;Bajaj Finserv Overnight Fund;Regular Plan;Daily - IDCW;1032.8859;27-Dec-2026
+151847;INF0QA701318;INF0QA701276;Bajaj Finserv Overnight Fund;Regular Plan;Fortnightly - IDCW;1035.1234;27-Dec-2026
+151851;INF0QA701250;-;Bajaj Finserv Overnight Fund;Regular Plan;Growth;1227.0943;27-Dec-2026
+151848;INF0QA701326;INF0QA701284;Bajaj Finserv Overnight Fund;Regular Plan;Monthly - IDCW;1034.9575;27-Dec-2026
+151846;INF0QA701300;INF0QA701268;Bajaj Finserv Overnight Fund;Regular Plan;Weekly - IDCW;1033.9131;27-Dec-2026
  
 Baroda BNP Paribas Mutual Fund
  
@@ -9703,10 +9703,10 @@ Baroda BNP Paribas Mutual Fund
  
 Canara Robeco Mutual Fund
  
-147532;-;INF760K01JN3;Canara Robeco Overnight Fund;Direct Plan;DAILY IDCW (Reinvestment);1001.0012;24-Dec-2026
-147531;INF760K01JM5;-;Canara Robeco Overnight Fund;Direct Plan;GROWTH OPTION;1445.2218;24-Dec-2026
-147533;-;INF760K01JP8;Canara Robeco Overnight Fund;Regular Plan;DAILY IDCW (Reinvestment);1001.0000;24-Dec-2026
-147534;INF760K01JO1;-;Canara Robeco Overnight Fund;Regular Plan;GROWTH OPTION;1443.4065;24-Dec-2026
+147532;-;INF760K01JN3;Canara Robeco Overnight Fund;Direct Plan;DAILY IDCW (Reinvestment);1001.0012;27-Dec-2026
+147531;INF760K01JM5;-;Canara Robeco Overnight Fund;Direct Plan;GROWTH OPTION;1445.9167;27-Dec-2026
+147533;-;INF760K01JP8;Canara Robeco Overnight Fund;Regular Plan;DAILY IDCW (Reinvestment);1001.0000;27-Dec-2026
+147534;INF760K01JO1;-;Canara Robeco Overnight Fund;Regular Plan;GROWTH OPTION;1444.0978;27-Dec-2026
  
 Choice Mutual Fund
  
@@ -9718,20 +9718,20 @@ Choice Mutual Fund
  
 Groww Mutual Fund
  
-147458;-;INF666M01GM6;Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal;1001.5814;24-Dec-2026
-147452;INF666M01GP9;INF666M01GQ7;Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1217.3764;24-Dec-2026
-147450;INF666M01GL8;-;Groww Overnight Fund;Direct Plan;Growth;1440.8692;24-Dec-2026
-147453;INF666M01GR5;INF666M01GS3;Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1005.013;24-Dec-2026
-147451;INF666M01GN4;INF666M01GO2;Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.1887;24-Dec-2026
-147455;-;INF666M01GU9;Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal;1001.0545;24-Dec-2026
-147457;INF666M01GX3;INF666M01GY1;Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1003.028;24-Dec-2026
-147454;INF666M01GT1;-;Groww Overnight Fund;Regular Plan;Growth;1430.6367;24-Dec-2026
-147459;INF666M01GZ8;INF666M01HA9;Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1004.9343;24-Dec-2026
-147456;INF666M01GV7;INF666M01GW5;Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1001.4798;24-Dec-2026
-149394;-;-;Groww Overnight Fund;;;1337.7345;24-Dec-2026
+147458;-;INF666M01GM6;Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal;1001.5814;27-Dec-2026
+147452;INF666M01GP9;INF666M01GQ7;Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal;1217.9671;27-Dec-2026
+147450;INF666M01GL8;-;Groww Overnight Fund;Direct Plan;Growth;1441.5685;27-Dec-2026
+147453;INF666M01GR5;INF666M01GS3;Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal;1005.5003;27-Dec-2026
+147451;INF666M01GN4;INF666M01GO2;Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal;1002.6415;27-Dec-2026
+147455;-;INF666M01GU9;Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal;1001.0546;27-Dec-2026
+147457;INF666M01GX3;INF666M01GY1;Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal;1003.5045;27-Dec-2026
+147454;INF666M01GT1;-;Groww Overnight Fund;Regular Plan;Growth;1431.3176;27-Dec-2026
+147459;INF666M01GZ8;INF666M01HA9;Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal;1005.4123;27-Dec-2026
+147456;INF666M01GV7;INF666M01GW5;Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal;1001.9583;27-Dec-2026
+149394;-;-;Groww Overnight Fund;;;1338.5031;27-Dec-2026
 149393;-;-;Groww Overnight Fund;;;1183.0934;27-Nov-2024
-149396;-;-;Groww Overnight Fund;;;1322.5099;24-Dec-2026
-149395;-;-;Groww Overnight Fund;;;1000;24-Dec-2026
+149396;-;-;Groww Overnight Fund;;;1323.1542;27-Dec-2026
+149395;-;-;Groww Overnight Fund;;;1000;27-Dec-2026
  
 Helios Mutual Fund
  
@@ -9742,18 +9742,18 @@ Helios Mutual Fund
  
 HSBC Mutual Fund
  
-147291;-;INF336L01OG4;HSBC Overnight Fund;Direct Plan;Daily IDCW;1000.0149;24-Dec-2026
-147287;INF336L01OF6;-;HSBC Overnight Fund;Direct Plan;Growth;1464.5463;24-Dec-2026
-147300;INF336L01OK6;INF336L01OI0;HSBC Overnight Fund;Direct Plan;Monthly IDCW;1004.6198;24-Dec-2026
-147296;INF336L01OJ8;INF336L01OH2;HSBC Overnight Fund;Direct Plan;Weekly IDCW;1000.3347;24-Dec-2026
-147289;-;INF336L01OM2;HSBC Overnight Fund;Regular Plan;Daily IDCW;1000.0149;24-Dec-2026
-147290;INF336L01OL4;-;HSBC Overnight Fund;Regular Plan;Growth;1451.508;24-Dec-2026
-147301;INF336L01OQ3;INF336L01OO8;HSBC Overnight Fund;Regular Plan;Monthly IDCW;1004.563;24-Dec-2026
-147288;INF336L01OP5;INF336L01ON0;HSBC Overnight Fund;Regular Plan;Weekly IDCW;1000.3547;24-Dec-2026
-150501;-;-;HSBC Overnight Fund;;;1000;24-Dec-2026
-150499;-;-;HSBC Overnight Fund;Regular Plan;Unclaimed IDCW Below three years;1299.7733;24-Dec-2026
-150500;-;-;HSBC Overnight Fund;;;1000;24-Dec-2026
-150502;-;-;HSBC Overnight Fund;;;1299.7931;24-Dec-2026
+147291;-;INF336L01OG4;HSBC Overnight Fund;Direct Plan;Daily IDCW;1000.0149;27-Dec-2026
+147287;INF336L01OF6;-;HSBC Overnight Fund;Direct Plan;Growth;1465.2741;27-Dec-2026
+147300;INF336L01OK6;INF336L01OI0;HSBC Overnight Fund;Direct Plan;Monthly IDCW;1005.1191;27-Dec-2026
+147296;INF336L01OJ8;INF336L01OH2;HSBC Overnight Fund;Direct Plan;Weekly IDCW;1000.8317;27-Dec-2026
+147289;-;INF336L01OM2;HSBC Overnight Fund;Regular Plan;Daily IDCW;1000.0149;27-Dec-2026
+147290;INF336L01OL4;-;HSBC Overnight Fund;Regular Plan;Growth;1452.2209;27-Dec-2026
+147301;INF336L01OQ3;INF336L01OO8;HSBC Overnight Fund;Regular Plan;Monthly IDCW;1005.0564;27-Dec-2026
+147288;INF336L01OP5;INF336L01ON0;HSBC Overnight Fund;Regular Plan;Weekly IDCW;1000.846;27-Dec-2026
+150501;-;-;HSBC Overnight Fund;;;1000;27-Dec-2026
+150499;-;-;HSBC Overnight Fund;Regular Plan;Unclaimed IDCW Below three years;1300.4192;27-Dec-2026
+150500;-;-;HSBC Overnight Fund;;;1000;27-Dec-2026
+150502;-;-;HSBC Overnight Fund;;;1300.439;27-Dec-2026
  
 Invesco Mutual Fund
  
@@ -9768,22 +9768,22 @@ Invesco Mutual Fund
  
 Jio BlackRock Mutual Fund
  
-153650;INF22M001036;-;JioBlackRock Overnight Fund;Direct Plan;Growth Option;1080.7852;24-Dec-2026
-154640;INF22M001317;-;JioBlackRock Overnight Fund;Regular Plan;Growth Option;1018.0628;24-Dec-2026
-154070;-;-;JioBlackRock Overnight Fund;;Unclaimed Redemption - Upto 3 years - Growth Option;1056.8449;24-Dec-2026
+153650;INF22M001036;-;JioBlackRock Overnight Fund;Direct Plan;Growth Option;1081.3200;27-Dec-2026
+154640;INF22M001317;-;JioBlackRock Overnight Fund;Regular Plan;Growth Option;1018.5596;27-Dec-2026
+154070;-;-;JioBlackRock Overnight Fund;;Unclaimed Redemption - Upto 3 years - Growth Option;1057.3679;27-Dec-2026
  
 JM Financial Mutual Fund
  
-147838;-;INF192K01LY2;JM Overnight Fund;Direct Plan;Daily IDCW Option;1000;25-Dec-2026
-147835;INF192K01LZ9;INF192K01MA0;JM Overnight Fund;Direct Plan;Weekly IDCW Option;1000.4736;25-Dec-2026
-147839;-;INF192K01LU0;JM Overnight Fund;Regular Plan;Daily IDCW Option;1000;25-Dec-2026
-147836;INF192K01LX4;-;JM Overnight Fund;Regular Plan;Growth Option;1410.1708;25-Dec-2026
-147834;INF192K01LV8;INF192K01LW6;JM Overnight Fund;Regular Plan;Weekly IDCW Option;1000.475;25-Dec-2026
-147837;INF192K01MB8;-;JM Overnight Fund;Direct Plan;Growth Option;1417.1359;25-Dec-2026
-149828;INF192K01MJ1;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW - Growth Plan;1422.8188;25-Dec-2026
-149827;INF192K01ML7;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW I.E.F - Growth Plan;1073.9936;25-Dec-2026
-149829;INF192K01MI3;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption - Growth Plan;1417.1586;25-Dec-2026
-149826;INF192K01MK9;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption I.E.F - Growth Plan;1073.9936;25-Dec-2026
+147838;-;INF192K01LY2;JM Overnight Fund;Direct Plan;Daily IDCW Option;1000;27-Dec-2026
+147835;INF192K01LZ9;INF192K01MA0;JM Overnight Fund;Direct Plan;Weekly IDCW Option;1000.7929;27-Dec-2026
+147839;-;INF192K01LU0;JM Overnight Fund;Regular Plan;Daily IDCW Option;1000;27-Dec-2026
+147836;INF192K01LX4;-;JM Overnight Fund;Regular Plan;Growth Option;1410.6157;27-Dec-2026
+147834;INF192K01LV8;INF192K01LW6;JM Overnight Fund;Regular Plan;Weekly IDCW Option;1000.7909;27-Dec-2026
+147837;INF192K01MB8;-;JM Overnight Fund;Direct Plan;Growth Option;1417.5884;27-Dec-2026
+149828;INF192K01MJ1;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW - Growth Plan;1423.2731;27-Dec-2026
+149827;INF192K01ML7;-;JM Overnight Fund;Direct Plan;Unclaimed IDCW I.E.F - Growth Plan;1073.9936;27-Dec-2026
+149829;INF192K01MI3;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption - Growth Plan;1417.611;27-Dec-2026
+149826;INF192K01MK9;-;JM Overnight Fund;Direct Plan;Unclaimed Redemption I.E.F - Growth Plan;1073.9936;27-Dec-2026
  
 Lakshya Mutual Fund
  
@@ -9792,14 +9792,14 @@ Lakshya Mutual Fund
  
 Mirae Asset Mutual Fund
  
-147737;-;INF769K01FJ0;Mirae Asset Overnight Fund;Direct Plan;Daily IDCW;1000.0243;24-Dec-2026
-147736;INF769K01FG6;-;Mirae Asset Overnight Fund;Direct Plan;Growth;1435.3528;24-Dec-2026
-147738;INF769K01FF8;INF769K01FI2;Mirae Asset Overnight Fund;Direct Plan;Monthly IDCW;1000.0000;24-Dec-2026
-147740;-;INF769K01FK8;Mirae Asset Overnight Fund;Direct Plan;Weekly IDCW;1000.1893;24-Dec-2026
-147743;-;INF769K01FL6;Mirae Asset Overnight Fund;Regular Plan;Daily IDCW;1000.0066;24-Dec-2026
-147739;INF769K01FE1;-;Mirae Asset Overnight Fund;Regular Plan;Growth;1426.0338;24-Dec-2026
-147742;INF769K01FD3;INF769K01FH4;Mirae Asset Overnight Fund;Regular Plan;Monthly IDCW;1000.0000;24-Dec-2026
-147741;-;INF769K01FM4;Mirae Asset Overnight Fund;Regular Plan;Weekly IDCW;1000.1933;24-Dec-2026
+147737;-;INF769K01FJ0;Mirae Asset Overnight Fund;Direct Plan;Daily IDCW;1000.0243;27-Dec-2026
+147736;INF769K01FG6;-;Mirae Asset Overnight Fund;Direct Plan;Growth;1436.0597;27-Dec-2026
+147738;INF769K01FF8;INF769K01FI2;Mirae Asset Overnight Fund;Direct Plan;Monthly IDCW;1000.5069;27-Dec-2026
+147740;-;INF769K01FK8;Mirae Asset Overnight Fund;Direct Plan;Weekly IDCW;1000.6834;27-Dec-2026
+147743;-;INF769K01FL6;Mirae Asset Overnight Fund;Regular Plan;Daily IDCW;1000.0066;27-Dec-2026
+147739;INF769K01FE1;-;Mirae Asset Overnight Fund;Regular Plan;Growth;1426.7231;27-Dec-2026
+147742;INF769K01FD3;INF769K01FH4;Mirae Asset Overnight Fund;Regular Plan;Monthly IDCW;1000.4924;27-Dec-2026
+147741;-;INF769K01FM4;Mirae Asset Overnight Fund;Regular Plan;Weekly IDCW;1000.6776;27-Dec-2026
  
 Monarch Mutual Fund
  
@@ -9822,29 +9822,29 @@ Samco Mutual Fund
  
 Shriram Mutual Fund
  
-154395;-;INF680P01513;Shriram Overnight Fund;Direct Plan;Daily IDCW;1000;25-Dec-2026
-154394;INF680P01497;-;Shriram Overnight Fund;Direct Plan;Growth;1292.4597;25-Dec-2026
-154396;INF680P01612;INF680P01638;Shriram Overnight Fund;Direct Plan;Monthly IDCW;1001.6332;25-Dec-2026
-154398;-;INF680P01521;Shriram Overnight Fund;Regular Plan;Daily IDCW;1000.0155;25-Dec-2026
-154399;INF680P01505;-;Shriram Overnight Fund;Regular Plan;Growth;1288.0137;25-Dec-2026
-154402;INF680P01620;INF680P01646;Shriram Overnight Fund;Regular Plan;Monthly IDCW;1001.6136;25-Dec-2026
+154395;-;INF680P01513;Shriram Overnight Fund;Direct Plan;Daily IDCW;1000;27-Dec-2026
+154394;INF680P01497;-;Shriram Overnight Fund;Direct Plan;Growth;1292.8765;27-Dec-2026
+154396;INF680P01612;INF680P01638;Shriram Overnight Fund;Direct Plan;Monthly IDCW;1001.9563;27-Dec-2026
+154398;-;INF680P01521;Shriram Overnight Fund;Regular Plan;Daily IDCW;1000.0157;27-Dec-2026
+154399;INF680P01505;-;Shriram Overnight Fund;Regular Plan;Growth;1288.4249;27-Dec-2026
+154402;INF680P01620;INF680P01646;Shriram Overnight Fund;Regular Plan;Monthly IDCW;1001.9333;27-Dec-2026
  
 Sundaram Mutual Fund
  
 146964;INF903JA1HJ9;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
 146956;INF903JA1HL5;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1067.4522;13-Sep-2024
-146963;INF903JA1HG5;-;Sundaram Overnight Fund;Direct Plan;GROWTH;1486.4256;24-Dec-2026
-146962;INF903JA1HH3;INF903JA1HM3;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1020.7982;24-Dec-2026
+146963;INF903JA1HG5;-;Sundaram Overnight Fund;Direct Plan;GROWTH;1487.1605;27-Dec-2026
+146962;INF903JA1HH3;INF903JA1HM3;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1021.3029;27-Dec-2026
 146955;INF903JA1HK7;-;Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);1049.5696;13-Sep-2024
 146953;INF903JA1HC4;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1000.0300;13-Sep-2024
 146958;INF903JA1HE0;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1068.8381;13-Sep-2024
-146959;INF903JA1GZ7;-;Sundaram Overnight Fund;Regular Plan;GROWTH;1475.2229;24-Dec-2026
-146960;INF903JA1HA8;INF903JA1HF7;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1015.2605;24-Dec-2026
+146959;INF903JA1GZ7;-;Sundaram Overnight Fund;Regular Plan;GROWTH;1475.9402;27-Dec-2026
+146960;INF903JA1HA8;INF903JA1HF7;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1015.7542;27-Dec-2026
 146954;INF903JA1HD2;-;Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);1048.3636;13-Sep-2024
  
 Zerodha CASE Mutual Fund
  
-153436;INF0R8F01075;-;Zerodha CASE Overnight Fund;Direct Plan;Growth Option;10.9455;24-Dec-2026
+153436;INF0R8F01075;-;Zerodha CASE Overnight Fund;Direct Plan;Growth Option;10.9508;27-Dec-2026
  
 Open Ended Schemes(Income/Debt Oriented Schemes - Sectoral Fund)
  
@@ -13026,7 +13026,7 @@ Aditya Birla Sun Life Mutual Fund
  
 Bajaj Finserv Mutual Fund
  
-152638;INF0QA701854;-;Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth;;;1114.3086;24-Dec-2026
+152638;INF0QA701854;-;Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth;;;1114.8368;27-Dec-2026
 152356;INF0QA701722;-;Bajaj Finserv Nifty 50 ETF;;;260.6434;24-Dec-2026
 152357;INF0QA701714;-;Bajaj Finserv Nifty Bank ETF;;;64.1001;24-Dec-2026
  
@@ -13042,12 +13042,12 @@ Baroda BNP Paribas Mutual Fund
  
 DSP Mutual Fund
  
-152555;INF740KA1UM0;-;DSP BSE Liquid Rate ETF;;;1161.2772;24-Dec-2026
+152555;INF740KA1UM0;-;DSP BSE Liquid Rate ETF;;;1161.8201;27-Dec-2026
 151886;INF740KA1SZ6;-;DSP BSE Sensex ETF;;;84.9441;24-Dec-2026
 153228;INF740KA1VE5;-;DSP BSE SENSEX Next 30 ETF;;;42.2518;24-Dec-2026
 154256;INF740KA1YH2;-;DSP BSE Top 10 Banks ETF;;;19.1198;24-Dec-2026
 153975;INF740KA1WV7;-;DSP MSCI INDIA ETF;;;30.2452;24-Dec-2026
-142589;-;INF740KA1EU7;DSP NIFTY 1D Rate Liquid ETF;;;1000.0000;24-Dec-2026
+142589;-;INF740KA1EU7;DSP NIFTY 1D Rate Liquid ETF;;;1000.0000;27-Dec-2026
 149286;INF740KA1QK2;-;DSP Nifty 50 Equal Weight ETF;;;350.0599;24-Dec-2026
 149392;INF740KA1CL0;-;DSP Nifty 50 ETF;;;266.8558;24-Dec-2026
 151262;INF740KA1RX3;-;DSP Nifty Bank ETF;;;64.5548;24-Dec-2026
@@ -13072,7 +13072,7 @@ Edelweiss Mutual Fund
 148445;INF754K01LE1;-;BHARAT Bond ETF- April 2031;;;1435.6663;24-Dec-2026
 153180;INF754K01TX4;-;Edelweiss BSE Capital Markets & Insurance ETF;;;24.7784;24-Dec-2026
 153947;INF754K01VY8;-;Edelweiss BSE Sensex ETF;;;82.8939;24-Dec-2026
-153920;INF754K01VW2;-;Edelweiss Nifty 1D Rate Liquid ETF - Growth;;;1063.7264;24-Dec-2026
+153920;INF754K01VW2;-;Edelweiss Nifty 1D Rate Liquid ETF - Growth;;;1064.2248;27-Dec-2026
 153966;INF754K01VX0;-;Edelweiss Nifty 50 ETF;;;25.5684;24-Dec-2026
 152857;INF754K01TE4;-;Edelweiss Nifty Bank ETF;;;63.5353;24-Dec-2026
 153841;INF754K01VV4;-;Edelweiss Nifty LargeMidcap 250 ETF;;;16.6039;24-Dec-2026
@@ -13085,7 +13085,7 @@ HDFC Mutual Fund
 151376;INF179KC1EZ4;-;HDFC BSE 500 ETF;;Growth Option;38.1074;24-Dec-2026
 135854;INF179KC1HX2;-;HDFC BSE Sensex ETF;;Growth Option;93.3994;24-Dec-2026
 150476;INF179KC1HR4;-;HDFC NIFTY 100 ETF;;Growth Option;27.031;24-Dec-2026
-153403;INF179KC1JG3;-;HDFC NIFTY 1D Rate Liquid ETF;;Growth Option;1093.6817;24-Dec-2026
+153403;INF179KC1JG3;-;HDFC NIFTY 1D Rate Liquid ETF;;Growth Option;1094.1991;27-Dec-2026
 135853;INF179KC1965;-;HDFC NIFTY 50 ETF;;Growth Option;285.3937;24-Dec-2026
 148461;INF179KC1HY0;-;HDFC NIFTY BANK ETF;;Growth Option;64.8893;24-Dec-2026
 150621;INF179KC1DJ0;-;HDFC NIFTY GROWTH SECTORS 15 ETF;;Growth Option;126.2122;24-Dec-2026
@@ -13105,8 +13105,8 @@ ICICI Prudential Mutual Fund
  
 141957;INF109KB15Y7;-;BHARAT 22 ETF;Regular Plan;;116.7090;24-Dec-2026
 143247;INF109KC1V59;-;ICICI Prudential BSE 500 ETF;;;40.1111;24-Dec-2026
-153378;INF109K1A021;-;ICICI Prudential BSE Liquid Rate ETF - Growth;Regular Plan;Growth;1095.3764;24-Dec-2026
-144947;INF109KC1KT9;-;ICICI Prudential BSE Liquid Rate ETF - IDCW;Regular Plan;IDCW;1000.0000;24-Dec-2026
+153378;INF109K1A021;-;ICICI Prudential BSE Liquid Rate ETF - Growth;Regular Plan;Growth;1095.8963;27-Dec-2026
+144947;INF109KC1KT9;-;ICICI Prudential BSE Liquid Rate ETF - IDCW;Regular Plan;IDCW;1000.0000;27-Dec-2026
 139519;INF109KC10W0;-;ICICI Prudential BSE Midcap Select ETF;;;19.6505;24-Dec-2026
 101705;INF346A01034;-;ICICI Prudential BSE Sensex ETF;;;946.6388;24-Dec-2026
 151196;INF109KC18O0;-;ICICI Prudential Nifty 10 yr Benchmark G-sec ETF;;;263.5960;24-Dec-2026
@@ -13145,7 +13145,7 @@ Kotak Mahindra Mutual Fund
 153314;INF174KA1VD2;-;Kotak MSCI India ETF;;;30.537;24-Dec-2026
 153315;INF174KA1UW4;-;Kotak Nifty 100 Equal Weight ETF;;;34.95;24-Dec-2026
 150000;INF174KA1IY5;-;Kotak Nifty 100 Low Volatility 30 ETF;;;21.5252;24-Dec-2026
-151358;INF174KA1LV5;-;Kotak Nifty 1D Rate Liquid ETF;;;1138.6598;24-Dec-2026
+151358;INF174KA1LV5;-;Kotak Nifty 1D Rate Liquid ETF;;;1139.2001;27-Dec-2026
 153904;INF174KA1XS6;-;Kotak Nifty 200 Momentum 30 ETF;;;30.19;24-Dec-2026
 112351;INF174K014P6;-;Kotak Nifty 50 ETF;;;281.0926;24-Dec-2026
 135744;INF174KA1ZE1;-;Kotak Nifty 50 Value 20 ETF;;;14.5479;24-Dec-2026
@@ -13241,8 +13241,8 @@ SBI Mutual Fund
 121109;INF200K01VT2;-;SBI BSE SENSEX ETF;Regular Plan;IDCW;917.5216;24-Dec-2026
 144916;INF200KA1VQ2;-;SBI BSE Sensex Next 50 ETF;Regular Plan;IDCW;929.8391;24-Dec-2026
 139430;INF200KA1JT1;-;SBI Nifty 10 yr Benchmark G-Sec ETF;Regular Plan;IDCW;263.8988;24-Dec-2026
-153796;INF200KB1969;-;SBI NIFTY 1D Rate Liquid ETF - Growth;Regular Plan;Growth;1071.2226;24-Dec-2026
-152168;-;INF200KA13Z8;SBI NIFTY 1D Rate Liquid ETF - IDCW;Regular Plan;IDCW;1000.0000;24-Dec-2026
+153796;INF200KB1969;-;SBI NIFTY 1D Rate Liquid ETF - Growth;Regular Plan;Growth;1071.3881;25-Dec-2026
+152168;-;INF200KA13Z8;SBI NIFTY 1D Rate Liquid ETF - IDCW;Regular Plan;IDCW;1000.0000;25-Dec-2026
 145648;INF200KA1WX6;-;SBI Nifty 200 Quality 30 ETF;Regular Plan;IDCW;214.9758;24-Dec-2026
 135106;INF200KA1FS1;-;SBI Nifty 50 ETF;Regular Plan;IDCW;272.6635;24-Dec-2026
 134008;INF200KA1580;-;SBI Nifty Bank ETF;Regular Plan;IDCW;647.3960;24-Dec-2026
